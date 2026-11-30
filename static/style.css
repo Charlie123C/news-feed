@@ -1,0 +1,334 @@
+/* Look and feel of the news page. page.py pastes this straight into each HTML page,
+   so the whole page loads in one request. */
+
+:root {
+  --night: #141b2d; /* page background: the sky before sunrise */
+  --night-raised: #1e2842;
+  --rule: #2a3555;
+  --text: #ece6d8;
+  --haze: #929bb6; /* secondary text */
+  --read: #7f88a4; /* titles you've already opened */
+  --dawn: #f2b872; /* accent */
+  --dawn-tap: rgba(242, 184, 114, 0.14); /* brief flash when a link is tapped */
+
+  --serif: ui-serif, "New York", "Iowan Old Style", Charter, Georgia, serif;
+  --sans:
+    -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--night);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 36rem;
+  /* env() keeps content clear of the iPhone notch and home bar when saved to the home screen. */
+  padding: calc(env(safe-area-inset-top) + 2.25rem)
+    calc(env(safe-area-inset-right) + 1.25rem)
+    calc(env(safe-area-inset-bottom) + 3rem)
+    calc(env(safe-area-inset-left) + 1.25rem);
+  background: var(--night);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Home screen mode draws the page underneath the clock and battery icons.
+   This solid strip stops stories scrolling behind them. In Safari it has no height. */
+body::before {
+  content: "";
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top);
+  background: var(--night);
+}
+
+a,
+summary {
+  color: inherit;
+  -webkit-tap-highlight-color: var(--dawn-tap);
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--dawn);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---- Top of page ---- */
+
+.masthead h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 2.75rem;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.masthead .date {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1.375rem;
+  letter-spacing: 0;
+  color: var(--haze);
+}
+.masthead .count {
+  margin: 1rem 0 0;
+  color: var(--dawn);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--night-raised);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  transition:
+    background-color 0.15s ease-out,
+    border-color 0.15s ease-out;
+}
+.button:active {
+  background: var(--rule);
+}
+.quiet-link {
+  padding: 0.7rem 0;
+  color: var(--haze);
+  font-size: 0.9375rem;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.2em;
+  transition: color 0.15s ease-out;
+}
+
+/* ---- Sections and stories ---- */
+
+.section {
+  margin-top: 2.75rem;
+}
+.section h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.section h2 .emoji {
+  margin-right: 0.45em;
+}
+.section h2 .tally {
+  color: var(--haze);
+  font-weight: 400;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.stories {
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0 0;
+}
+/* The whole row is the link, so there's a thumb-sized area to tap, not just the words. */
+.story {
+  display: block;
+  padding: 0.55rem 0;
+  text-decoration: none;
+}
+.story-title {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.1875rem;
+  line-height: 1.32;
+  text-wrap: pretty;
+}
+.story:visited .story-title {
+  color: var(--read);
+}
+.story-meta {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--haze);
+  font-size: 0.875rem;
+}
+.story-meta .source {
+  font-weight: 500;
+}
+.story-meta time {
+  margin-left: 0.6em;
+}
+
+.nothing {
+  margin: 0.9rem 0 0;
+  color: var(--haze);
+}
+
+/* ---- Bottom of page: the sun comes up over the horizon, then nothing ---- */
+
+.closing {
+  padding-top: 2.5rem;
+  text-align: center;
+  color: var(--haze);
+  view-timeline: --closing block;
+}
+.closing .horizon {
+  display: block;
+  margin: 0 auto 1.1rem;
+  padding-top: 2rem;
+  border-bottom: 1px solid var(--rule);
+  overflow: hidden; /* hides the sun while it's still below the line */
+  /* A faint glow in the sky above the horizon line. */
+  background: radial-gradient(
+    9rem 3rem at 50% 100%,
+    rgba(242, 184, 114, 0.17),
+    transparent
+  );
+}
+.closing .sun {
+  display: block;
+  width: 2.25rem;
+  height: 1.125rem;
+  margin: 0 auto;
+  border-radius: 2.25rem 2.25rem 0 0;
+  background: var(--dawn);
+}
+.closing p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+}
+.closing .failed {
+  margin: 1.5rem 0 0;
+  color: var(--read);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+}
+
+/* The sun rises as the end of the page scrolls into view. Browsers that can't do
+   scroll-linked animation (older iPhones) just show the sun already up. */
+@keyframes sunrise {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .closing .sun {
+      animation: sunrise linear both;
+      animation-timeline: --closing;
+      animation-range: entry 50% entry 100%;
+    }
+  }
+}
+
+/* ---- Archive page ---- */
+
+.day-list {
+  margin-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+.day {
+  border-bottom: 1px solid var(--rule);
+}
+.day summary {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: 1.1875rem;
+  transition: color 0.15s ease-out;
+}
+.day summary::-webkit-details-marker {
+  display: none;
+}
+.day summary .day-name {
+  flex: 1;
+}
+.day summary .tally {
+  color: var(--haze);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+/* Small arrow showing the day can be opened: points down when closed, up when open. */
+.day summary::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  margin: -0.25rem 0.2rem 0 0;
+  border-right: 1.5px solid var(--haze);
+  border-bottom: 1.5px solid var(--haze);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease-out;
+}
+.day[open] summary::after {
+  margin-top: 0.25rem;
+  transform: rotate(-135deg);
+}
+.day[open] summary {
+  color: var(--dawn);
+}
+.day .section {
+  margin-top: 1.5rem;
+}
+.day .section:first-of-type {
+  margin-top: 0.5rem;
+}
+.day .section:last-child {
+  margin-bottom: 2rem;
+}
+.day .section h2 {
+  font-size: 0.9375rem;
+}
+
+/* ---- Mouse-only extras (phones don't hover) ---- */
+
+@media (hover: hover) {
+  .button:hover {
+    border-color: var(--haze);
+  }
+  .quiet-link:hover {
+    color: var(--text);
+  }
+  .story:hover .story-title {
+    text-decoration: underline;
+    text-decoration-color: var(--dawn);
+    text-underline-offset: 0.15em;
+  }
+  .day summary:hover {
+    color: var(--dawn);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
