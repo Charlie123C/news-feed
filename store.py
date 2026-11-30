@@ -9,6 +9,7 @@ Used by build.py. Not meant to be run on its own.
 from __future__ import annotations
 
 import json
+import os
 import re
 from datetime import datetime, timedelta
 from difflib import SequenceMatcher
@@ -26,18 +27,69 @@ SIMILAR_TITLE_MAX_GAP = timedelta(days=3)
 # Tracking junk that sites add to links (BBC adds at_medium=RSS, for example).
 TRACKING_PARAM_PREFIXES = ("utm_", "at_")
 
+REQUIRED_TEXT_FIELDS = ("title", "url", "source", "section", "published")
+
+
+def is_timestamp(value) -> bool:
+    try:
+        datetime.fromisoformat(value)
+        return True
+    except (TypeError, ValueError):
+        return False
+
+
+def usable_item(item) -> dict | None:
+    """Returns the item with any missing optional fields filled in, or None if it's unusable."""
+    if not isinstance(item, dict):
+        return None
+    if any(not isinstance(item.get(field), str) for field in REQUIRED_TEXT_FIELDS):
+        return None
+    if not is_timestamp(item["published"]):
+        return None
+    if not is_timestamp(item.get("first_seen")):
+        item["first_seen"] = item["published"]
+    item["launch"] = item.get("launch") is True
+    # An item with no "alerted" flag is treated as already handled: a missed alert
+    # is better than a duplicate one.
+    item["alerted"] = item.get("alerted", True) is not False
+    return item
+
 
 def load_state() -> dict:
-    if SEEN_FILE.exists():
-        return json.loads(SEEN_FILE.read_text(encoding="utf-8"))
-    return {"last_daily_build": None, "items": {}}
+    """Reads data/seen.json. A damaged file never stops the build: we start again from empty."""
+    if not SEEN_FILE.exists():
+        return {"last_scheduled_build": None, "items": {}}
+
+    try:
+        saved = json.loads(SEEN_FILE.read_text(encoding="utf-8"))
+        saved_items = saved["items"]
+        if not isinstance(saved_items, dict):
+            raise TypeError("items is not a dictionary")
+    except (OSError, ValueError, KeyError, TypeError):
+        print("WARNING: data/seen.json is damaged and could not be read. Starting again from empty.")
+        print("         The last good copy is still in the repo's history on GitHub.")
+        return {"last_scheduled_build": None, "items": {}, "recovered_from_damage": True}
+
+    items = {}
+    for key, item in saved_items.items():
+        cleaned = usable_item(item)
+        if cleaned is not None:
+            items[key] = cleaned
+
+    last_build = saved.get("last_scheduled_build")
+    return {"last_scheduled_build": last_build if is_timestamp(last_build) else None, "items": items}
 
 
 def save_state(state: dict) -> None:
-    SEEN_FILE.parent.mkdir(exist_ok=True)
+    SEEN_FILE.parent.mkdir(parents=True, exist_ok=True)
+    to_save = {"last_scheduled_build": state.get("last_scheduled_build"), "items": state["items"]}
     # sort_keys keeps the file in a stable order so git diffs stay small.
-    text = json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False)
-    SEEN_FILE.write_text(text + "\n", encoding="utf-8")
+    text = json.dumps(to_save, indent=1, sort_keys=True, ensure_ascii=False)
+    # Written to a temporary file first, then swapped in, so a crash mid-write
+    # can't leave a half-written seen.json behind.
+    temporary = SEEN_FILE.with_suffix(".json.tmp")
+    temporary.write_text(text + "\n", encoding="utf-8")
+    os.replace(temporary, SEEN_FILE)
 
 
 def normalise_url(url: str) -> str:
