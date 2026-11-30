@@ -430,6 +430,16 @@
    "title": "Employers that failed workplace gender reporting laws named",
    "url": "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770"
   },
+  "https://www.abc.net.au/news/2026-11-30/fashion-giant-h-m-to-shut-perth-cbd-flagship-store-in-december/107444428": {
+   "alerted": false,
+   "first_seen": "2026-11-30T10:22:47+00:00",
+   "launch": false,
+   "published": "2026-11-30T09:10:42+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fashion giant H&M to shut flagship Perth CBD store on New Year's Eve",
+   "url": "https://www.abc.net.au/news/2026-11-30/fashion-giant-h-m-to-shut-perth-cbd-flagship-store-in-december/107444428"
+  },
   "https://www.abc.net.au/news/2026-11-30/indigenous-students-aviation-training-pilot-careers/107429406": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -570,6 +580,16 @@
    "title": "UK to pay 'participation' fee to deliver EU deals",
    "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/ckregv25130do": {
+   "alerted": false,
+   "first_seen": "2026-11-30T10:22:47+00:00",
+   "launch": false,
+   "published": "2026-11-30T00:20:52+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/ckregvpv2de5o": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -670,6 +690,26 @@
    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
    "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/crm4rygl4m3o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T10:22:47+00:00",
+   "launch": false,
+   "published": "2026-11-30T10:13:20+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T10:22:47+00:00",
+   "launch": false,
+   "published": "2026-11-30T10:10:09+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -689,6 +729,16 @@
    "source": "BBC Business",
    "title": "Millions of people to see average monthly mortgage payments rise by £100",
    "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cxvg275y9de8o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T10:22:47+00:00",
+   "launch": false,
+   "published": "2026-11-30T09:30:36+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no": {
    "alerted": false,
@@ -791,5 +841,5 @@
    "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate"
   }
  },
- "last_daily_build": "2026-11-30T08:03:00+00:00"
+ "last_scheduled_build": null
 }
