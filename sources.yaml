@@ -1,0 +1,33 @@
+# Every feed the news page reads. One line per source.
+#
+#   name:    what shows next to each story
+#   url:     the RSS or Atom feed address
+#   section: launches | builders | business
+#   launch:  true = also checked hourly, and new items send a Telegram alert
+#
+# To add a source: copy a line, change the values.
+# To remove a source: delete its line (or put a # in front of it).
+
+sources:
+  # ---- 🚀 Launches -------------------------------------------------------
+  - {name: "OpenAI", url: "https://openai.com/news/rss.xml", section: launches, launch: true}
+  - {name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", section: launches, launch: true}
+  # Redirects to https://blog.google/innovation-and-ai/technology/ai/rss/ (followed automatically).
+  - {name: "Google AI", url: "https://blog.google/technology/ai/rss/", section: launches, launch: true}
+  - {name: "Claude Code", url: "https://github.com/anthropics/claude-code/releases.atom", section: launches, launch: true}
+  # Anthropic has no official feed. This one is THIRD-PARTY (a community project that
+  # scrapes anthropic.com) and may die one day. If Anthropic stories stop appearing,
+  # this is the first place to look.
+  - {name: "Anthropic", url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", section: launches, launch: true}
+
+  # ---- 🛠 Builders --------------------------------------------------------
+  - {name: "Ben's Bites", url: "https://www.bensbites.com/feed", section: builders, launch: false}
+  - {name: "Kun Chen", url: "https://blog.kunchenguid.com/feed", section: builders, launch: false}
+  - {name: "Emil Kowalski (skills repo)", url: "https://github.com/emilkowalski/skills/commits/main.atom", section: builders, launch: false}
+  # Emil's blog (emilkowal.ski) has no feed, skipped for v1.
+  # VASS: placeholder, feed URL to be confirmed.
+  # - {name: "VASS", url: "https://REPLACE-ME/feed", section: builders, launch: false}
+
+  # ---- 📈 Business --------------------------------------------------------
+  - {name: "BBC Business", url: "https://feeds.bbci.co.uk/news/business/rss.xml", section: business, launch: false}
+  - {name: "ABC News Business", url: "https://www.abc.net.au/news/feed/51892/rss.xml", section: business, launch: false}

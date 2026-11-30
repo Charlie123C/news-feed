@@ -1,0 +1,13 @@
+# Local Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated pages. GitHub Actions rebuilds these on every run,
+# so they never need to be committed.
+site/
+preview/
+
+.DS_Store
+.env
+.env.*

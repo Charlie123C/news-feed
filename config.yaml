@@ -1,0 +1,25 @@
+# Settings for the news feed. Edit a value, commit, push. That's it.
+
+# The "Check my X List" button opens this link.
+# Paste your X List URL between the quotes, e.g. "https://x.com/i/lists/1234567890"
+X_LIST_URL: ""
+
+# Name shown at the top of the browser tab and under the iPhone home screen icon.
+SITE_TITLE: "News Feed"
+HOME_SCREEN_NAME: "Feed"
+
+# All times on the page are shown in this timezone.
+TIMEZONE: "Australia/Sydney"
+
+# The daily page shows stories from the last this-many hours.
+DAILY_WINDOW_HOURS: 24
+
+# Ignore feed entries older than this. Keeps huge feeds (OpenAI has 1,400+ items) manageable.
+LOOKBACK_DAYS: 7
+
+# How many past days the archive page keeps.
+ARCHIVE_DAYS: 30
+
+# A launch only triggers a Telegram alert if it was published within this many hours.
+# Stops a flood of old alerts the first time the project runs.
+ALERT_MAX_AGE_HOURS: 48
