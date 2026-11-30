@@ -42,7 +42,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
 
@@ -96,7 +96,21 @@ jobs:
         with:
           path: site
 
+      # GitHub's publishing step sometimes fails through no fault of ours: it reports
+      # it can't find the page that was uploaded a few seconds earlier. So it gets a
+      # second try after a one-minute wait. "continue-on-error" lets the job carry on
+      # to that second try, and the run only shows a red cross if both tries fail.
       - name: Publish to GitHub Pages
         if: ${{ !cancelled() && hashFiles('site/index.html') != '' }}
         id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait a minute before trying to publish again
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
+        run: sleep 60
+
+      - name: Publish to GitHub Pages (second try)
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
+        id: deploy_retry
         uses: actions/deploy-pages@v5
