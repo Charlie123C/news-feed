@@ -10,12 +10,20 @@ Actions and GitHub Pages, with no AI and no paid services.
 - **Daily build** (`.github/workflows/daily-build.yml`) runs at 19:00 UTC. That is
   **6am Sydney during daylight saving and 5am in winter**, because GitHub's clock
   ignores daylight saving. It fetches every feed, builds the page and publishes it.
+  GitHub sometimes skips a scheduled run, so there is a backup run 45 minutes later
+  that only does anything if the first one didn't happen.
 - **Hourly launch check** (`.github/workflows/launch-check.yml`) looks only at the
   sources marked `launch: true` and sends a Telegram alert for anything new.
+- **Check settings** (`.github/workflows/check-settings.yml`) runs on every pull
+  request and looks for typos in `sources.yaml` and `config.yaml` before you merge.
 - **`data/seen.json`** is the memory: every story already seen, and whether it has
   been alerted. Both workflows update it. Don't edit it by hand.
 
-The page shows the last 24 hours. "Past days" keeps the last 30 days.
+**What the morning page shows:** everything new since the previous morning's page.
+That is about 24 hours, but measured from build to build, so a story never appears
+on two mornings and never falls between them, even when GitHub starts late. If you
+press **Run workflow** yourself during the day, that page shows the last 24 hours
+and doesn't count as a morning edition. "Past days" keeps the last 30 days.
 
 ## Add or remove a source
 
@@ -34,7 +42,10 @@ The easiest way to make the edit is on github.com, with no terminal:
 1. Open the repo, click `sources.yaml`, then the pencil icon (top right of the file).
 2. Make the change and click **Commit changes**.
 3. Choose **Create a new branch for this commit and start a pull request**, click
-   **Propose changes**, then **Create pull request**, then **Merge pull request**.
+   **Propose changes**, then **Create pull request**.
+4. Wait about 30 seconds for the **Check settings** result on the pull request page.
+   A green tick means the file is fine: click **Merge pull request**. A red cross
+   means there's a typo: click **Details** to see which line.
 
 The change takes effect on the next run. A new source shows up to 3 days of its
 recent stories on its first morning. `config.yaml` (for example `X_LIST_URL`) is
@@ -48,7 +59,8 @@ If you edit on your computer instead, run `git pull` first. The workflows commit
 1. **Look at the bottom of the page.** If a feed couldn't be read, it says
    "1 source failed today" with the name. One bad day is usually the site's
    problem. Several days in a row means the feed address has changed or died:
-   find the new address and update `sources.yaml`.
+   find the new address and update `sources.yaml`. If the name is followed by
+   "(mistake in sources.yaml)", that line has a typo and is being skipped.
 2. **Page looks stale (yesterday's date)?** On GitHub open the repo, click the
    **Actions** tab. A red ✗ next to a run means it failed. Click it, click the
    red step, and read the last few lines. GitHub also emails you when a run fails.
@@ -58,10 +70,20 @@ If you edit on your computer instead, run `git pull` first. The workflows commit
    **Run workflow**, tick **Send a test Telegram message**, **Run workflow**.
    If no message arrives, open that run. It says either "Telegram secrets are
    not set" or "Telegram refused the message", which means the token or chat ID
-   in the repo secrets is wrong.
+   in the repo secrets is wrong. Once the secrets are set, a wrong token or chat
+   ID also turns the hourly run red, so GitHub emails you instead of alerts
+   failing silently.
 5. **Workflows stopped altogether?** GitHub pauses scheduled workflows on repos
    with no activity for 60 days. The daily commit normally prevents this. If it
    happens, the Actions tab shows a banner with an **Enable** button.
+
+Things that fix themselves, so you don't need to do anything:
+
+- One feed being down. The others still load and the page still builds.
+- A missed morning run. The backup run, or the next morning, catches up (up to 2 days).
+- A damaged `data/seen.json`. The build starts a fresh one and stays quiet on
+  alerts for that run rather than risk sending duplicates.
+- A setting deleted from `config.yaml`. The default is used.
 
 The Anthropic feed is third-party (see the note in `sources.yaml`), so it is the
 most likely one to break.
@@ -70,10 +92,11 @@ most likely one to break.
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python build.py daily --no-save --out preview
 open preview/index.html
 ```
 
 `--no-save` leaves `data/seen.json` alone, so a test run can't confuse the real one.
-Add `--hours 168` to see a week of stories.
+Add `--hours 168` to see a week of stories. `.venv/bin/python build.py check` checks
+the two settings files for typos without fetching anything.
