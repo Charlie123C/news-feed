@@ -24,7 +24,13 @@ sources:
   - {name: "Ben's Bites", url: "https://www.bensbites.com/feed", section: builders, launch: false}
   - {name: "Kun Chen", url: "https://blog.kunchenguid.com/feed", section: builders, launch: false}
   - {name: "Emil Kowalski (skills repo)", url: "https://github.com/emilkowalski/skills/commits/main.atom", section: builders, launch: false}
+  # Simon's full blog posts only (a few a week). To also get his short links, quotes
+  # and notes (about 3 a day), change the url to https://simonwillison.net/atom/everything/
+  - {name: "Simon Willison", url: "https://simonwillison.net/atom/entries/", section: builders, launch: false}
+  - {name: "Lenny's Newsletter", url: "https://www.lennysnewsletter.com/feed", section: builders, launch: false}
+  - {name: "Import AI", url: "https://importai.substack.com/feed", section: builders, launch: false}
   # Emil's blog (emilkowal.ski) has no feed, skipped for v1.
+  # AI with Remy's newsletter (aiwithremy.com) has no feed either (checked 30 Nov 2026).
   # VASS: placeholder, feed URL to be confirmed.
   # - {name: "VASS", url: "https://REPLACE-ME/feed", section: builders, launch: false}
 
