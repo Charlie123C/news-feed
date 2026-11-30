@@ -3,13 +3,18 @@
 # GitHub's clock is UTC and ignores daylight saving:
 #   19:00 UTC = 6am in Sydney during daylight saving (Oct to Apr)
 #             = 5am in Sydney in winter (Apr to Oct)
-# Scheduled runs often start 5 to 30 minutes late. That's normal.
+# Scheduled runs often start 5 to 40 minutes late. That's normal.
+#
+# GitHub occasionally skips a scheduled run altogether when it's busy, so there is
+# a second, backup time 45 minutes later. If the first run already built today's
+# page, the backup notices and does nothing (it takes about 20 seconds).
 
 name: Daily build
 
 on:
   schedule:
     - cron: "0 19 * * *"
+    - cron: "45 19 * * *"
   # Adds a "Run workflow" button on the Actions tab so you can build any time.
   workflow_dispatch:
 
@@ -27,6 +32,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -41,26 +47,49 @@ jobs:
       - name: Install the two Python packages
         run: pip install -r requirements.txt
 
+      # --scheduled is only added for the automatic morning run. It tells the script
+      # "this is today's edition", which is how stories never repeat or go missing.
+      # Pressing Run workflow by hand shows the last 24 hours instead.
       - name: Fetch the feeds and build the page
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python build.py daily
+        run: python build.py daily ${{ github.event_name == 'schedule' && '--scheduled' || '' }}
 
+      # "!cancelled()" means: run this even if the step above ended with an error.
+      # If a pull request was merged while this job was running, the first push is
+      # refused, so it re-syncs and tries again rather than losing the update.
       - name: Save the list of seen stories back to the repo
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/seen.json
-          git diff --cached --quiet || git commit -m "Daily build: update seen stories"
-          git push
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+            exit 0
+          fi
+          git commit -m "Daily build: update seen stories"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed, trying again in 10 seconds."
+            sleep 10
+          done
+          echo "Could not save data/seen.json after 3 attempts."
+          exit 1
 
+      # The page is published whenever one was built, even if saving above failed.
       - uses: actions/configure-pages@v6
+        if: ${{ !cancelled() && hashFiles('site/index.html') != '' }}
 
       - uses: actions/upload-pages-artifact@v5
+        if: ${{ !cancelled() && hashFiles('site/index.html') != '' }}
         with:
           path: site
 
       - name: Publish to GitHub Pages
+        if: ${{ !cancelled() && hashFiles('site/index.html') != '' }}
         id: deploy
         uses: actions/deploy-pages@v5
