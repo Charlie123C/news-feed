@@ -23,3 +23,23 @@ ARCHIVE_DAYS: 30
 # A launch only triggers a Telegram alert if it was published within this many hours.
 # Stops a flood of old alerts the first time the project runs.
 ALERT_MAX_AGE_HOURS: 48
+
+# Telegram only pings you when a launch story's TITLE contains one of these words or
+# phrases. Capital letters don't matter, and "launch" also matches "launches" and
+# "launched". Every story still shows on the page, whether or not it pings you.
+#
+# Add a line to get more alerts, delete a line to get fewer.
+# To be pinged for EVERY story from the launch sources, replace the whole list with: []
+ALERT_KEYWORDS:
+  - introducing
+  - introduce
+  - announcing
+  - announce
+  - launch
+  - release
+  - now available
+  - generally available
+  - rolling out
+  - rolls out
+  - new model
+  - unveil

@@ -66,6 +66,16 @@ summary:focus-visible {
   border-radius: 4px;
 }
 
+/* Text that a screen reader speaks but that isn't shown on screen. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* ---- Top of page ---- */
 
 .masthead h1 {

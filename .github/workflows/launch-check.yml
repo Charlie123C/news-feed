@@ -27,6 +27,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -51,10 +52,26 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python build.py launches
 
+      # "!cancelled()" means: run this even if the step above ended with an error.
+      # Saving is what stops the same alert being sent twice, so it retries if the
+      # first push is refused (which happens if a pull request was merged meanwhile).
       - name: Save the list of seen stories back to the repo
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/seen.json
-          git diff --cached --quiet || git commit -m "Launch check: update seen stories"
-          git push
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+            exit 0
+          fi
+          git commit -m "Launch check: update seen stories"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed, trying again in 10 seconds."
+            sleep 10
+          done
+          echo "Could not save data/seen.json after 3 attempts."
+          exit 1

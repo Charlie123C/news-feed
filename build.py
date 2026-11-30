@@ -5,6 +5,7 @@ How to run (from this folder, using the local virtual environment):
     .venv/bin/python build.py daily        Fetch every source and build the page into site/
     .venv/bin/python build.py launches     Fetch only "launch" sources and send Telegram alerts
     .venv/bin/python build.py test-alert   Send one test Telegram message
+    .venv/bin/python build.py check        Check config.yaml and sources.yaml for mistakes (no internet needed)
 
 Handy options for trying things out on your own computer:
 
@@ -12,7 +13,7 @@ Handy options for trying things out on your own computer:
     --out preview    Write the page to a different folder
     --no-save        Don't update data/seen.json (a dry run)
 
-GitHub Actions runs the first two commands on a schedule. See README.md.
+GitHub Actions runs these on a schedule. See README.md.
 """
 
 from __future__ import annotations
@@ -20,40 +21,22 @@ from __future__ import annotations
 import argparse
 import sys
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
-
-import yaml
 
 import alerts
 import fetcher
 import page
+import settings
 import store
 
-PROJECT_DIR = Path(__file__).parent
-
-# If a daily build runs late, the page reaches back to the previous build so nothing
-# falls through the gap, but never further back than this.
+# If the morning build is skipped for a day or two, the next one reaches back to the
+# last morning build so nothing falls through the gap, but never further back than this.
 MAX_CATCH_UP_HOURS = 48
 # A story that shows up in its feed late can still make the page if it's newer than this.
 LATE_ARRIVAL_MAX_AGE_HOURS = 72
-
-
-def load_yaml(filename: str) -> dict:
-    return yaml.safe_load((PROJECT_DIR / filename).read_text(encoding="utf-8"))
-
-
-def load_sources() -> list[dict]:
-    sources = load_yaml("sources.yaml")["sources"]
-    for source in sources:
-        missing = {"name", "url", "section"} - source.keys()
-        if missing:
-            sys.exit(f"sources.yaml: a source is missing {sorted(missing)}: {source}")
-        if source["section"] not in page.SECTION_KEYS:
-            sys.exit(
-                f"sources.yaml: '{source['name']}' has section '{source['section']}'. "
-                f"It must be one of: {', '.join(page.SECTION_KEYS)}"
-            )
-    return sources
+# GitHub sometimes drops a scheduled run, so the workflow has a backup run 45 minutes
+# after the main one. If the morning build already happened within this many hours,
+# the backup does nothing.
+SAME_MORNING_HOURS = 12
 
 
 def fetch_all(sources: list[dict], state: dict, now: datetime, lookback_days: int) -> list[str]:
@@ -62,26 +45,32 @@ def fetch_all(sources: list[dict], state: dict, now: datetime, lookback_days: in
     for source in sources:
         try:
             stories = fetcher.fetch_source(source, now, lookback_days)
+            new_stories = store.add_new_stories(state, stories, now)
         except Exception as error:  # one broken feed must never stop the others
             print(f"  FAILED  {source['name']}: {type(error).__name__}: {error}")
             failed.append(source["name"])
             continue
-        new_stories = store.add_new_stories(state, stories, now)
         print(f"  ok      {source['name']}: {len(stories)} recent, {len(new_stories)} new")
     return failed
 
 
-def pick_daily_stories(state: dict, now: datetime, window_hours: int) -> list[dict]:
-    """The stories for today's page: posted in the window, or only just discovered."""
-    window_start = now - timedelta(hours=window_hours)
-    last_build = state.get("last_daily_build")
-    late_arrivals_from = None
+def pick_daily_stories(state: dict, now: datetime, window_hours: int, scheduled: bool) -> list[dict]:
+    """The stories for today's page.
 
-    if last_build:
-        last_build_time = datetime.fromisoformat(last_build)
-        catch_up_limit = now - timedelta(hours=max(window_hours, MAX_CATCH_UP_HOURS))
-        window_start = max(min(window_start, last_build_time), catch_up_limit)
-        late_arrivals_from = last_build_time.isoformat(timespec="seconds")
+    The scheduled morning build shows everything since the PREVIOUS morning build. GitHub
+    starts scheduled jobs anywhere from on time to 40 minutes late, so "the last 24 hours"
+    would repeat or drop the stories published in that wobble. Measuring from the last
+    morning build means every story lands on exactly one morning page.
+
+    A build started by hand (the Run workflow button, or on your computer) simply shows
+    the last 24 hours and doesn't count as a morning edition.
+    """
+    last_morning_build = state.get("last_scheduled_build")
+    window_start = now - timedelta(hours=window_hours)
+
+    if scheduled and last_morning_build:
+        catch_up_limit = now - timedelta(hours=MAX_CATCH_UP_HOURS)
+        window_start = max(datetime.fromisoformat(last_morning_build), catch_up_limit)
 
     window_start_text = window_start.isoformat(timespec="seconds")
     late_cutoff = (now - timedelta(hours=LATE_ARRIVAL_MAX_AGE_HOURS)).isoformat(timespec="seconds")
@@ -90,10 +79,11 @@ def pick_daily_stories(state: dict, now: datetime, window_hours: int) -> list[di
     for item in state["items"].values():
         posted_in_window = item["published"] >= window_start_text
         # Some feeds list a story hours after its official post time (the third-party
-        # Anthropic feed does). Without this, those stories would never be shown.
+        # Anthropic feed does), and a newly added source arrives with a few days of
+        # history. Without this, those stories would never be shown.
         arrived_late = (
-            late_arrivals_from is not None
-            and item["first_seen"] > late_arrivals_from
+            last_morning_build is not None
+            and item["first_seen"] > last_morning_build
             and item["published"] >= late_cutoff
         )
         if posted_in_window or arrived_late:
@@ -101,71 +91,127 @@ def pick_daily_stories(state: dict, now: datetime, window_hours: int) -> list[di
     return picked
 
 
+def morning_build_already_done(state: dict, now: datetime) -> bool:
+    last_morning_build = state.get("last_scheduled_build")
+    if not last_morning_build:
+        return False
+    return now - datetime.fromisoformat(last_morning_build) < timedelta(hours=SAME_MORNING_HOURS)
+
+
+def stay_quiet_after_recovery(state: dict) -> None:
+    """After seen.json had to be rebuilt from empty, we can't tell which launches were
+    already alerted. Staying quiet for one run is better than sending duplicates."""
+    if state.pop("recovered_from_damage", False):
+        alerts.mark_all_as_alerted(state)
+        print("  Alerts skipped for this run because the seen-stories file was rebuilt.")
+
+
+def report_rejected_alerts(rejected: int) -> None:
+    """Ends with an error so the run shows a red cross and GitHub emails you."""
+    if rejected:
+        sys.exit(
+            f"Telegram rejected {rejected} alert(s). The bot token or chat ID in the repo "
+            f"secrets is wrong. Everything else worked, and the alerts will be retried next run."
+        )
+
+
 def run_daily(args, config: dict, now: datetime) -> None:
+    sources, skipped_sources = settings.load_sources()
     state = store.load_state()
+    if args.scheduled and morning_build_already_done(state, now):
+        print("This morning's page was already built, so this backup run has nothing to do.")
+        return
+
     print("Fetching all sources")
-    failed = fetch_all(load_sources(), state, now, config["LOOKBACK_DAYS"])
+    failed = fetch_all(sources, state, now, config["LOOKBACK_DAYS"]) + skipped_sources
+    stay_quiet_after_recovery(state)
 
-    todays_stories = pick_daily_stories(state, now, args.hours or config["DAILY_WINDOW_HOURS"])
-    # Launches spotted by the daily build get alerted too, in case the hourly check hasn't run yet.
-    sent = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"])
+    todays_stories = pick_daily_stories(state, now, args.hours or config["DAILY_WINDOW_HOURS"], args.scheduled)
 
-    output_dir = PROJECT_DIR / args.out
+    # The page is written before any alert goes out, so if building the page fails
+    # nothing has been sent that we'd then forget about.
+    output_dir = settings.PROJECT_DIR / args.out
     page.write_site(
         output_dir,
         page.render_daily_page(todays_stories, failed, now, config),
         page.render_archive_page(list(state["items"].values()), now, config),
         config,
     )
-    print(f"Page built in {output_dir}: {len(todays_stories)} stories, {len(failed)} failed sources, {sent} alerts sent")
-
-    if not config.get("X_LIST_URL"):
+    print(f"Page built in {output_dir}: {len(todays_stories)} stories, {len(failed)} failed sources")
+    if not config["X_LIST_URL"]:
         print("Reminder: X_LIST_URL in config.yaml is empty, so the X List button just opens x.com")
 
+    # Launches spotted by the daily build get alerted too, in case the hourly check hasn't run yet.
+    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"], config["ALERT_KEYWORDS"])
+    print(f"{sent} alerts sent")
+
     if not args.no_save:
-        state["last_daily_build"] = now.isoformat(timespec="seconds")
+        if args.scheduled:
+            state["last_scheduled_build"] = now.isoformat(timespec="seconds")
         store.forget_old_stories(state, now, config["ARCHIVE_DAYS"] + config["LOOKBACK_DAYS"])
         store.save_state(state)
+    report_rejected_alerts(rejected)
 
 
 def run_launches(args, config: dict, now: datetime) -> None:
+    sources, _ = settings.load_sources()
     state = store.load_state()
-    launch_sources = [source for source in load_sources() if source.get("launch")]
     print("Checking launch sources")
-    fetch_all(launch_sources, state, now, config["LOOKBACK_DAYS"])
+    fetch_all([source for source in sources if source["launch"]], state, now, config["LOOKBACK_DAYS"])
+    stay_quiet_after_recovery(state)
 
-    sent = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"])
+    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"], config["ALERT_KEYWORDS"])
     print(f"{sent} alerts sent")
 
     if not args.no_save:
         store.save_state(state)
+    report_rejected_alerts(rejected)
 
 
 def run_test_alert() -> None:
     if not alerts.telegram_is_configured():
         sys.exit("Telegram secrets are not set: add TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID to the repo secrets.")
-    if not alerts.send_telegram_message("✅ News feed alerts are working."):
+    if alerts.send_telegram_message("✅ News feed alerts are working.") != alerts.SENT:
         sys.exit("The test message was not delivered.")
     print("Test message sent. Check Telegram.")
 
 
+def run_check() -> None:
+    """Used by GitHub on every pull request, so a typo is caught before it's merged."""
+    settings.load_config()
+    sources, skipped_sources = settings.load_sources()
+    if skipped_sources:
+        sys.exit(f"sources.yaml has a mistake in: {', '.join(skipped_sources)}. See the warnings above.")
+    launch_count = sum(1 for source in sources if source["launch"])
+    print(f"config.yaml and sources.yaml look fine: {len(sources)} sources, {launch_count} of them send alerts.")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Personal AI + business news feed")
-    parser.add_argument("mode", choices=["daily", "launches", "test-alert"])
+    parser.add_argument("mode", choices=["daily", "launches", "test-alert", "check"])
     parser.add_argument("--hours", type=int, help="how far back the daily page looks (default: config.yaml)")
     parser.add_argument("--out", default="site", help="folder to write the page into (default: site)")
     parser.add_argument("--no-save", action="store_true", help="don't update data/seen.json")
+    parser.add_argument(
+        "--scheduled",
+        action="store_true",
+        help="this is the automatic morning build (GitHub adds this itself, you never need to)",
+    )
     args = parser.parse_args()
 
-    config = load_yaml("config.yaml")
-    now = datetime.now(timezone.utc).replace(microsecond=0)
+    if args.mode == "check":
+        run_check()
+        return
+    if args.mode == "test-alert":
+        run_test_alert()
+        return
 
+    config = settings.load_config()
+    now = datetime.now(timezone.utc).replace(microsecond=0)
     if args.mode == "daily":
         run_daily(args, config, now)
-    elif args.mode == "launches":
-        run_launches(args, config, now)
     else:
-        run_test_alert()
+        run_launches(args, config, now)
 
 
 if __name__ == "__main__":

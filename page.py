@@ -91,6 +91,12 @@ def story_html(item: dict, time_label: str, timezone: ZoneInfo) -> str:
     )
 
 
+def tally_html(count: int) -> str:
+    """The small number beside a heading. Sighted readers see "5"; a screen reader says "5 stories"."""
+    noun = "story" if count == 1 else "stories"
+    return f'<span class="tally">{count}<span class="visually-hidden"> {noun}</span></span>'
+
+
 def sections_html(items: list[dict], timezone: ZoneInfo, label_for, show_empty: bool) -> str:
     """One block per section, newest story first."""
     blocks = []
@@ -108,12 +114,14 @@ def sections_html(items: list[dict], timezone: ZoneInfo, label_for, show_empty: 
                 for item in in_section
             )
             content = f'<ol class="stories">\n{rows}\n</ol>'
-            tally = f'<span class="tally">{len(in_section)}</span>'
+            tally = tally_html(len(in_section))
         else:
             content = '<p class="nothing">Nothing new</p>'
             tally = ""
+        # aria-hidden: a screen reader says "Launches", not "rocket Launches".
         blocks.append(
-            f'<section class="section">\n<h2><span><span class="emoji">{emoji}</span>{heading}</span>{tally}</h2>\n{content}\n</section>'
+            f'<section class="section">\n<h2><span><span class="emoji" aria-hidden="true">{emoji}</span>'
+            f"{heading}</span> {tally}</h2>\n{content}\n</section>"
         )
     return "\n".join(blocks)
 
@@ -130,7 +138,7 @@ def render_daily_page(items: list[dict], failed_sources: list[str], now: datetim
         failed_note = f'\n<p class="failed">{len(failed_sources)} {noun} failed today: {names}</p>'
 
     body = f"""<header class="masthead">
-<h1>{local_now.strftime('%A')}<span class="date">{long_date(local_now)}</span></h1>
+<h1>{local_now.strftime('%A')} <span class="date">{long_date(local_now)}</span></h1>
 <p class="count">{story_count_label(len(items))}</p>
 <nav class="actions">
 <a class="button" href="{escape(x_list_url, quote=True)}" rel="noopener">Check my X List</a>
@@ -163,14 +171,14 @@ def render_archive_page(all_items: list[dict], now: datetime, config: dict) -> s
         heading = f"{day.strftime('%A')} {day.day} {day.strftime('%B')}"
         opened = " open" if position == 0 else ""  # the newest day starts expanded
         day_blocks.append(
-            f'<details class="day"{opened}>\n<summary><span class="day-name">{heading}</span>'
-            f'<span class="tally">{len(by_day[day])}</span></summary>\n'
+            f'<details class="day"{opened}>\n<summary><span class="day-name">{heading}</span> '
+            f"{tally_html(len(by_day[day]))}</summary>\n"
             f"{sections_html(by_day[day], timezone, clock_time, show_empty=False)}\n</details>"
         )
     days_html = "\n".join(day_blocks) or '<p class="nothing">No past days yet.</p>'
 
     body = f"""<header class="masthead">
-<h1>Past days<span class="date">Last {config['ARCHIVE_DAYS']} days</span></h1>
+<h1>Past days <span class="date">Last {config['ARCHIVE_DAYS']} days</span></h1>
 <nav class="actions">
 <a class="button" href="./">Back to today</a>
 </nav>
