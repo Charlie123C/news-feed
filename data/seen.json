@@ -420,6 +420,16 @@
    "title": "Why is there a shortage of 'wizard' elevator mechanics?",
    "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6174w90yr4eo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T06:12:07+00:00",
+   "launch": false,
+   "published": "2026-11-30T06:02:15+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -560,6 +570,16 @@
    "title": "How to cut the cost of Christmas, from dinners to days out",
    "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cqp86z46l0gro": {
+   "alerted": false,
+   "first_seen": "2026-11-30T06:12:07+00:00",
+   "launch": false,
+   "published": "2026-11-30T05:57:57+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Warm hub expecting more users after energy bill rise",
+   "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -641,5 +661,5 @@
    "url": "https://www.bensbites.com/p/commitment-issues-app-edition"
   }
  },
- "last_daily_build": "2026-11-30T04:38:49+00:00"
+ "last_daily_build": "2026-11-30T06:12:07+00:00"
 }
