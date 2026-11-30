@@ -1,0 +1,645 @@
+{
+ "items": {
+  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T16:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+  },
+  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "A more tailored Google Search that’s uniquely yours",
+   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+  },
+  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T16:59:40+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+  },
+  "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T13:07:53+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.331": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T21:34:41+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.331",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.332": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-25T01:32:14+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.332",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+  },
+  "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T17:24:35+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Recommend Base UI's Drawer for drawers and bottom sheets (#55)",
+   "url": "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad"
+  },
+  "https://github.com/emilkowalski/skills/commit/cdc447ac47ade70daa931b5134a56f9ba0b26e95": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T17:58:00+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Package skills as a Claude Code plugin (#56)",
+   "url": "https://github.com/emilkowalski/skills/commit/cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+  },
+  "https://openai.com/business/customer-stories/clay-plugins-openai": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+  },
+  "https://openai.com/business/customer-stories/ifood": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood"
+  },
+  "https://openai.com/business/customer-stories/intentful-dots": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots"
+  },
+  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+  },
+  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Connected intelligence for in-house legal",
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+  },
+  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T13:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  },
+  "https://openai.com/index/introducing-shirudo": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-23T21:20:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "url": "https://openai.com/index/introducing-shirudo"
+  },
+  "https://openai.com/index/searching-for-distant-planets-with-astra": {
+   "alerted": true,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": true,
+   "published": "2026-11-24T11:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Searching for distant planets with Astra",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+  },
+  "https://www.abc.net.au/news/2026-11-27/5-million-dollar-riverland-house-record-renmark-property-sa/107429056": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T06:23:48+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "$5m home which sold after a week believed to be record-breaker",
+   "url": "https://www.abc.net.au/news/2026-11-27/5-million-dollar-riverland-house-record-renmark-property-sa/107429056"
+  },
+  "https://www.abc.net.au/news/2026-11-27/accc-concludes-food-fraud-inquiries-after-four-corners-episode/107435478": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T06:04:15+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "ACCC finds no evidence of misleading food label claims aired on Four Corners",
+   "url": "https://www.abc.net.au/news/2026-11-27/accc-concludes-food-fraud-inquiries-after-four-corners-episode/107435478"
+  },
+  "https://www.abc.net.au/news/2026-11-27/back-up-defibrillators-provided-to-sa-ambos/107428770": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T05:05:57+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Safety risks and 'blank screen' in defibrillators prompt SA ambos warning",
+   "url": "https://www.abc.net.au/news/2026-11-27/back-up-defibrillators-provided-to-sa-ambos/107428770"
+  },
+  "https://www.abc.net.au/news/2026-11-27/best-2026-political-cartoons-at-behind-the-lines-exhibition/107433822": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T05:50:28+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Reflecting on 2026 with the year's best political cartoons",
+   "url": "https://www.abc.net.au/news/2026-11-27/best-2026-political-cartoons-at-behind-the-lines-exhibition/107433822"
+  },
+  "https://www.abc.net.au/news/2026-11-27/black-friday-sales/107433526": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T00:57:27+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Rising interest rates fail to dampen Black Friday sales frenzy",
+   "url": "https://www.abc.net.au/news/2026-11-27/black-friday-sales/107433526"
+  },
+  "https://www.abc.net.au/news/2026-11-27/google-indonesian-linked-youtube-channel-purge/107426182": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T02:15:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Google removes 19,000 Indonesian-linked YouTube channels",
+   "url": "https://www.abc.net.au/news/2026-11-27/google-indonesian-linked-youtube-channel-purge/107426182"
+  },
+  "https://www.abc.net.au/news/2026-11-27/landmark-unit-buyers-upset-by-missing-millions-deposits-sydney/107434868": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T04:43:56+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Sydney buyer fears ending up 'on the streets' after deposits go missing",
+   "url": "https://www.abc.net.au/news/2026-11-27/landmark-unit-buyers-upset-by-missing-millions-deposits-sydney/107434868"
+  },
+  "https://www.abc.net.au/news/2026-11-27/nsw-sydney-alan-jones-trial-defence-case-opens-and-closes/107433742": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T02:07:59+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Lawyers for Alan Jones open and close defence case in two hours",
+   "url": "https://www.abc.net.au/news/2026-11-27/nsw-sydney-alan-jones-trial-defence-case-opens-and-closes/107433742"
+  },
+  "https://www.abc.net.au/news/2026-11-27/singleton-station-data-centre-proposal-water-licence-dispute/107429770": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T04:23:15+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Company behind quashed Singleton Station water licence backs data centre plan",
+   "url": "https://www.abc.net.au/news/2026-11-27/singleton-station-data-centre-proposal-water-licence-dispute/107429770"
+  },
+  "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T03:12:53+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Mum welcomes 'horrifying' AI companion being removed from app store",
+   "url": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834"
+  },
+  "https://www.abc.net.au/news/2026-11-28/australia-poured-millions-into-png-power-stations-now-being-sold/107433586": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "PNG sells off power stations donated by Australia",
+   "url": "https://www.abc.net.au/news/2026-11-28/australia-poured-millions-into-png-power-stations-now-being-sold/107433586"
+  },
+  "https://www.abc.net.au/news/2026-11-28/australian-wine-glut-continues-despite-sales-production/107425900": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T19:40:41+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australia selling more wine than it is making but huge glut persists",
+   "url": "https://www.abc.net.au/news/2026-11-28/australian-wine-glut-continues-despite-sales-production/107425900"
+  },
+  "https://www.abc.net.au/news/2026-11-29/lifelike-celebrates-ingenuity-nostalgia-on-screen-puppets/107430570": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T18:30:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "From ET to Agro, movie puppet exhibition pulls on all the heartstrings",
+   "url": "https://www.abc.net.au/news/2026-11-29/lifelike-celebrates-ingenuity-nostalgia-on-screen-puppets/107430570"
+  },
+  "https://www.abc.net.au/news/2026-11-29/report-ghost-homes-western-australia-housing-woes/107374588": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T22:00:05+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "One in 10 homes sitting empty in some WA towns",
+   "url": "https://www.abc.net.au/news/2026-11-29/report-ghost-homes-western-australia-housing-woes/107374588"
+  },
+  "https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T20:00:32+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Sea change towns lead fall as housing downturn hits regional NSW",
+   "url": "https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920"
+  },
+  "https://www.abc.net.au/news/2026-11-29/the-lipstick-effect-involves-little-luxuries-in-tough-times/107436298": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T19:02:41+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "The 'lipstick effect' involves little luxuries in tough times",
+   "url": "https://www.abc.net.au/news/2026-11-29/the-lipstick-effect-involves-little-luxuries-in-tough-times/107436298"
+  },
+  "https://www.abc.net.au/news/2026-11-29/trump-s-bromance-with-jensen-huang-silicon-valley/107425234": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T18:51:39+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Tech titans are turning away from Trump despite his Nvidia intervention",
+   "url": "https://www.abc.net.au/news/2026-11-29/trump-s-bromance-with-jensen-huang-silicon-valley/107425234"
+  },
+  "https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T02:59:29+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australians splurging on sport gambling despite cost-of-living crunch",
+   "url": "https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638"
+  },
+  "https://www.abc.net.au/news/2026-11-30/does-a-coalition-government-mean-vni-west-is-dead/107439790": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T04:30:40+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Newly elected Victorian government confirms plans to scrap VNI West",
+   "url": "https://www.abc.net.au/news/2026-11-30/does-a-coalition-government-mean-vni-west-is-dead/107439790"
+  },
+  "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T18:51:27+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Employers that failed workplace gender reporting laws named",
+   "url": "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770"
+  },
+  "https://www.abc.net.au/news/2026-11-30/indigenous-students-aviation-training-pilot-careers/107429406": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T22:34:59+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Indigenous students take to the skies in pursuit of aviation dreams",
+   "url": "https://www.abc.net.au/news/2026-11-30/indigenous-students-aviation-training-pilot-careers/107429406"
+  },
+  "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T23:48:02+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports",
+   "url": "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114"
+  },
+  "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T19:32:48+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Businesses reap benefits of new Powerhouse as visitors turn out in droves",
+   "url": "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278"
+  },
+  "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T18:57:03+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Smelter owner seeks billions in one of biggest taxpayer handouts ever",
+   "url": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926"
+  },
+  "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T00:19:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Salmon industry offers $20m in compensation for antibiotic use",
+   "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328"
+  },
+  "https://www.bbc.co.uk/news/articles/c52e8k19y94mo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T00:02:19+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T13:40:46+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
+   "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T01:12:28+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c65yme31k7m2o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T00:58:49+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+   "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T19:55:58+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+   "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-24T00:01:04+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T00:01:31+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "What's a tax code? And why you should check yours",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ck2057x387ego": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T23:17:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "UK to pay 'participation' fee to deliver EU deals",
+   "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ckregvpv2de5o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T07:36:49+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Independent shops pin hopes on Christmas events",
+   "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T08:54:20+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T04:09:56+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-25T00:34:05+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why tiny cars are taking off across Europe",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T00:01:37+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Guitar wars - the transatlantic battle over the Stratocaster",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T23:08:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Asia made a big AI bet on Nvidia. What happens now?",
+   "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T07:08:06+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "How to cut the cost of Christmas, from dinners to days out",
+   "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-30T00:02:13+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-29T14:37:52+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why solo dining is a rising self-care trend",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-26T14:00:20+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Millions of people to see average monthly mortgage payments rise by £100",
+   "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T06:11:32+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "How much is your rent in Birmingham?",
+   "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T12:07:08+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Poundland closure 'big loss' for former mining town",
+   "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-27T16:05:32+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Will new energy fixes cost more in January?",
+   "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-28T12:09:09+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Christmas market 'absolutely vital' for businesses",
+   "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bensbites.com/p/commitment-issues-app-edition": {
+   "alerted": false,
+   "first_seen": "2026-11-30T04:38:49+00:00",
+   "launch": false,
+   "published": "2026-11-24T14:04:45+00:00",
+   "section": "builders",
+   "source": "Ben's Bites",
+   "title": "Commitment issues (app edition)",
+   "url": "https://www.bensbites.com/p/commitment-issues-app-edition"
+  }
+ },
+ "last_daily_build": "2026-11-30T04:38:49+00:00"
+}
