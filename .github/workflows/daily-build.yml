@@ -1,0 +1,66 @@
+# Builds the news page once a day and puts it on GitHub Pages.
+#
+# GitHub's clock is UTC and ignores daylight saving:
+#   19:00 UTC = 6am in Sydney during daylight saving (Oct to Apr)
+#             = 5am in Sydney in winter (Apr to Oct)
+# Scheduled runs often start 5 to 30 minutes late. That's normal.
+
+name: Daily build
+
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  # Adds a "Run workflow" button on the Actions tab so you can build any time.
+  workflow_dispatch:
+
+# Both workflows edit data/seen.json. Sharing one group name means GitHub
+# makes them take turns instead of running at the same time.
+concurrency:
+  group: news-feed-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write # to commit data/seen.json
+  pages: write # to publish the page
+  id-token: write # required by the GitHub Pages deploy step
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the two Python packages
+        run: pip install -r requirements.txt
+
+      - name: Fetch the feeds and build the page
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python build.py daily
+
+      - name: Save the list of seen stories back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen.json
+          git diff --cached --quiet || git commit -m "Daily build: update seen stories"
+          git push
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Publish to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5

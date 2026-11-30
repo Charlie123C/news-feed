@@ -1,0 +1,60 @@
+# Checks only the "launch" sources once an hour and sends a Telegram
+# message for anything new. It does not rebuild the page.
+#
+# Runs at half past each hour so it never lands on top of the daily build (19:00 UTC).
+
+name: Hourly launch check
+
+on:
+  schedule:
+    - cron: "30 * * * *"
+  # The "Run workflow" button, with a tick-box for testing that Telegram is set up.
+  workflow_dispatch:
+    inputs:
+      send_test_message:
+        description: "Send a test Telegram message"
+        type: boolean
+        default: false
+
+# Same group name as the daily build, so the two never run at the same time.
+concurrency:
+  group: news-feed-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write # to commit data/seen.json
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the two Python packages
+        run: pip install -r requirements.txt
+
+      - name: Send a test Telegram message (only when the tick-box was ticked)
+        if: ${{ inputs.send_test_message }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python build.py test-alert
+
+      - name: Check launch sources and send alerts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python build.py launches
+
+      - name: Save the list of seen stories back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen.json
+          git diff --cached --quiet || git commit -m "Launch check: update seen stories"
+          git push
