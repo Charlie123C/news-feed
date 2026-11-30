@@ -15,13 +15,14 @@ from zoneinfo import ZoneInfo
 STATIC_DIR = Path(__file__).parent / "static"
 BACKGROUND_COLOUR = "#141b2d"  # keep in step with --night in static/style.css
 
-# (key used in sources.yaml, emoji, heading on the page), in display order.
-SECTIONS = [
-    ("launches", "🚀", "Launches"),
-    ("builders", "🛠", "Builders"),
-    ("business", "📈", "Business"),
-]
-SECTION_KEYS = [key for key, _, _ in SECTIONS]
+# key used in sources.yaml -> (emoji, heading on the page).
+# The ORDER they appear on the page is the SECTION_ORDER setting in config.yaml.
+SECTIONS = {
+    "launches": ("🚀", "Launches"),
+    "builders": ("🛠", "Builders"),
+    "business": ("📈", "Business"),
+}
+SECTION_KEYS = list(SECTIONS)
 
 
 def clock_time(moment: datetime) -> str:
@@ -97,10 +98,11 @@ def tally_html(count: int) -> str:
     return f'<span class="tally">{count}<span class="visually-hidden"> {noun}</span></span>'
 
 
-def sections_html(items: list[dict], timezone: ZoneInfo, label_for, show_empty: bool) -> str:
-    """One block per section, newest story first."""
+def sections_html(items: list[dict], timezone: ZoneInfo, label_for, show_empty: bool, order: list[str]) -> str:
+    """One block per section in the given order, newest story first within each."""
     blocks = []
-    for key, emoji, heading in SECTIONS:
+    for key in order:
+        emoji, heading = SECTIONS[key]
         in_section = sorted(
             (item for item in items if item["section"] == key),
             key=lambda item: item["published"],
@@ -146,7 +148,7 @@ def render_daily_page(items: list[dict], failed_sources: list[str], now: datetim
 </nav>
 </header>
 <main>
-{sections_html(items, timezone, lambda published: posted_label(published, local_now), show_empty=True)}
+{sections_html(items, timezone, lambda published: posted_label(published, local_now), True, config["SECTION_ORDER"])}
 </main>
 <footer class="closing">
 <span class="horizon"><span class="sun"></span></span>
@@ -173,7 +175,7 @@ def render_archive_page(all_items: list[dict], now: datetime, config: dict) -> s
         day_blocks.append(
             f'<details class="day"{opened}>\n<summary><span class="day-name">{heading}</span> '
             f"{tally_html(len(by_day[day]))}</summary>\n"
-            f"{sections_html(by_day[day], timezone, clock_time, show_empty=False)}\n</details>"
+            f"{sections_html(by_day[day], timezone, clock_time, False, config["SECTION_ORDER"])}\n</details>"
         )
     days_html = "\n".join(day_blocks) or '<p class="nothing">No past days yet.</p>'
 

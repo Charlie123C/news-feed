@@ -16,7 +16,14 @@ on:
     - cron: "0 19 * * *"
     - cron: "45 19 * * *"
   # Adds a "Run workflow" button on the Actions tab so you can build any time.
+  # Tick the box when you're pressing the button INSTEAD of the automatic morning run
+  # (for example because GitHub didn't start it). Leave it unticked for a quick refresh.
   workflow_dispatch:
+    inputs:
+      morning_edition:
+        description: "This is today's morning page (tick if the automatic run didn't happen)"
+        type: boolean
+        default: false
 
 # Both workflows edit data/seen.json. Sharing one group name means GitHub
 # makes them take turns instead of running at the same time.
@@ -47,14 +54,14 @@ jobs:
       - name: Install the two Python packages
         run: pip install -r requirements.txt
 
-      # --scheduled is only added for the automatic morning run. It tells the script
-      # "this is today's edition", which is how stories never repeat or go missing.
-      # Pressing Run workflow by hand shows the last 24 hours instead.
+      # --scheduled is added for the automatic morning run, or when the "morning page"
+      # box is ticked. It tells the script "this is today's edition", which is how
+      # stories never repeat or go missing. Without it, the page shows the last 24 hours.
       - name: Fetch the feeds and build the page
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python build.py daily ${{ github.event_name == 'schedule' && '--scheduled' || '' }}
+        run: python build.py daily ${{ (github.event_name == 'schedule' || inputs.morning_edition) && '--scheduled' || '' }}
 
       # "!cancelled()" means: run this even if the step above ended with an error.
       # If a pull request was merged while this job was running, the first push is

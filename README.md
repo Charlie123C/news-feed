@@ -26,6 +26,14 @@ on two mornings and never falls between them, even when GitHub starts late. If y
 press **Run workflow** yourself during the day, that page shows the last 24 hours
 and doesn't count as a morning edition. "Past days" keeps the last 30 days.
 
+**Order of the page:** the individual writers' newsletters come first (Builders),
+then BBC and ABC (Business), then the AI labs (Launches). Change it by moving
+the lines under `SECTION_ORDER` in `config.yaml`.
+
+**At most 4 stories per source:** the daily page shows the newest 4 from each
+source, so a busy feed can't bury the rest. Anything over that is still in "Past
+days". Change the number with `MAX_STORIES_PER_SOURCE` in `config.yaml`.
+
 ## Add or remove a source
 
 Open `sources.yaml`. Each source is one line:
@@ -82,7 +90,9 @@ it stayed quiet about, so you can see what the filter is doing.
    **Actions** tab. A red ✗ next to a run means it failed. Click it, click the
    red step, and read the last few lines. GitHub also emails you when a run fails.
 3. **Run it right now:** Actions tab, click **Daily build** on the left, then
-   **Run workflow**. Takes about a minute.
+   **Run workflow**. Takes about a minute. If you're doing this because the
+   automatic morning run didn't happen, tick **This is today's morning page**
+   first, so the next morning carries on from where this one stopped.
 4. **No Telegram alerts?** Send a test: Actions tab, **Hourly launch check**,
    **Run workflow**, tick **Send a test Telegram message**, **Run workflow**.
    If no message arrives, open that run. It says either "Telegram secrets are

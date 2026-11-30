@@ -91,6 +91,19 @@ def pick_daily_stories(state: dict, now: datetime, window_hours: int, scheduled:
     return picked
 
 
+def keep_newest_per_source(stories: list[dict], limit: int) -> list[dict]:
+    """Trims the page to the newest `limit` stories from each source, so one busy feed
+    can't bury the rest. Trimmed stories aren't lost: they still appear in Past days."""
+    shown_per_source: dict = {}
+    kept = []
+    for story in sorted(stories, key=lambda item: item["published"], reverse=True):
+        shown_so_far = shown_per_source.get(story["source"], 0)
+        if shown_so_far < limit:
+            shown_per_source[story["source"]] = shown_so_far + 1
+            kept.append(story)
+    return kept
+
+
 def morning_build_already_done(state: dict, now: datetime) -> bool:
     last_morning_build = state.get("last_scheduled_build")
     if not last_morning_build:
@@ -126,7 +139,8 @@ def run_daily(args, config: dict, now: datetime) -> None:
     failed = fetch_all(sources, state, now, config["LOOKBACK_DAYS"]) + skipped_sources
     stay_quiet_after_recovery(state)
 
-    todays_stories = pick_daily_stories(state, now, args.hours or config["DAILY_WINDOW_HOURS"], args.scheduled)
+    in_window = pick_daily_stories(state, now, args.hours or config["DAILY_WINDOW_HOURS"], args.scheduled)
+    todays_stories = keep_newest_per_source(in_window, config["MAX_STORIES_PER_SOURCE"])
 
     # The page is written before any alert goes out, so if building the page fails
     # nothing has been sent that we'd then forget about.
@@ -137,7 +151,10 @@ def run_daily(args, config: dict, now: datetime) -> None:
         page.render_archive_page(list(state["items"].values()), now, config),
         config,
     )
-    print(f"Page built in {output_dir}: {len(todays_stories)} stories, {len(failed)} failed sources")
+    print(
+        f"Page built in {output_dir}: {len(todays_stories)} stories shown, "
+        f"{len(in_window) - len(todays_stories)} more in Past days, {len(failed)} failed sources"
+    )
     if not config["X_LIST_URL"]:
         print("Reminder: X_LIST_URL in config.yaml is empty, so the X List button just opens x.com")
 
