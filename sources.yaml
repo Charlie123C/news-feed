@@ -28,7 +28,9 @@ sources:
   # and notes (about 3 a day), change the url to https://simonwillison.net/atom/everything/
   - {name: "Simon Willison", url: "https://simonwillison.net/atom/entries/", section: builders, launch: false}
   - {name: "Lenny's Newsletter", url: "https://www.lennysnewsletter.com/feed", section: builders, launch: false}
-  - {name: "Import AI", url: "https://importai.substack.com/feed", section: builders, launch: false}
+  # Import AI is on Substack (importai.substack.com/feed), but Substack kept refusing
+  # GitHub's servers. Jack Clark's own site carries the same posts, so we read that.
+  - {name: "Import AI", url: "https://jack-clark.net/feed/", section: builders, launch: false}
   # Emil's blog (emilkowal.ski) has no feed, skipped for v1.
   # AI with Remy's newsletter (aiwithremy.com) has no feed either (checked 30 Nov 2026).
   # VASS: placeholder, feed URL to be confirmed.
