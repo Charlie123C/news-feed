@@ -20,6 +20,20 @@ LOOKBACK_DAYS: 7
 # How many past days the archive page keeps.
 ARCHIVE_DAYS: 30
 
+# The order of the three sections on the page, top to bottom.
+#   builders = the individual writers' newsletters and blogs
+#   business = BBC and ABC
+#   launches = the AI labs (OpenAI, Google, Anthropic, Claude Code)
+# To reorder, move the lines. Keep all three.
+SECTION_ORDER:
+  - builders
+  - business
+  - launches
+
+# The daily page shows at most this many stories from each source: the newest ones.
+# Anything over the limit is still in "Past days". Use a big number like 99 for no limit.
+MAX_STORIES_PER_SOURCE: 4
+
 # A launch only triggers a Telegram alert if it was published within this many hours.
 # Stops a flood of old alerts the first time the project runs.
 ALERT_MAX_AGE_HOURS: 48

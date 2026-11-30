@@ -31,6 +31,8 @@ DEFAULT_CONFIG = {
     "DAILY_WINDOW_HOURS": 24,
     "LOOKBACK_DAYS": 7,
     "ARCHIVE_DAYS": 30,
+    "MAX_STORIES_PER_SOURCE": 4,
+    "SECTION_ORDER": ["builders", "business", "launches"],
     "ALERT_MAX_AGE_HOURS": 48,
     "ALERT_KEYWORDS": [
         "introducing", "introduce", "announcing", "announce", "launch", "release",
@@ -102,6 +104,13 @@ def load_config() -> dict:
     except Exception:
         warn(f"config.yaml: TIMEZONE {config['TIMEZONE']!r} isn't a real timezone. Using Australia/Sydney.")
         config["TIMEZONE"] = DEFAULT_CONFIG["TIMEZONE"]
+
+    if sorted(config["SECTION_ORDER"]) != sorted(page.SECTION_KEYS):
+        warn(
+            "config.yaml: SECTION_ORDER must list builders, business and launches once each. "
+            f"Using the default order: {', '.join(DEFAULT_CONFIG['SECTION_ORDER'])}"
+        )
+        config["SECTION_ORDER"] = list(DEFAULT_CONFIG["SECTION_ORDER"])
 
     config["X_LIST_URL"] = tidy_x_list_url(config["X_LIST_URL"])
     return config
