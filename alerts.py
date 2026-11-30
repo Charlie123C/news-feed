@@ -54,7 +54,16 @@ def mark_all_as_alerted(state: dict) -> None:
         item["alerted"] = True
 
 
-def send_launch_alerts(state: dict, now: datetime, max_age_hours: int) -> tuple[int, int]:
+def title_is_alert_worthy(title: str, keywords: list[str]) -> bool:
+    """True if the title contains any alert word. An empty word list means "alert on everything"."""
+    wanted = [word.strip().lower() for word in keywords if word.strip()]
+    if not wanted:
+        return True
+    lowered = title.lower()
+    return any(word in lowered for word in wanted)
+
+
+def send_launch_alerts(state: dict, now: datetime, max_age_hours: int, keywords: list[str]) -> tuple[int, int]:
     """Alerts for launch stories that haven't been alerted yet. Returns (sent, rejected).
 
     Each story carries an "alerted" flag in seen.json, which is what prevents duplicates.
@@ -70,6 +79,12 @@ def send_launch_alerts(state: dict, now: datetime, max_age_hours: int) -> tuple[
     for item in pending:
         if item["published"] < newest_allowed_age:
             item["alerted"] = True  # too old to be news, quietly mark as handled
+            continue
+        if not title_is_alert_worthy(item["title"], keywords):
+            # Customer stories, research notes and routine version bumps land here.
+            # They still appear on the page; they just don't ping the phone.
+            item["alerted"] = True
+            print(f"  no alert (no alert word in the title): {item['title']}")
             continue
         if not telegram_is_configured():
             print(f"  Telegram secrets not set, alert skipped for now: {item['title']}")

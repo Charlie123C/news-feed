@@ -32,6 +32,10 @@ DEFAULT_CONFIG = {
     "LOOKBACK_DAYS": 7,
     "ARCHIVE_DAYS": 30,
     "ALERT_MAX_AGE_HOURS": 48,
+    "ALERT_KEYWORDS": [
+        "introducing", "introduce", "announcing", "announce", "launch", "release",
+        "now available", "generally available", "rolling out", "rolls out", "new model", "unveil",
+    ],
 }
 
 
@@ -82,12 +86,12 @@ def load_config() -> dict:
             if key not in loaded:
                 warn(f"config.yaml is missing {key}. Using the default: {default!r}")
             continue
-        is_number_setting = isinstance(default, int)
-        valid = (
-            isinstance(value, int) and not isinstance(value, bool) and value > 0
-            if is_number_setting
-            else isinstance(value, str)
-        )
+        if isinstance(default, list):
+            valid = isinstance(value, list) and all(isinstance(word, str) for word in value)
+        elif isinstance(default, int):
+            valid = isinstance(value, int) and not isinstance(value, bool) and value > 0
+        else:
+            valid = isinstance(value, str)
         if not valid:
             warn(f"config.yaml: {key} has an unusable value ({value!r}). Using the default: {default!r}")
             continue

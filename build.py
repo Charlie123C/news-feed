@@ -142,7 +142,7 @@ def run_daily(args, config: dict, now: datetime) -> None:
         print("Reminder: X_LIST_URL in config.yaml is empty, so the X List button just opens x.com")
 
     # Launches spotted by the daily build get alerted too, in case the hourly check hasn't run yet.
-    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"])
+    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"], config["ALERT_KEYWORDS"])
     print(f"{sent} alerts sent")
 
     if not args.no_save:
@@ -160,7 +160,7 @@ def run_launches(args, config: dict, now: datetime) -> None:
     fetch_all([source for source in sources if source["launch"]], state, now, config["LOOKBACK_DAYS"])
     stay_quiet_after_recovery(state)
 
-    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"])
+    sent, rejected = alerts.send_launch_alerts(state, now, config["ALERT_MAX_AGE_HOURS"], config["ALERT_KEYWORDS"])
     print(f"{sent} alerts sent")
 
     if not args.no_save:

@@ -13,7 +13,8 @@ Actions and GitHub Pages, with no AI and no paid services.
   GitHub sometimes skips a scheduled run, so there is a backup run 45 minutes later
   that only does anything if the first one didn't happen.
 - **Hourly launch check** (`.github/workflows/launch-check.yml`) looks only at the
-  sources marked `launch: true` and sends a Telegram alert for anything new.
+  sources marked `launch: true` and sends a Telegram alert for a new story when its
+  title sounds like a launch (see "Change which launches ping you" below).
 - **Check settings** (`.github/workflows/check-settings.yml`) runs on every pull
   request and looks for typos in `sources.yaml` and `config.yaml` before you merge.
 - **`data/seen.json`** is the memory: every story already seen, and whether it has
@@ -53,6 +54,22 @@ edited the same way.
 
 If you edit on your computer instead, run `git pull` first. The workflows commit to
 `data/seen.json` on GitHub every day, so your local copy is always behind.
+
+## Change which launches ping you
+
+The launch sources publish about 4 things a day, and most are customer stories,
+research posts or small version bumps. So Telegram only pings when the story's
+**title** contains one of the words in `ALERT_KEYWORDS` in `config.yaml`
+("introducing", "now available", "launch" and so on). On real data that is about
+4 pings a week. Every story still shows on the page either way.
+
+- **More alerts:** add a word or phrase on its own line, e.g. `  - gpt-`.
+- **Fewer alerts:** delete a line.
+- **Alert on everything:** replace the whole list with `ALERT_KEYWORDS: []`.
+
+The trade-off: a launch whose title has none of the words will not ping you. It
+will still be on the next morning's page. The hourly run's log lists every story
+it stayed quiet about, so you can see what the filter is doing.
 
 ## Check if something broke
 
