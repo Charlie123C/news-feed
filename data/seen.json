@@ -1,5 +1,15 @@
 {
  "items": {
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
+   "alerted": true,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": true,
+   "published": "2026-11-30T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
   "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -19,6 +29,16 @@
    "source": "Google AI",
    "title": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+  },
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": true,
+   "published": "2026-11-30T15:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
   "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
    "alerted": true,
@@ -120,6 +140,16 @@
    "title": "How Intentful uses dots to make more time for growth",
    "url": "https://openai.com/business/customer-stories/intentful-dots"
   },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+   "alerted": true,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": true,
+   "published": "2026-11-30T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026"
+  },
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -129,6 +159,16 @@
    "source": "OpenAI",
    "title": "Richpanel helps companies automate 50% of support in 30 days",
    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+  },
+  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+   "alerted": true,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": true,
+   "published": "2026-11-30T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
   },
   "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
    "alerted": true,
@@ -159,6 +199,16 @@
    "source": "OpenAI",
    "title": "OpenAI and Cisco introduce Shirudo",
    "url": "https://openai.com/index/introducing-shirudo"
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+   "alerted": true,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": true,
+   "published": "2026-11-30T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
   },
   "https://openai.com/index/searching-for-distant-planets-with-astra": {
    "alerted": true,
@@ -490,6 +540,126 @@
    "title": "Salmon industry offers $20m in compensation for antibiotic use",
    "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328"
   },
+  "https://www.abc.net.au/news/2026-12-01/dapto-homes-acquired-for-motorway-ramps/107441732": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T19:41:16+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Motorway upgrade forces couple from home of nearly 70 years",
+   "url": "https://www.abc.net.au/news/2026-12-01/dapto-homes-acquired-for-motorway-ramps/107441732"
+  },
+  "https://www.abc.net.au/news/2026-12-01/east-gippsland-food-security-cost-of-living-middle-class/107187498": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T19:32:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Volunteers fill gap as report shows middle-class need for food support",
+   "url": "https://www.abc.net.au/news/2026-12-01/east-gippsland-food-security-cost-of-living-middle-class/107187498"
+  },
+  "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T13:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Energy market operator warns reliability at risk if renewable rollout runs over",
+   "url": "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724"
+  },
+  "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T13:01:18+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "House prices post steepest fall in at least 40 years",
+   "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+  },
+  "https://www.abc.net.au/news/2026-12-01/inpex-ichthys-lng-gas-plant-infrared-camera-shows-pollution-nt/107426526": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T20:41:24+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Specialised camera captures pollution spewing into air over LNG plant",
+   "url": "https://www.abc.net.au/news/2026-12-01/inpex-ichthys-lng-gas-plant-infrared-camera-shows-pollution-nt/107426526"
+  },
+  "https://www.abc.net.au/news/2026-12-01/mount-gambier-wheelchair-user-finds-humiliating-parking-sticker/107442238": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T19:15:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Wheelchair user finds 'humiliating' parking sticker on her car",
+   "url": "https://www.abc.net.au/news/2026-12-01/mount-gambier-wheelchair-user-finds-humiliating-parking-sticker/107442238"
+  },
+  "https://www.abc.net.au/news/2026-12-01/tasmania-liberty-bell-bay-smelter-concessions-rti/107337568": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T18:37:36+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Internal documents reveal concession wishlist in deal to buy failed smelter",
+   "url": "https://www.abc.net.au/news/2026-12-01/tasmania-liberty-bell-bay-smelter-concessions-rti/107337568"
+  },
+  "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T19:36:29+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
+   "url": "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066"
+  },
+  "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T20:28:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Anthropic-backed data centre in Queensland put on pause",
+   "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382"
+  },
+  "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T19:38:20+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Western Sydney locals fight data centre planned 'next to where' people live",
+   "url": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452"
+  },
+  "https://www.abc.net.au/news/2026-12-01/what-are-ultraprocessed-foods-what-to-avoid/107293312": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T18:30:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Experts say we're 'lab rats' in world of ultra-processed foods",
+   "url": "https://www.abc.net.au/news/2026-12-01/what-are-ultraprocessed-foods-what-to-avoid/107293312"
+  },
+  "https://www.abc.net.au/news/2026-12-01/wyndham-port-first-point-of-entry-kimberley-cotton/107436600": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T21:02:23+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "WA cotton growers await critical port upgrades",
+   "url": "https://www.abc.net.au/news/2026-12-01/wyndham-port-first-point-of-entry-kimberley-cotton/107436600"
+  },
   "https://www.bbc.co.uk/news/articles/c52e8k19y94mo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -499,6 +669,16 @@
    "source": "BBC Business",
    "title": "Why is there a shortage of 'wizard' elevator mechanics?",
    "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T18:28:22+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "East Midlands Railway to enter public ownership in May",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6174w90yr4eo": {
    "alerted": false,
@@ -639,6 +819,16 @@
    "source": "BBC Business",
    "title": "Why tiny cars are taking off across Europe",
    "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cmy0ey401g65o": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T18:40:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o": {
    "alerted": false,
@@ -820,6 +1010,16 @@
    "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
    "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude"
   },
+  "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T16:02:00+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+  },
   "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives": {
    "alerted": false,
    "first_seen": "2026-11-30T08:03:00+00:00",
@@ -829,6 +1029,16 @@
    "source": "Lenny's Newsletter",
    "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
    "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives"
+  },
+  "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with": {
+   "alerted": false,
+   "first_seen": "2026-11-30T22:11:23+00:00",
+   "launch": false,
+   "published": "2026-11-30T13:04:13+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+   "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
   },
   "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate": {
    "alerted": false,
