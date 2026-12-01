@@ -1,23 +1,21 @@
 # Builds the news page once a day and puts it on GitHub Pages.
 #
-# GitHub's clock is UTC and ignores daylight saving:
-#   19:00 UTC = 6am in Sydney during daylight saving (Oct to Apr)
-#             = 5am in Sydney in winter (Apr to Oct)
-# Scheduled runs often start 5 to 40 minutes late. That's normal.
-#
-# GitHub occasionally skips a scheduled run altogether when it's busy, so there is
-# a second, backup time 45 minutes later. If the first run already built today's
-# page, the backup notices and does nothing (it takes about 20 seconds).
+# WHO STARTS IT
+# 1. The outside timer (cron-job.org) presses "Run workflow" at 6am Sydney time, all
+#    year round, with the "morning page" box ticked. This is the normal route. It was
+#    added because GitHub's own scheduler never fired on this repo.
+# 2. GitHub's own schedule below is a fallback two hours later. If the morning page
+#    was already built it does nothing. 21:00 UTC is 8am Sydney in summer, 7am in winter.
+# 3. You, with the Run workflow button, any time.
 
 name: Daily build
 
 on:
   schedule:
-    - cron: "0 19 * * *"
-    - cron: "45 19 * * *"
+    - cron: "0 21 * * *"
   # Adds a "Run workflow" button on the Actions tab so you can build any time.
-  # Tick the box when you're pressing the button INSTEAD of the automatic morning run
-  # (for example because GitHub didn't start it). Leave it unticked for a quick refresh.
+  # The outside timer ticks this box. Tick it yourself only if you're pressing the
+  # button INSTEAD of the automatic morning run. Leave it unticked for a quick refresh.
   workflow_dispatch:
     inputs:
       morning_edition:
@@ -54,14 +52,16 @@ jobs:
       - name: Install the two Python packages
         run: pip install -r requirements.txt
 
-      # --scheduled is added for the automatic morning run, or when the "morning page"
-      # box is ticked. It tells the script "this is today's edition", which is how
-      # stories never repeat or go missing. Without it, the page shows the last 24 hours.
+      # --scheduled means "this is today's morning edition", which is how stories never
+      # repeat or go missing. It's added when the "morning page" box is ticked (the
+      # outside timer does that) and for GitHub's own schedule, which also gets
+      # --fallback so it only builds if nobody else has today.
+      # With neither, the page simply shows the last 24 hours.
       - name: Fetch the feeds and build the page
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python build.py daily ${{ (github.event_name == 'schedule' || inputs.morning_edition) && '--scheduled' || '' }}
+        run: python build.py daily ${{ github.event_name == 'schedule' && '--scheduled --fallback' || (inputs.morning_edition && '--scheduled' || '') }}
 
       # "!cancelled()" means: run this even if the step above ended with an error.
       # If a pull request was merged while this job was running, the first push is
