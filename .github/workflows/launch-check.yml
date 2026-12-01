@@ -1,7 +1,9 @@
 # Checks only the "launch" sources once an hour and sends a Telegram
 # message for anything new. It does not rebuild the page.
 #
-# Runs at half past each hour so it never lands on top of the daily build (19:00 UTC).
+# The outside timer (cron-job.org) starts it at quarter past each hour. GitHub's own
+# schedule below (half past) is a fallback; if both run, the second one finds nothing
+# new and sends nothing.
 
 name: Hourly launch check
 

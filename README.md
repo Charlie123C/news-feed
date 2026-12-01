@@ -7,11 +7,11 @@ Actions and GitHub Pages, with no AI and no paid services.
 ## How it works
 
 - **`sources.yaml`** lists the feeds. **`config.yaml`** holds the settings (including `X_LIST_URL`).
-- **Daily build** (`.github/workflows/daily-build.yml`) runs at 19:00 UTC. That is
-  **6am Sydney during daylight saving and 5am in winter**, because GitHub's clock
-  ignores daylight saving. It fetches every feed, builds the page and publishes it.
-  GitHub sometimes skips a scheduled run, so there is a backup run 45 minutes later
-  that only does anything if the first one didn't happen.
+- **Daily build** (`.github/workflows/daily-build.yml`) fetches every feed, builds
+  the page and publishes it. It is started at **6am Sydney time, all year**, by an
+  outside timer (see "The outside timer" below), because GitHub's own scheduler
+  never fired on this repo. GitHub's schedule is kept as a fallback two hours
+  later (8am in summer, 7am in winter) and does nothing if the page was already built.
 - **Hourly launch check** (`.github/workflows/launch-check.yml`) looks only at the
   sources marked `launch: true` and sends a Telegram alert for a new story when its
   title sounds like a launch (see "Change which launches ping you" below).
@@ -63,6 +63,32 @@ edited the same way.
 If you edit on your computer instead, run `git pull` first. The workflows commit to
 `data/seen.json` on GitHub every day, so your local copy is always behind.
 
+## The outside timer
+
+GitHub is supposed to start the workflows on a schedule, but on this repo it never
+did. So a free service, [cron-job.org](https://cron-job.org), presses the **Run
+workflow** button instead, using two jobs in your cron-job.org account:
+
+| Job | When (Sydney time) | What it starts |
+|---|---|---|
+| News feed: morning page | Every day at 6:00am | Daily build, with the "morning page" box ticked |
+| News feed: launch check | Every hour at quarter past | Hourly launch check |
+
+It is allowed to do that by a GitHub access token called `news-feed-timer`, which
+can only start workflows on this one repo. It cannot read or change anything else.
+
+**The token expires.** GitHub emails you about a week before. When it does:
+
+1. On GitHub: profile picture, **Settings**, **Developer settings**, **Personal
+   access tokens**, **Fine-grained tokens**, click `news-feed-timer`, **Regenerate
+   token**, and copy the new one.
+2. On cron-job.org: open each of the two jobs, go to the **Advanced** tab, and
+   replace the part after `Bearer ` in the `Authorization` header. Save.
+
+**If the page stops updating,** look at cron-job.org first. Each job shows its
+last runs. `204` means GitHub accepted it. `401` means the token has expired or
+was pasted wrongly. `404` means the token can't see this repo.
+
 ## Change which launches ping you
 
 The launch sources publish about 4 things a day, and most are customer stories,
@@ -107,7 +133,7 @@ it stayed quiet about, so you can see what the filter is doing.
 Things that fix themselves, so you don't need to do anything:
 
 - One feed being down. The others still load and the page still builds.
-- A missed morning run. The backup run, or the next morning, catches up (up to 2 days).
+- A missed morning run. GitHub's fallback, or the next morning, catches up (up to 2 days).
 - A damaged `data/seen.json`. The build starts a fresh one and stays quiet on
   alerts for that run rather than risk sending duplicates.
 - A setting deleted from `config.yaml`. The default is used.

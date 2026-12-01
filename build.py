@@ -33,10 +33,14 @@ import store
 MAX_CATCH_UP_HOURS = 48
 # A story that shows up in its feed late can still make the page if it's newer than this.
 LATE_ARRIVAL_MAX_AGE_HOURS = 72
-# GitHub sometimes drops a scheduled run, so the workflow has a backup run 45 minutes
-# after the main one. If the morning build already happened within this many hours,
-# the backup does nothing.
-SAME_MORNING_HOURS = 12
+# The morning page is normally built by the outside timer (cron-job.org) at 6am Sydney.
+# If someone triggers the morning edition again within this many hours (a second timer
+# job, or you pressing the button with the box ticked), it does nothing.
+SAME_MORNING_HOURS = 3
+# GitHub's own schedule is only a fallback, a couple of hours after the outside timer.
+# It does nothing if a morning page was already built within this many hours, so it
+# only acts on a day when the outside timer didn't.
+FALLBACK_SKIP_HOURS = 20
 
 
 def fetch_all(sources: list[dict], state: dict, now: datetime, lookback_days: int) -> list[str]:
@@ -104,11 +108,11 @@ def keep_newest_per_source(stories: list[dict], limit: int) -> list[dict]:
     return kept
 
 
-def morning_build_already_done(state: dict, now: datetime) -> bool:
+def morning_build_already_done(state: dict, now: datetime, within_hours: int) -> bool:
     last_morning_build = state.get("last_scheduled_build")
     if not last_morning_build:
         return False
-    return now - datetime.fromisoformat(last_morning_build) < timedelta(hours=SAME_MORNING_HOURS)
+    return now - datetime.fromisoformat(last_morning_build) < timedelta(hours=within_hours)
 
 
 def stay_quiet_after_recovery(state: dict) -> None:
@@ -131,8 +135,9 @@ def report_rejected_alerts(rejected: int) -> None:
 def run_daily(args, config: dict, now: datetime) -> None:
     sources, skipped_sources = settings.load_sources()
     state = store.load_state()
-    if args.scheduled and morning_build_already_done(state, now):
-        print("This morning's page was already built, so this backup run has nothing to do.")
+    skip_window_hours = FALLBACK_SKIP_HOURS if args.fallback else SAME_MORNING_HOURS
+    if args.scheduled and morning_build_already_done(state, now, skip_window_hours):
+        print("Today's morning page was already built, so this run has nothing to do.")
         return
 
     print("Fetching all sources")
@@ -212,7 +217,12 @@ def main() -> None:
     parser.add_argument(
         "--scheduled",
         action="store_true",
-        help="this is the automatic morning build (GitHub adds this itself, you never need to)",
+        help="this is the morning edition (the workflow adds this itself, you never need to)",
+    )
+    parser.add_argument(
+        "--fallback",
+        action="store_true",
+        help="with --scheduled: only build if no morning page was built today (used by GitHub's own schedule)",
     )
     args = parser.parse_args()
 
