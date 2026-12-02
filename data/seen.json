@@ -40,6 +40,16 @@
    "title": "We're rolling out a new model training control for Search Services History.",
    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+   "alerted": true,
+   "first_seen": "2026-12-02T14:00:11+00:00",
+   "launch": true,
+   "published": "2026-12-01T17:01:46+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
   "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -59,6 +69,16 @@
    "source": "Google DeepMind",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  },
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+   "alerted": true,
+   "first_seen": "2026-12-02T14:00:11+00:00",
+   "launch": true,
+   "published": "2026-12-01T16:58:29+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
   },
   "https://github.com/anthropics/claude-code/releases/tag/v2.1.331": {
    "alerted": true,
@@ -89,6 +109,16 @@
    "source": "Claude Code",
    "title": "v2.1.333",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.334": {
+   "alerted": true,
+   "first_seen": "2026-12-02T14:00:11+00:00",
+   "launch": true,
+   "published": "2026-12-01T22:12:28+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.334",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
   },
   "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
    "alerted": false,
@@ -219,6 +249,16 @@
    "source": "OpenAI",
    "title": "OpenAI and Cisco introduce Shirudo",
    "url": "https://openai.com/index/introducing-shirudo"
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+   "alerted": true,
+   "first_seen": "2026-12-02T14:00:11+00:00",
+   "launch": true,
+   "published": "2026-12-01T16:30:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026"
   },
   "https://openai.com/index/people-must-remain-in-control-of-the-future": {
    "alerted": true,
