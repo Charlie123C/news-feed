@@ -10,6 +10,7 @@ import shutil
 from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -82,14 +83,29 @@ def page_shell(config: dict, title: str, body: str) -> str:
 
 def story_html(item: dict, time_label: str, timezone: ZoneInfo) -> str:
     published = datetime.fromisoformat(item["published"]).astimezone(timezone)
+    tags = ""
+    if item.get("new"):
+        tags += '<span class="tag tag-new">New</span>'
+    if links_to_code(item["url"]):
+        tags += '<span class="tag">code</span>'
     # The link wraps the title AND the source/time line, so the whole row is tappable.
     return (
         f'<li><a class="story" href="{escape(item["url"], quote=True)}" rel="noopener">'
         f'<span class="story-title">{escape(item["title"])}</span>'
-        f'<span class="story-meta"><span class="source">{escape(item["source"])}</span>'
+        f'<span class="story-meta">{tags}<span class="source">{escape(item["source"])}</span>'
         f'<time datetime="{published.isoformat()}">{escape(time_label)}</time></span>'
         "</a></li>"
     )
+
+
+def links_to_code(url: str) -> bool:
+    """GitHub links open code or release notes, not an article, so they get a "code" tag."""
+    return (urlparse(url).hostname or "").removeprefix("www.") == "github.com"
+
+
+def count_new(items: list[dict]) -> int:
+    """Builders also shows older posts from this week. Only stories without "new": False count as new."""
+    return sum(1 for item in items if item.get("new", True))
 
 
 def tally_html(count: int) -> str:
@@ -141,7 +157,7 @@ def render_daily_page(items: list[dict], failed_sources: list[str], now: datetim
 
     body = f"""<header class="masthead">
 <h1>{local_now.strftime('%A')} <span class="date">{long_date(local_now)}</span></h1>
-<p class="count">{story_count_label(len(items))}</p>
+<p class="count">{story_count_label(count_new(items))}</p>
 <nav class="actions">
 <a class="button" href="{escape(x_list_url, quote=True)}" rel="noopener">Check my X List</a>
 <a class="quiet-link" href="archive.html">Past days</a>

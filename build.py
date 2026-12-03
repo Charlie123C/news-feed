@@ -108,6 +108,21 @@ def keep_newest_per_source(stories: list[dict], limit: int) -> list[dict]:
     return kept
 
 
+def add_builders_week(todays_stories: list[dict], state: dict, now: datetime, days: int, limit: int) -> list[dict]:
+    """Writers post once or twice a week, so a 24-hour window often leaves Builders empty.
+    Builders instead shows each writer's latest posts from the last `days` days, and marks
+    the ones that are new on this page. The other sections stay as they are."""
+    new_urls = {story["url"] for story in todays_stories}
+    cutoff = (now - timedelta(days=days)).isoformat(timespec="seconds")
+    recent_builders = [
+        item for item in state["items"].values()
+        if item["section"] == "builders" and (item["published"] >= cutoff or item["url"] in new_urls)
+    ]
+    # Copies, so the "new" flag never ends up saved in seen.json.
+    builders = [{**item, "new": item["url"] in new_urls} for item in keep_newest_per_source(recent_builders, limit)]
+    return [story for story in todays_stories if story["section"] != "builders"] + builders
+
+
 def morning_build_already_done(state: dict, now: datetime, within_hours: int) -> bool:
     last_morning_build = state.get("last_scheduled_build")
     if not last_morning_build:
@@ -146,13 +161,16 @@ def run_daily(args, config: dict, now: datetime) -> None:
 
     in_window = pick_daily_stories(state, now, args.hours or config["DAILY_WINDOW_HOURS"], args.scheduled)
     todays_stories = keep_newest_per_source(in_window, config["MAX_STORIES_PER_SOURCE"])
+    page_stories = add_builders_week(
+        todays_stories, state, now, config["BUILDERS_DAYS"], config["MAX_STORIES_PER_SOURCE"]
+    )
 
     # The page is written before any alert goes out, so if building the page fails
     # nothing has been sent that we'd then forget about.
     output_dir = settings.PROJECT_DIR / args.out
     page.write_site(
         output_dir,
-        page.render_daily_page(todays_stories, failed, now, config),
+        page.render_daily_page(page_stories, failed, now, config),
         page.render_archive_page(list(state["items"].values()), now, config),
         config,
     )

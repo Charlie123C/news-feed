@@ -34,6 +34,11 @@ SECTION_ORDER:
 # Anything over the limit is still in "Past days". Use a big number like 99 for no limit.
 MAX_STORIES_PER_SOURCE: 4
 
+# Writers post once or twice a week, so Builders shows each writer's posts from the
+# last this-many days (still at most MAX_STORIES_PER_SOURCE each). Posts that are new
+# since the last page get a "New" tag.
+BUILDERS_DAYS: 7
+
 # A launch only triggers a Telegram alert if it was published within this many hours.
 # Stops a flood of old alerts the first time the project runs.
 ALERT_MAX_AGE_HOURS: 48

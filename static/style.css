@@ -188,6 +188,21 @@ summary:focus-visible {
 .story-meta time {
   margin-left: 0.6em;
 }
+.tag {
+  display: inline-block;
+  margin-right: 0.5em;
+  padding: 0 0.4em;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  color: var(--haze);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  vertical-align: 0.05em;
+}
+.tag-new {
+  border-color: var(--dawn);
+  color: var(--dawn);
+}
 
 .nothing {
   margin: 0.9rem 0 0;

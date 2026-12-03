@@ -32,6 +32,7 @@ DEFAULT_CONFIG = {
     "LOOKBACK_DAYS": 7,
     "ARCHIVE_DAYS": 30,
     "MAX_STORIES_PER_SOURCE": 4,
+    "BUILDERS_DAYS": 7,
     "SECTION_ORDER": ["builders", "business", "launches"],
     "ALERT_MAX_AGE_HOURS": 48,
     "ALERT_KEYWORDS": [
