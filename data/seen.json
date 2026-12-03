@@ -10,6 +10,16 @@
    "title": "3 Gemini holiday trends — and prompts to try",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
   },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
+   "alerted": false,
+   "first_seen": "2026-12-03T23:46:09+00:00",
+   "launch": true,
+   "published": "2026-12-03T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  },
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -1379,6 +1389,26 @@
    "source": "ABC News Business",
    "title": "Learning the cello 'hell and heaven' for Pedro Pascal in Behemoth!",
    "url": "https://www.abc.net.au/news/2026-12-04/pedro-pascal-and-the-music-behind-behemoth/107440272"
+  },
+  "https://www.abc.net.au/news/2026-12-04/wires-wildlife-carers-warn-of-illegal-possum-removal-businesses/107417756": {
+   "alerted": false,
+   "first_seen": "2026-12-03T23:46:09+00:00",
+   "launch": false,
+   "published": "2026-12-03T21:05:32+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Sydney residents pressured into paying thousands for possum removal",
+   "url": "https://www.abc.net.au/news/2026-12-04/wires-wildlife-carers-warn-of-illegal-possum-removal-businesses/107417756"
+  },
+  "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396": {
+   "alerted": false,
+   "first_seen": "2026-12-03T23:46:09+00:00",
+   "launch": false,
+   "published": "2026-12-03T23:38:27+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Breaking: Woolworths misled customers with fake discounts, court finds",
+   "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
   },
   "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o": {
    "alerted": false,
