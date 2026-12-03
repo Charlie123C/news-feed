@@ -26,6 +26,12 @@ on two mornings and never falls between them, even when GitHub starts late. If y
 press **Run workflow** yourself during the day, that page shows the last 24 hours
 and doesn't count as a morning edition. "Past days" keeps the last 30 days.
 
+**Builders shows the whole week:** the writers post once or twice a week, so the
+Builders section shows each writer's posts from the last 7 days instead of 24 hours.
+Posts that are new since the last page have a **New** tag. Change the number of days
+with `BUILDERS_DAYS` in `config.yaml`. Any story that links to GitHub (Emil's skills
+repo, Claude Code releases) has a **code** tag, because it opens code rather than an article.
+
 **Order of the page:** the individual writers' newsletters come first (Builders),
 then BBC and ABC (Business), then the AI labs (Launches). Change it by moving
 the lines under `SECTION_ORDER` in `config.yaml`.
