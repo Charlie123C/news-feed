@@ -11,7 +11,7 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-03T23:46:09+00:00",
    "launch": true,
    "published": "2026-12-03T17:00:00+00:00",
@@ -21,7 +21,7 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
   },
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-03T20:57:38+00:00",
    "launch": true,
    "published": "2026-12-03T18:00:00+00:00",
@@ -439,6 +439,16 @@
    "source": "OpenAI",
    "title": "Joint statement on transition to post-quantum cryptography",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+   "alerted": true,
+   "first_seen": "2026-12-05T18:21:05+00:00",
+   "launch": true,
+   "published": "2026-12-05T09:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
   },
   "https://openai.com/index/openai-aws-reinvent-2026": {
    "alerted": true,
@@ -1569,6 +1579,16 @@
    "source": "ABC News Business",
    "title": "Woolworths warns customers to brace for scams after data breach",
    "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300"
+  },
+  "https://www.anthropic.com/news/joint-statement-cryptography": {
+   "alerted": true,
+   "first_seen": "2026-12-05T18:21:05+00:00",
+   "launch": true,
+   "published": "2026-12-05T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
   },
   "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o": {
    "alerted": false,
