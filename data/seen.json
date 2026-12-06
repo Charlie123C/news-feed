@@ -1570,6 +1570,16 @@
    "title": "Warren Buffett's painfully simple investment strategy worked",
    "url": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590"
   },
+  "https://www.abc.net.au/news/2026-12-05/whyalla-steelworks-push-for-pre-christmas-sale/107465542": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T05:01:07+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "SA premier says Whyalla steelworks deal possible before Christmas",
+   "url": "https://www.abc.net.au/news/2026-12-05/whyalla-steelworks-push-for-pre-christmas-sale/107465542"
+  },
   "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -1579,6 +1589,56 @@
    "source": "ABC News Business",
    "title": "Woolworths warns customers to brace for scams after data breach",
    "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300"
+  },
+  "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+   "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938"
+  },
+  "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "RBA FOI documents reveal financial contagion fears",
+   "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292"
+  },
+  "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T23:21:30+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "PM says it is 'in the country's interests' for him to remain as leader",
+   "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048"
+  },
+  "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T18:30:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Delicacy most Aussies have never eaten could net millions for island",
+   "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544"
+  },
+  "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T19:05:35+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
+   "url": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852"
   },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
@@ -1670,6 +1730,16 @@
    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6174zezjlvzo": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-06T00:57:49+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -1689,6 +1759,16 @@
    "source": "BBC Business",
    "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
    "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-06T00:04:01+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "People going without heating due to 'diabolical' price of oil",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o": {
    "alerted": false,
@@ -1829,6 +1909,16 @@
    "source": "BBC Business",
    "title": "Open second bank account in case of cyber shutdown, Britons told",
    "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T12:20:06+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Community cafe tackles food poverty and isolation",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o": {
    "alerted": false,
@@ -2230,6 +2320,16 @@
    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
    "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cr8685y8q11qo": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T07:16:33+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -2530,6 +2630,16 @@
    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for"
   },
+  "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy": {
+   "alerted": false,
+   "first_seen": "2026-12-06T02:11:49+00:00",
+   "launch": false,
+   "published": "2026-12-05T17:02:08+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy"
+  },
   "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude": {
    "alerted": false,
    "first_seen": "2026-11-30T08:03:00+00:00",
@@ -2581,5 +2691,5 @@
    "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate"
   }
  },
- "last_scheduled_build": "2026-12-05T02:49:25+00:00"
+ "last_scheduled_build": "2026-12-06T02:11:49+00:00"
 }
