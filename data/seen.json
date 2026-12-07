@@ -40,6 +40,16 @@
    "title": "How agents are reshaping software engineering",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
   },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": {
+   "alerted": true,
+   "first_seen": "2026-12-07T23:08:26+00:00",
+   "launch": true,
+   "published": "2026-12-07T18:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
   "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -179,6 +189,16 @@
    "source": "Claude Code",
    "title": "v2.1.337",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.339": {
+   "alerted": true,
+   "first_seen": "2026-12-07T23:08:26+00:00",
+   "launch": true,
+   "published": "2026-12-07T21:23:46+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.339",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
   },
   "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
    "alerted": false,
