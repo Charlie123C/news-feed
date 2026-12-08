@@ -70,6 +70,16 @@
    "title": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
   },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": {
+   "alerted": true,
+   "first_seen": "2026-12-08T20:42:17+00:00",
+   "launch": true,
+   "published": "2026-12-08T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
    "alerted": true,
    "first_seen": "2026-11-30T22:11:23+00:00",
@@ -79,6 +89,16 @@
    "source": "Google AI",
    "title": "We're rolling out a new model training control for Search Services History.",
    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
+   "alerted": true,
+   "first_seen": "2026-12-08T20:42:17+00:00",
+   "launch": true,
+   "published": "2026-12-08T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
   },
   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
    "alerted": true,
@@ -109,6 +129,16 @@
    "source": "Google DeepMind",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  },
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+   "alerted": true,
+   "first_seen": "2026-12-08T20:42:17+00:00",
+   "launch": true,
+   "published": "2026-12-08T14:20:38+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
   },
   "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
    "alerted": true,
@@ -350,6 +380,16 @@
    "title": "Netomi unlocks the agentic web for the enterprise",
    "url": "https://openai.com/business/customer-stories/netomi-2026"
   },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+   "alerted": true,
+   "first_seen": "2026-12-08T20:42:17+00:00",
+   "launch": true,
+   "published": "2026-12-08T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
   "https://openai.com/business/customer-stories/pillsbury": {
    "alerted": true,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -479,6 +519,16 @@
    "source": "OpenAI",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+   "alerted": true,
+   "first_seen": "2026-12-08T20:42:17+00:00",
+   "launch": true,
+   "published": "2026-12-08T05:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access"
   },
   "https://openai.com/index/openai-aws-reinvent-2026": {
    "alerted": true,
