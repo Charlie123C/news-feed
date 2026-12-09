@@ -231,3 +231,31 @@ def write_site(output_dir: Path, daily_html: str, archive_html: str, config: dic
         ],
     }
     (output_dir / "manifest.webmanifest").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+
+def write_edition(output_dir: Path, stories: list[dict], now: datetime, config: dict) -> None:
+    """edition.json: the morning page's stories as data, read by HQ's News tab.
+    Same sections, same order, same "new" rule as the page, so the two never disagree."""
+    sections = []
+    for key in config["SECTION_ORDER"]:
+        in_section = sorted(
+            (story for story in stories if story["section"] == key),
+            key=lambda story: story["published"],
+            reverse=True,
+        )
+        sections.append({
+            "key": key,
+            "heading": SECTIONS[key][1],
+            "stories": [
+                {
+                    "title": story["title"],
+                    "url": story["url"],
+                    "source": story["source"],
+                    "published": story["published"],
+                    "new": story.get("new", True),
+                }
+                for story in in_section
+            ],
+        })
+    edition = {"version": 1, "built_at": now.isoformat(timespec="seconds"), "sections": sections}
+    (output_dir / "edition.json").write_text(json.dumps(edition, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
