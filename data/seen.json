@@ -1,5 +1,15 @@
 {
  "items": {
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
+   "alerted": true,
+   "first_seen": "2026-12-09T21:30:02+00:00",
+   "launch": true,
+   "published": "2026-12-09T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+  },
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
    "alerted": true,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -239,6 +249,16 @@
    "source": "Claude Code",
    "title": "v2.1.340",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.341": {
+   "alerted": true,
+   "first_seen": "2026-12-09T21:30:02+00:00",
+   "launch": true,
+   "published": "2026-12-09T20:25:55+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.341",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
   },
   "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
    "alerted": false,
@@ -500,6 +520,16 @@
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   },
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+   "alerted": true,
+   "first_seen": "2026-12-09T21:30:02+00:00",
+   "launch": true,
+   "published": "2026-12-09T09:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
   "https://openai.com/index/how-we-measure-alignment": {
    "alerted": true,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -539,6 +569,16 @@
    "source": "OpenAI",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  "https://openai.com/index/mazda-openai-automotive-design-astra": {
+   "alerted": true,
+   "first_seen": "2026-12-09T21:30:02+00:00",
+   "launch": true,
+   "published": "2026-12-09T16:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
   },
   "https://openai.com/index/millennium-expands-openai-access": {
    "alerted": true,
@@ -589,6 +629,16 @@
    "source": "OpenAI",
    "title": "The demand for frontier intelligence",
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  "https://openai.com/index/violence-interventions-in-chatgpt": {
+   "alerted": false,
+   "first_seen": "2026-12-09T21:30:02+00:00",
+   "launch": true,
+   "published": "2026-12-09T18:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
   },
   "https://openai.com/index/vulnerability-response-with-ai": {
    "alerted": true,
