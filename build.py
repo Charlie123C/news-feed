@@ -174,6 +174,7 @@ def run_daily(args, config: dict, now: datetime) -> None:
         page.render_archive_page(list(state["items"].values()), now, config),
         config,
     )
+    page.write_edition(output_dir, page_stories, now, config)
     print(
         f"Page built in {output_dir}: {len(todays_stories)} stories shown, "
         f"{len(in_window) - len(todays_stories)} more in Past days, {len(failed)} failed sources"

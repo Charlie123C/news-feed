@@ -17,6 +17,8 @@ Actions and GitHub Pages, with no AI and no paid services.
   title sounds like a launch (see "Change which launches ping you" below).
 - **Check settings** (`.github/workflows/check-settings.yml`) runs on every pull
   request and looks for typos in `sources.yaml` and `config.yaml` before you merge.
+- **`edition.json`** is published next to the page: the same stories as the morning page,
+  as data. HQ's News tab reads it. `page.write_edition` writes it, so the two always match.
 - **`data/seen.json`** is the memory: every story already seen, and whether it has
   been alerted. Both workflows update it. Don't edit it by hand.
 
