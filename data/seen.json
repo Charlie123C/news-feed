@@ -290,6 +290,16 @@
    "title": "Recommend Base UI's Drawer for drawers and bottom sheets (#55)",
    "url": "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad"
   },
+  "https://github.com/emilkowalski/skills/commit/5feb47473c2b4f0b160c7d82f5361e0669e6864f": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-09T22:41:41+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Stop auto-loaded skills from replying with only a greeting (#64)",
+   "url": "https://github.com/emilkowalski/skills/commit/5feb47473c2b4f0b160c7d82f5361e0669e6864f"
+  },
   "https://github.com/emilkowalski/skills/commit/c81f8e8a9c7bc36bd453c348050440f111cc527a": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2380,6 +2390,46 @@
    "title": "The 2027 AACTA Award nominations are out: Here's who made the list",
    "url": "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414"
   },
+  "https://www.abc.net.au/news/2026-12-10/adelaide-mildura-flights-return-sharp-airlines-regional-tourism/107483370": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T04:28:23+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Direct Mildura to Adelaide flights to launch in early 2027",
+   "url": "https://www.abc.net.au/news/2026-12-10/adelaide-mildura-flights-return-sharp-airlines-regional-tourism/107483370"
+  },
+  "https://www.abc.net.au/news/2026-12-10/alleged-spy-for-china-network-singapore-office-is-unoccupied/107478756": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T00:03:20+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "When the ABC visited an alleged spy's office, nobody answered",
+   "url": "https://www.abc.net.au/news/2026-12-10/alleged-spy-for-china-network-singapore-office-is-unoccupied/107478756"
+  },
+  "https://www.abc.net.au/news/2026-12-10/australian-off-road-liquidation-customers-lose-millions/107482612": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T04:18:05+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Customers lose millions as major caravan manufacturer enters liquidation",
+   "url": "https://www.abc.net.au/news/2026-12-10/australian-off-road-liquidation-customers-lose-millions/107482612"
+  },
+  "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T03:15:57+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
+   "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090"
+  },
   "https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2390,6 +2440,16 @@
    "title": "The Canberra suburbs with the biggest drops in property prices",
    "url": "https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978"
   },
+  "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T08:01:34+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australians share unease about digital reliance amid cyber attacks",
+   "url": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870"
+  },
   "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2399,6 +2459,16 @@
    "source": "ABC News Business",
    "title": "Home batteries likely to be targeted over diesel breaks in budget update",
    "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
+  },
+  "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T06:33:46+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Santos gas project set to go ahead after Federal Court dismisses appeal",
+   "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268"
   },
   "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066": {
    "alerted": false,
@@ -2430,6 +2500,36 @@
    "title": "Fresh fraud claims hit Albanese government's solar home battery scheme",
    "url": "https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154"
   },
+  "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T04:55:23+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Small village could be home to $3b hydrogen-powered steel plant",
+   "url": "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932"
+  },
+  "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T08:24:13+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Helicopter company appeals permanent grounding decision by CASA",
+   "url": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858"
+  },
+  "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T01:33:47+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Multi-party committee calls for halt to Hobart stadium contract",
+   "url": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588"
+  },
   "https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2439,6 +2539,16 @@
    "source": "ABC News Business",
    "title": "Commercial fishers struggling after marine park changes",
    "url": "https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112"
+  },
+  "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-09T20:01:53+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Data centre giant's shares surge, several companies report cyber attacks — as it happened",
+   "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
   },
   "https://www.abc.net.au/news/2026-12-10/meningie-service-station-crash/107474196": {
    "alerted": false,
@@ -2460,6 +2570,16 @@
    "title": "Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites",
    "url": "https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986"
   },
+  "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T06:13:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released",
+   "url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078"
+  },
   "https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2470,6 +2590,26 @@
    "title": "Turning empty offices into apartments could yield thousands of homes",
    "url": "https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032"
   },
+  "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T03:04:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Nvidia chief Jensen Huang cuts yearly pay to $1",
+   "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026"
+  },
+  "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T00:49:45+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Whyalla preferred bidder 'not here to be a knight in shining armour'",
+   "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214"
+  },
   "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -2479,6 +2619,26 @@
    "source": "ABC News Business",
    "title": "$9m bailout for Australia's last grower-owned sugar mill",
    "url": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436"
+  },
+  "https://www.abc.net.au/news/2026-12-10/reko-diq-mine-attack-victim-juan-enslin-final-phone-call-family/107480524": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T03:08:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Mine attack victim's harrowing final phone call to family",
+   "url": "https://www.abc.net.au/news/2026-12-10/reko-diq-mine-attack-victim-juan-enslin-final-phone-call-family/107480524"
+  },
+  "https://www.abc.net.au/news/2026-12-10/spirit-of-tasmania-ii-sold-to-egyptian-ferry-operator/107468580": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-09T23:16:37+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Spirit II sold, set to sail Red Sea between Egypt and Saudi Arabia",
+   "url": "https://www.abc.net.au/news/2026-12-10/spirit-of-tasmania-ii-sold-to-egyptian-ferry-operator/107468580"
   },
   "https://www.abc.net.au/news/2026-12-10/vni-west-cancellation-plan-concerns-farmers/107470740": {
    "alerted": false,
@@ -2499,6 +2659,16 @@
    "source": "ABC News Business",
    "title": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
    "url": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208"
+  },
+  "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-09T23:55:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Cyber team turnover and reform preceded Woolworths attack",
+   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044"
   },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
@@ -2899,6 +3069,16 @@
    "source": "BBC Business",
    "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
    "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c84gnypv12qxo": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T08:18:07+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o": {
    "alerted": false,
@@ -3640,6 +3820,16 @@
    "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
    "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/crx20e1vw5gno": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T00:00:10+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -3689,6 +3879,16 @@
    "source": "BBC Business",
    "title": "Bitcoin hits two-year low over AI encryption fears",
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T03:59:52+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cw8083nzje0jo": {
    "alerted": false,
@@ -3780,6 +3980,16 @@
    "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
    "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-09T23:05:22+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
+   "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -3800,6 +4010,16 @@
    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
    "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T07:44:17+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "What Jensen Huang's $1 Nvidia salary actually means",
+   "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -3809,6 +4029,16 @@
    "source": "BBC Business",
    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
    "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro": {
+   "alerted": false,
+   "first_seen": "2026-12-10T09:18:17+00:00",
+   "launch": false,
+   "published": "2026-12-10T06:19:52+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Can you trim your Christmas food bill?",
+   "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/cj20qgwxv429o": {
    "alerted": false,
@@ -4151,5 +4381,5 @@
    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
   }
  },
- "last_scheduled_build": "2026-12-09T05:24:53+00:00"
+ "last_scheduled_build": "2026-12-10T09:18:17+00:00"
 }
