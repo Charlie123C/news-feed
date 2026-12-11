@@ -1,5 +1,15 @@
 {
  "items": {
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T16:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+  },
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
    "alerted": true,
    "first_seen": "2026-12-09T21:30:02+00:00",
@@ -29,6 +39,26 @@
    "source": "Google AI",
    "title": "The latest AI news we announced in November 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
   },
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
    "alerted": true,
@@ -100,6 +130,16 @@
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
   },
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+  },
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
    "alerted": true,
    "first_seen": "2026-11-30T22:11:23+00:00",
@@ -119,6 +159,26 @@
    "source": "Google AI",
    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+  },
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T17:06:40+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+  },
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T13:59:25+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
   },
   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
    "alerted": true,
@@ -269,6 +329,16 @@
    "source": "Claude Code",
    "title": "v2.1.341",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.345": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T22:04:55+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.345",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
   },
   "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712": {
    "alerted": false,
@@ -560,6 +630,16 @@
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   },
+  "https://openai.com/index/honoring-human-rights-defenders": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T14:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders"
+  },
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
    "alerted": true,
    "first_seen": "2026-12-09T21:30:02+00:00",
@@ -589,6 +669,16 @@
    "source": "OpenAI",
    "title": "OpenAI and Cisco introduce Shirudo",
    "url": "https://openai.com/index/introducing-shirudo"
+  },
+  "https://openai.com/index/investing-in-san-francisco-housing": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T15:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing"
   },
   "https://openai.com/index/joint-statement-post-quantum-cryptography": {
    "alerted": true,
@@ -650,6 +740,16 @@
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
   },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
   "https://openai.com/index/searching-for-distant-planets-with-astra": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -689,6 +789,16 @@
    "source": "OpenAI",
    "title": "Scaling a coordinated response to critical vulnerabilities",
    "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  "https://openai.com/policies/au-privacy-information": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T12:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information"
   },
   "https://simonwillison.net/2026/Dec/7/transcribe-2": {
    "alerted": false,
@@ -2679,6 +2789,16 @@
    "source": "Anthropic",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "https://www.anthropic.com/news/risk-report-updates": {
+   "alerted": true,
+   "first_seen": "2026-12-11T03:42:47+00:00",
+   "launch": true,
+   "published": "2026-12-10T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
   },
   "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o": {
    "alerted": false,
