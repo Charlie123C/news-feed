@@ -3020,6 +3020,66 @@
    "title": "Shoppers rethink loyalty cards as consumer advocates push for law reform",
    "url": "https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830"
   },
+  "https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T03:51:47+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Europe's rigorous data laws could prove inspirational for Australia",
+   "url": "https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646"
+  },
+  "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:52:58+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
+   "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
+  },
+  "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T19:11:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "What you need to know about cuts to the home battery rebate",
+   "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366"
+  },
+  "https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T20:27:45+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Concern as brewery development proposal bypasses local voices",
+   "url": "https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092"
+  },
+  "https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T06:41:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Parkland trees gone but protesters vow to continue fight",
+   "url": "https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658"
+  },
+  "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:09:26+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
+   "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-05T18:21:05+00:00",
@@ -3060,6 +3120,16 @@
    "title": "'Soaring cost has forced us to stop selling fuel'",
    "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T21:49:15+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -3069,6 +3139,16 @@
    "source": "BBC Business",
    "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
    "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T13:53:36+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno": {
    "alerted": false,
@@ -3240,6 +3320,16 @@
    "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
    "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:05:58+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Recycling centre looking to make Christmas more affordable",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c65yme31k7m2o": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -3349,6 +3439,16 @@
    "source": "BBC Business",
    "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
    "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6regp77nw8ro": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T09:07:35+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Food bank fears closure could lead to shoplifting",
+   "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo": {
    "alerted": false,
@@ -3480,6 +3580,16 @@
    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
    "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T13:44:53+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c94gnlype6g8o": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -3529,6 +3639,16 @@
    "source": "BBC Business",
    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cjg46ed35p1do": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:05:38+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Mechanics warn social media DIY car repairs can be dangerous",
+   "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko": {
    "alerted": false,
@@ -4170,6 +4290,16 @@
    "title": "'There's nothing tangible in this budget - it's performative empathy'",
    "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T09:17:46+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Free kids' Christmas events at 'challenging time'",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cqy0e56j442jo": {
    "alerted": false,
    "first_seen": "2026-12-07T02:23:09+00:00",
@@ -4410,6 +4540,16 @@
    "title": "Why solo dining is a rising self-care trend",
    "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T01:34:21+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo": {
    "alerted": false,
    "first_seen": "2026-12-11T10:50:45+00:00",
@@ -4449,6 +4589,16 @@
    "source": "BBC Business",
    "title": "Millions of people to see average monthly mortgage payments rise by £100",
    "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cwgkl47djn35o": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:37:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo": {
    "alerted": false,
@@ -4579,6 +4729,16 @@
    "source": "BBC Business",
    "title": "Warren Buffett: Not your average billionaire",
    "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T12:29:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "We are championing 'overlooked' independent businesses",
+   "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/ck9d7327qj26o": {
    "alerted": false,
@@ -4750,6 +4910,16 @@
    "title": "What does Bezos investment mean for Liverpool?",
    "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bensbites.com/p/ai-debates-debunked": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T14:02:23+00:00",
+   "section": "builders",
+   "source": "Ben's Bites",
+   "title": "AI debates debunked",
+   "url": "https://www.bensbites.com/p/ai-debates-debunked"
+  },
   "https://www.bensbites.com/p/commitment-issues-app-edition": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -4880,6 +5050,16 @@
    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
   },
+  "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed": {
+   "alerted": false,
+   "first_seen": "2026-12-12T10:55:42+00:00",
+   "launch": false,
+   "published": "2026-12-11T19:15:38+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+  },
   "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role": {
    "alerted": false,
    "first_seen": "2026-12-07T02:23:09+00:00",
@@ -4921,5 +5101,5 @@
    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
   }
  },
- "last_scheduled_build": "2026-12-11T10:50:45+00:00"
+ "last_scheduled_build": "2026-12-12T10:55:42+00:00"
 }
