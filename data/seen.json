@@ -3080,6 +3080,56 @@
    "title": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
    "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
   },
+  "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-12T18:51:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Western Sydney airport fire station understaffed during landing",
+   "url": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064"
+  },
+  "https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-12T18:53:28+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Could Australia learn from Korea's approach to commercial data breaches?",
+   "url": "https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056"
+  },
+  "https://www.abc.net.au/news/2026-12-13/history-of-canberra-tourism-exhibition/107492406": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T03:32:29+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years",
+   "url": "https://www.abc.net.au/news/2026-12-13/history-of-canberra-tourism-exhibition/107492406"
+  },
+  "https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T00:36:49+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Tasmania Police increasing patrols to target shoplifting, damage",
+   "url": "https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690"
+  },
+  "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-12T21:17:46+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Logging contracts signed until 2040 to supply native forest wood",
+   "url": "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-05T18:21:05+00:00",
@@ -3310,6 +3360,16 @@
    "title": "State pension and child maintenance sites back online after cyber-attack",
    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T06:01:25+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -3519,6 +3579,16 @@
    "source": "BBC Business",
    "title": "Third of adults struggle financially, survey says",
    "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T00:27:57+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6y80vl349zko": {
    "alerted": false,
@@ -3740,6 +3810,16 @@
    "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T07:12:23+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cklyew7pg22go": {
    "alerted": false,
    "first_seen": "2026-12-07T02:23:09+00:00",
@@ -3859,6 +3939,16 @@
    "source": "BBC Business",
    "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
    "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T06:17:47+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Too few applying for £350 heating subsidy, says MP",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo": {
    "alerted": false,
@@ -3990,6 +4080,16 @@
    "title": "US issues rare warning over risks of doing business in China",
    "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-13T01:30:35+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -4069,6 +4169,16 @@
    "source": "BBC Business",
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cmn50nrwykewo": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-12T07:25:38+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Lego owner set to take over UK theme park giant",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o": {
    "alerted": false,
@@ -4970,6 +5080,16 @@
    "title": "Coding is solved—now what do we do? | Simon Willison",
    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
   },
+  "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater": {
+   "alerted": false,
+   "first_seen": "2026-12-13T09:00:50+00:00",
+   "launch": false,
+   "published": "2026-12-12T16:54:41+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater"
+  },
   "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for": {
    "alerted": false,
    "first_seen": "2026-11-30T08:03:00+00:00",
@@ -5101,5 +5221,5 @@
    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
   }
  },
- "last_scheduled_build": "2026-12-12T10:55:42+00:00"
+ "last_scheduled_build": "2026-12-13T09:00:50+00:00"
 }
