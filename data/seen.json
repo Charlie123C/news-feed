@@ -430,6 +430,26 @@
    "title": "Merge pull request #66 from emilkowalski/remove-eval-scripts",
    "url": "https://github.com/emilkowalski/skills/commit/8191efe18fc813cc77854c0b7dc10960d18130fa"
   },
+  "https://github.com/emilkowalski/skills/commit/8660acef2380863cd8a6f40febd208e4f396d0d2": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T12:40:03+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #68 from emilkowalski/link-skill-pages",
+   "url": "https://github.com/emilkowalski/skills/commit/8660acef2380863cd8a6f40febd208e4f396d0d2"
+  },
+  "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T12:33:15+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Link each skill to its page on aiforui.dev",
+   "url": "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3"
+  },
   "https://github.com/emilkowalski/skills/commit/c81f8e8a9c7bc36bd453c348050440f111cc527a": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -879,6 +899,16 @@
    "source": "OpenAI",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T22:16:51+00:00",
+   "section": "builders",
+   "source": "Simon Willison",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
   },
   "https://simonwillison.net/2026/Dec/7/transcribe-2": {
    "alerted": false,
@@ -3130,6 +3160,146 @@
    "title": "Logging contracts signed until 2040 to supply native forest wood",
    "url": "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350"
   },
+  "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T23:22:24+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australia Post data advertised for sale on dark web for $US15,000",
+   "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
+  },
+  "https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T07:21:36+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Mine plan rejected for potentially 'irreversible' risks to human health",
+   "url": "https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404"
+  },
+  "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T03:30:40+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Businesses could lose $50k a week due to Woolworths cyber attack",
+   "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+  },
+  "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T19:39:04+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "As inflation hits, country towns urge tourists to keep visiting",
+   "url": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054"
+  },
+  "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T19:32:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Columnist quits over rejected piece on Tasmania's $1.5b stadium",
+   "url": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202"
+  },
+  "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T07:09:20+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+   "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602"
+  },
+  "https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T22:59:14+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "WA families call for ban to stop power disconnections on 40C days",
+   "url": "https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550"
+  },
+  "https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T06:10:16+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "News Corp staff call out 'censorship' after long-time writer's column refused",
+   "url": "https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936"
+  },
+  "https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T00:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Eastern Arrernte sisters make dream a reality with gallery opening",
+   "url": "https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278"
+  },
+  "https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T02:11:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Qld government planning to bring back 'Fraser Island' in K'gari naming",
+   "url": "https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692"
+  },
+  "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T03:41:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fresh produce returned to Tasmanian farm in wake of Woolworths hack",
+   "url": "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874"
+  },
+  "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T21:57:25+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
+   "url": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318"
+  },
+  "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T08:08:48+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
+   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642"
+  },
+  "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T07:46:12+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
+   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-05T18:21:05+00:00",
@@ -3480,6 +3650,26 @@
    "title": "Social media to be banned for under-16s from May",
    "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6lym1534vj5o": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T23:34:11+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Should India's bank customers be worried about their money?",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T06:22:02+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Christmas easier for families in need thanks to donations, charity says",
+   "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o": {
    "alerted": false,
    "first_seen": "2026-12-09T05:24:53+00:00",
@@ -3670,6 +3860,16 @@
    "title": "Wall Street to launch all-night share trading",
    "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T07:13:08+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+   "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -3689,6 +3889,16 @@
    "source": "BBC Business",
    "title": "Community cafe tackles food poverty and isolation",
    "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T08:45:52+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo": {
    "alerted": false,
@@ -4009,6 +4219,16 @@
    "source": "BBC Business",
    "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
    "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T00:01:45+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Should I ask my family to pay towards Christmas dinner?",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cm62pr935z04o": {
    "alerted": false,
@@ -4430,6 +4650,16 @@
    "title": "Thames Water's lenders submit last ditch rescue plan",
    "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T04:45:19+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -4630,6 +4860,16 @@
    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cw80820g2ppko": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T00:03:30+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cw8083nzje0jo": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -4799,6 +5039,16 @@
    "source": "BBC Business",
    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
    "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/c52e8yze8477o": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-14T06:25:50+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Would you charge guests for a Christmas meal?",
+   "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo": {
    "alerted": false,
@@ -5060,6 +5310,16 @@
    "title": "I dunno why I make some things",
    "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things"
   },
+  "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what": {
+   "alerted": false,
+   "first_seen": "2026-12-14T09:26:04+00:00",
+   "launch": false,
+   "published": "2026-12-13T13:31:59+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+   "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+  },
   "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -5221,5 +5481,5 @@
    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
   }
  },
- "last_scheduled_build": "2026-12-13T09:00:50+00:00"
+ "last_scheduled_build": "2026-12-14T09:26:04+00:00"
 }
