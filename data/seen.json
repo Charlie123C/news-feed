@@ -731,7 +731,7 @@
    "url": "https://openai.com/index/how-we-measure-alignment"
   },
   "https://openai.com/index/introducing-gpt-6-3-astra": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-11T21:12:34+00:00",
    "launch": true,
    "published": "2026-12-11T19:00:00+00:00",
