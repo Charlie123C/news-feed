@@ -360,6 +360,16 @@
    "title": "v2.1.346",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
   },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T19:55:28+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.347",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+  },
   "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -540,6 +550,16 @@
    "title": "Clay helps sales teams win with Codex and ChatGPT",
    "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
   },
+  "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+  },
   "https://openai.com/business/customer-stories/godaddy": {
    "alerted": true,
    "first_seen": "2026-12-03T16:45:30+00:00",
@@ -590,6 +610,16 @@
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
    "url": "https://openai.com/business/customer-stories/leave-a-nest"
   },
+  "https://openai.com/business/customer-stories/mixi-codex": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex"
+  },
   "https://openai.com/business/customer-stories/momentic": {
    "alerted": true,
    "first_seen": "2026-12-03T16:45:30+00:00",
@@ -619,6 +649,16 @@
    "source": "OpenAI",
    "title": "Netomi unlocks the agentic web for the enterprise",
    "url": "https://openai.com/business/customer-stories/netomi-2026"
+  },
+  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
    "alerted": true,
@@ -780,6 +820,16 @@
    "title": "Investing in San Francisco",
    "url": "https://openai.com/index/investing-in-san-francisco-housing"
   },
+  "https://openai.com/index/is-insurance-the-answer": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T18:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer"
+  },
   "https://openai.com/index/joint-statement-post-quantum-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-03T16:45:30+00:00",
@@ -810,6 +860,16 @@
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
   },
+  "https://openai.com/index/meet-skydive": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T18:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive"
+  },
   "https://openai.com/index/millennium-expands-openai-access": {
    "alerted": true,
    "first_seen": "2026-12-08T20:42:17+00:00",
@@ -819,6 +879,16 @@
    "source": "OpenAI",
    "title": "Millennium expands access to OpenAI models and expertise",
    "url": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T20:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026"
   },
   "https://openai.com/index/openai-aws-reinvent-2026": {
    "alerted": true,
@@ -839,6 +909,16 @@
    "source": "OpenAI",
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+   "alerted": true,
+   "first_seen": "2026-12-15T05:27:59+00:00",
+   "launch": true,
+   "published": "2026-12-14T12:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding"
   },
   "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
    "alerted": true,
