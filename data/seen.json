@@ -10,6 +10,16 @@
    "title": "Our work with the Farm Bureau to support U.S. farmers",
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
   },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
    "alerted": true,
    "first_seen": "2026-12-09T21:30:02+00:00",
@@ -230,6 +240,26 @@
    "title": "Finding faster quantum algorithms with agents and formal verification",
    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
   },
+  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T09:55:26+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  },
+  "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T17:53:30+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+  },
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -239,6 +269,16 @@
    "source": "Google DeepMind",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  },
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T18:01:30+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
   },
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
    "alerted": true,
@@ -389,6 +429,16 @@
    "source": "Claude Code",
    "title": "v2.1.347",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.348": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T20:07:02+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.348",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
   },
   "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712": {
    "alerted": false,
@@ -630,6 +680,16 @@
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
    "url": "https://openai.com/business/customer-stories/leave-a-nest"
   },
+  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+  },
   "https://openai.com/business/customer-stories/mixi-codex": {
    "alerted": true,
    "first_seen": "2026-12-15T05:27:59+00:00",
@@ -749,6 +809,16 @@
    "source": "OpenAI",
    "title": "Bringing dots to more people in ChatGPT",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  "https://openai.com/index/dynamic-weird-machine-programming": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming"
   },
   "https://openai.com/index/enterprise-ai-in-2027": {
    "alerted": true,
@@ -979,6 +1049,16 @@
    "source": "OpenAI",
    "title": "The demand for frontier intelligence",
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  "https://openai.com/index/the-judgement-bubble": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble"
   },
   "https://openai.com/index/violence-interventions-in-chatgpt": {
    "alerted": true,
@@ -3520,6 +3600,16 @@
    "title": "Australia's housing market takes $500 billion hit as prices tumble",
    "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
   },
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-05T18:21:05+00:00",
@@ -3529,6 +3619,16 @@
    "source": "Anthropic",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+   "alerted": true,
+   "first_seen": "2026-12-16T01:27:56+00:00",
+   "launch": true,
+   "published": "2026-12-15T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   },
   "https://www.anthropic.com/news/risk-report-updates": {
    "alerted": true,
