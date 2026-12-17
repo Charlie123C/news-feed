@@ -480,6 +480,16 @@
    "title": "v2.1.350",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
   },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.351": {
+   "alerted": true,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": true,
+   "published": "2026-12-16T23:15:14+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.351",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+  },
   "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -500,6 +510,36 @@
    "title": "Unhobble skill prompts per Anthropic's prompt-audit (#63)",
    "url": "https://github.com/emilkowalski/skills/commit/17a34418ac3085aa806f09be5669100ad13117a5"
   },
+  "https://github.com/emilkowalski/skills/commit/26190d575e94a9d5842012a141438fa64ae6ae7b": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:52:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #70 from emilkowalski/remove-all-images",
+   "url": "https://github.com/emilkowalski/skills/commit/26190d575e94a9d5842012a141438fa64ae6ae7b"
+  },
+  "https://github.com/emilkowalski/skills/commit/2f93ed7588b98677c9c7906ff60f9691dc4dd50a": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T18:13:34+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #71 from emilkowalski/remove-hidden-characters",
+   "url": "https://github.com/emilkowalski/skills/commit/2f93ed7588b98677c9c7906ff60f9691dc4dd50a"
+  },
+  "https://github.com/emilkowalski/skills/commit/3974db40a0dafead7e1829cd933ba4e7addd0d3a": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:37:20+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #69 from emilkowalski/remove-icon-reference",
+   "url": "https://github.com/emilkowalski/skills/commit/3974db40a0dafead7e1829cd933ba4e7addd0d3a"
+  },
   "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -509,6 +549,26 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Recommend Base UI's Drawer for drawers and bottom sheets (#55)",
    "url": "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad"
+  },
+  "https://github.com/emilkowalski/skills/commit/43685f6e6cd2b74cb9c29ab8495c7f30a40e37d0": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:51:05+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Remove the README's banner and badge images",
+   "url": "https://github.com/emilkowalski/skills/commit/43685f6e6cd2b74cb9c29ab8495c7f30a40e37d0"
+  },
+  "https://github.com/emilkowalski/skills/commit/467c9a5a98cf2044a3287796d84b6aa7c78b0391": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:50:46+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Remove every image so the plugin passes directory review",
+   "url": "https://github.com/emilkowalski/skills/commit/467c9a5a98cf2044a3287796d84b6aa7c78b0391"
   },
   "https://github.com/emilkowalski/skills/commit/5eb02f79fddaeb6599f0a7c793048022ea60c636": {
    "alerted": false,
@@ -530,6 +590,16 @@
    "title": "Stop auto-loaded skills from replying with only a greeting (#64)",
    "url": "https://github.com/emilkowalski/skills/commit/5feb47473c2b4f0b160c7d82f5361e0669e6864f"
   },
+  "https://github.com/emilkowalski/skills/commit/688ad9e892e9815f41519459520db2a6cb00caa3": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:36:05+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Remove icon reference from plugin.json so the plugin passes directory…",
+   "url": "https://github.com/emilkowalski/skills/commit/688ad9e892e9815f41519459520db2a6cb00caa3"
+  },
   "https://github.com/emilkowalski/skills/commit/6b8c891eea1bfac26d71f1c19e204e7b0824059c": {
    "alerted": false,
    "first_seen": "2026-12-11T10:50:45+00:00",
@@ -539,6 +609,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Remove eval scripts so the plugin passes directory review",
    "url": "https://github.com/emilkowalski/skills/commit/6b8c891eea1bfac26d71f1c19e204e7b0824059c"
+  },
+  "https://github.com/emilkowalski/skills/commit/7ead17681c1739b1aaa15c775f2e31fff0e9f85b": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:51:54+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Keep the README banner and badge",
+   "url": "https://github.com/emilkowalski/skills/commit/7ead17681c1739b1aaa15c775f2e31fff0e9f85b"
   },
   "https://github.com/emilkowalski/skills/commit/8191efe18fc813cc77854c0b7dc10960d18130fa": {
    "alerted": false,
@@ -599,6 +679,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Package skills as a Claude Code plugin (#56)",
    "url": "https://github.com/emilkowalski/skills/commit/cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+  },
+  "https://github.com/emilkowalski/skills/commit/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T18:12:58+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Remove hidden characters so the plugin passes directory review",
+   "url": "https://github.com/emilkowalski/skills/commit/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d"
   },
   "https://github.com/emilkowalski/skills/commit/f2a50de0df80919bea4a498af1c7d2b38bce5ebf": {
    "alerted": false,
@@ -3650,6 +3740,26 @@
    "title": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
    "url": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080"
   },
+  "https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T23:32:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fight to secure the future of Australia's largest optical telescope",
+   "url": "https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680"
+  },
+  "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T20:19:46+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woolworths offline until at least 2027, AMP forecasts 'mild recession' and four rate cuts — as it happened",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+  },
   "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -3659,6 +3769,226 @@
    "source": "ABC News Business",
    "title": "Australia's housing market takes $500 billion hit as prices tumble",
    "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
+  },
+  "https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T00:29:49+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Shelves empty at some Woolworths but full at local independent grocers",
+   "url": "https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388"
+  },
+  "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T21:19:44+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Minister says new data centres will get priority if they meet 'expectations'",
+   "url": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536"
+  },
+  "https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T05:07:35+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Canberra's wealth and prosperity make it a target for cyber attacks",
+   "url": "https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802"
+  },
+  "https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T10:11:59+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "WA's state-run power provider slammed for wrongful disconnections",
+   "url": "https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500"
+  },
+  "https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T06:23:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Anthony Albanese's use of Temper Trap song labelled 'tone deaf'",
+   "url": "https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740"
+  },
+  "https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T19:26:22+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Regional centre in Victoria booms but residents are feeling the squeeze",
+   "url": "https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252"
+  },
+  "https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T19:39:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Top locations for speeding and red light offences in Queensland",
+   "url": "https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898"
+  },
+  "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T19:08:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "'Handwashing videos' example of red tape burden, publican says",
+   "url": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974"
+  },
+  "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T09:20:41+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Online shopping down until 2027 as Woolworths says it has emergency court order",
+   "url": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"
+  },
+  "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T06:22:57+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "The superannuation funds spending the most on marketing",
+   "url": "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360"
+  },
+  "https://www.abc.net.au/news/2026-12-16/tas-salmon-company-tassal-to-leave-okehampton-bay-pens-unstocked/107505510": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T01:45:55+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Tassal leaves salmon pens empty at Okehampton Bay due to warming waters",
+   "url": "https://www.abc.net.au/news/2026-12-16/tas-salmon-company-tassal-to-leave-okehampton-bay-pens-unstocked/107505510"
+  },
+  "https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T19:23:17+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Lyka and Dettol ads top complaints list for 2026",
+   "url": "https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376"
+  },
+  "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Victoria set to turn back to gas for energy mix",
+   "url": "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364"
+  },
+  "https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T00:48:35+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "'Conflict of interest' questions hang over Trump's new trade deal",
+   "url": "https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424"
+  },
+  "https://www.abc.net.au/news/2026-12-17/chalmers-rejects-wa-gst-changes-despite-productivity-commission/107511132": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T01:09:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Door still shut to WA GST shake-up despite another damning report",
+   "url": "https://www.abc.net.au/news/2026-12-17/chalmers-rejects-wa-gst-changes-despite-productivity-commission/107511132"
+  },
+  "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "US, Saudi interests circling major Australian gas producer sparks concern",
+   "url": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"
+  },
+  "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T23:46:43+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Couple loses court battle against Victoria's largest gold mine",
+   "url": "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012"
+  },
+  "https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T00:37:11+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "New analysis predicts WA will have enough gas until 2037",
+   "url": "https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368"
+  },
+  "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T01:38:53+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "White-collar workers are the new face of job loss. Recovery is a mixed story",
+   "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614"
+  },
+  "https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T19:29:23+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Opposition and Greens criticise Labor for being too slow to protect data",
+   "url": "https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914"
+  },
+  "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T00:49:42+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
+   "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"
+  },
+  "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T20:50:38+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
+   "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
   },
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
    "alerted": true,
@@ -3710,6 +4040,16 @@
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "url": "https://www.anthropic.com/news/risk-report-updates"
   },
+  "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T12:28:25+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "What is happening to UK prices?",
+   "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c2l9vvj097lo": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -3739,6 +4079,26 @@
    "source": "BBC Business",
    "title": "'Soaring cost has forced us to stop selling fuel'",
    "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T03:00:46+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c3pw4glkp202o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T01:19:32+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo": {
    "alerted": false,
@@ -3920,6 +4280,16 @@
    "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
    "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c63rg228pjrpo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T00:10:30+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c63rgez27zp9o": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -4040,6 +4410,16 @@
    "title": "More than 10,000 homes built on flood-risk land this year",
    "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T12:01:59+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -4079,6 +4459,16 @@
    "source": "BBC Business",
    "title": "Social media to be banned for under-16s from May",
    "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T00:07:29+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6lym1534vj5o": {
    "alerted": false,
@@ -4290,6 +4680,26 @@
    "title": "NHS contract with Palantir to cost three times original estimate",
    "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T12:39:36+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why cyber hacking is helping revive technology many thought obsolete",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c91436106dleo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T14:12:01+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Travelodge criticised for ending bookings for rough sleepers",
+   "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c94gnlype6g8o": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -4400,6 +4810,16 @@
    "title": "I save £10k a year in childcare by crossing the border",
    "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T09:11:30+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/ck2057x387ego": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -4419,6 +4839,16 @@
    "source": "BBC Business",
    "title": "Decision on Rosebank oil field likely to be pushed into next year",
    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ck782pyp35jeo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T16:53:13+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Two arrested in fraud investigation at Evri",
+   "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/ck79248w3077o": {
    "alerted": false,
@@ -4750,6 +5180,16 @@
    "title": "New Citizens Advice hub opens after demand",
    "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T14:30:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cm742wxl49p1o": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -4859,6 +5299,16 @@
    "source": "BBC Business",
    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T12:59:23+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cmlywr43871do": {
    "alerted": false,
@@ -4979,6 +5429,16 @@
    "source": "BBC Business",
    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cq782p35yp4ko": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T21:27:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cq98x906k86go": {
    "alerted": false,
@@ -5190,6 +5650,16 @@
    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
    "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cr782p8756ggo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T21:15:58+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cr8682j969d2o": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -5219,6 +5689,16 @@
    "source": "BBC Business",
    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
    "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-17T00:18:13+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/crly5z4ppvjko": {
    "alerted": false,
@@ -5339,6 +5819,16 @@
    "source": "BBC Business",
    "title": "Some Scots in higher council tax bands to get £100 energy payment",
    "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cw143dyg47m4o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T07:44:32+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Tesco plans grocery deliveries by drone",
+   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cw143yg8x843o": {
    "alerted": false,
@@ -5469,6 +5959,16 @@
    "source": "BBC Business",
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T22:31:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo": {
    "alerted": false,
@@ -5610,6 +6110,16 @@
    "title": "Trade wars, real wars and the economics of the G20",
    "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/videos/c94gn1206y08o": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T15:22:51+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Mis-sold car finance scheme scrapped - what happens now?",
+   "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro": {
    "alerted": false,
    "first_seen": "2026-12-10T09:18:17+00:00",
@@ -5659,6 +6169,16 @@
    "source": "BBC Business",
    "title": "How much is your rent in Birmingham?",
    "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/ckregy49d7nzo": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-16T11:50:47+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Is Christmas more expensive this year?",
+   "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po": {
    "alerted": false,
@@ -6079,7 +6599,17 @@
    "source": "Lenny's Newsletter",
    "title": "The management training you never got",
    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
+  },
+  "https://www.lennysnewsletter.com/p/we-want-your-feedback": {
+   "alerted": false,
+   "first_seen": "2026-12-17T01:44:35+00:00",
+   "launch": false,
+   "published": "2026-12-15T20:02:30+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "I want your feedback",
+   "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback"
   }
  },
- "last_scheduled_build": "2026-12-15T15:20:49+00:00"
+ "last_scheduled_build": "2026-12-17T01:44:35+00:00"
 }
