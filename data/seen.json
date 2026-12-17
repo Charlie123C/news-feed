@@ -890,6 +890,16 @@
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
+  "https://openai.com/business/customer-stories/perfectted": {
+   "alerted": true,
+   "first_seen": "2026-12-17T10:16:10+00:00",
+   "launch": true,
+   "published": "2026-12-17T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted"
+  },
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
    "alerted": true,
    "first_seen": "2026-12-08T20:42:17+00:00",
