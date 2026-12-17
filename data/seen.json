@@ -140,6 +140,16 @@
    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
   },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+   "alerted": false,
+   "first_seen": "2026-12-17T21:24:56+00:00",
+   "launch": true,
+   "published": "2026-12-17T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
   "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -149,6 +159,16 @@
    "source": "Google AI",
    "title": "How Gemini is changing the game for Golden State's organization and fans.",
    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+  },
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+   "alerted": true,
+   "first_seen": "2026-12-17T21:24:56+00:00",
+   "launch": true,
+   "published": "2026-12-17T17:00:00+00:00",
+   "section": "launches",
+   "source": "Google AI",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
   },
   "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": {
    "alerted": true,
@@ -499,6 +519,16 @@
    "source": "Claude Code",
    "title": "v2.1.351",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+  },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.352": {
+   "alerted": true,
+   "first_seen": "2026-12-17T21:24:56+00:00",
+   "launch": true,
+   "published": "2026-12-17T18:35:15+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.352",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
   },
   "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712": {
    "alerted": false,
@@ -1019,6 +1049,16 @@
    "source": "OpenAI",
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  "https://openai.com/index/global-post-election-report": {
+   "alerted": true,
+   "first_seen": "2026-12-17T21:24:56+00:00",
+   "launch": true,
+   "published": "2026-12-17T17:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report"
   },
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
    "alerted": true,
@@ -4009,6 +4049,16 @@
    "source": "ABC News Business",
    "title": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
+  },
+  "https://www.anthropic.com/conjectures": {
+   "alerted": false,
+   "first_seen": "2026-12-17T21:24:56+00:00",
+   "launch": true,
+   "published": "2026-12-17T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures"
   },
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
    "alerted": true,
