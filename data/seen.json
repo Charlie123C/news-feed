@@ -1120,6 +1120,16 @@
    "title": "How much water and electricity does AI use?",
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+   "alerted": true,
+   "first_seen": "2026-12-18T19:08:52+00:00",
+   "launch": true,
+   "published": "2026-12-18T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
   "https://openai.com/index/how-we-measure-alignment": {
    "alerted": true,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -1139,6 +1149,16 @@
    "source": "OpenAI",
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+   "alerted": false,
+   "first_seen": "2026-12-18T19:08:52+00:00",
+   "launch": true,
+   "published": "2026-12-18T08:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2"
   },
   "https://openai.com/index/introducing-shirudo": {
    "alerted": true,
@@ -1189,6 +1209,16 @@
    "source": "OpenAI",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  "https://openai.com/index/market-beyond-your-means": {
+   "alerted": true,
+   "first_seen": "2026-12-18T19:08:52+00:00",
+   "launch": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means"
   },
   "https://openai.com/index/mazda-openai-automotive-design-astra": {
    "alerted": true,
