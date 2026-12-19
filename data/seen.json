@@ -4570,6 +4570,16 @@
    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
   },
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+   "alerted": true,
+   "first_seen": "2026-12-19T08:19:32+00:00",
+   "launch": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "alerted": true,
    "first_seen": "2026-12-05T18:21:05+00:00",
