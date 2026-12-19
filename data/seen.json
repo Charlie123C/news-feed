@@ -4490,6 +4490,26 @@
    "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
    "url": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878"
   },
+  "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T02:41:37+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "End of an era as David Jones stores begin to close",
+   "url": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932"
+  },
+  "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T02:05:52+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Onshore fuel requirements to be lifted from next year",
+   "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866"
+  },
   "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640": {
    "alerted": false,
    "first_seen": "2026-12-19T00:13:39+00:00",
@@ -4540,6 +4560,16 @@
    "title": "Wine drinkers rethink their festive pour as low-alcohol options gain popularity",
    "url": "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606"
   },
+  "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T07:25:07+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Space sector disappointed by failure to launch Australian astronaut",
+   "url": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688"
+  },
   "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686": {
    "alerted": false,
    "first_seen": "2026-12-19T00:13:39+00:00",
@@ -4549,6 +4579,76 @@
    "source": "ABC News Business",
    "title": "'Backbreaking work': Sydney underground train network celebrates 100 years",
    "url": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686"
+  },
+  "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T22:35:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Experts warn of privacy concerns with AI toys targeted at children",
+   "url": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550"
+  },
+  "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+   "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"
+  },
+  "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T23:12:39+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
+   "url": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"
+  },
+  "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T23:05:35+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Restaurant apologises for upset caused by AI images of guests and staff",
+   "url": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"
+  },
+  "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T21:13:55+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Festive cheer replaced by empty shelves at some David Jones stores",
+   "url": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814"
+  },
+  "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T22:01:02+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Queensland council hit by scammers as caller impersonates IT help staff",
+   "url": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864"
+  },
+  "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Lab-grown meat finds promise and problems with scaling in Asia",
+   "url": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"
   },
   "https://www.anthropic.com/conjectures": {
    "alerted": true,
@@ -4699,6 +4799,16 @@
    "source": "BBC Business",
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T07:12:39+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Flat owners complain about 'unfair' service charges",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o": {
    "alerted": false,
@@ -4909,6 +5019,16 @@
    "source": "BBC Business",
    "title": "Licence fee decision will be made with cost of living in mind, PM says",
    "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c62emdly9vqo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T07:20:07+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Is it still affordable to study in Bristol?",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo": {
    "alerted": false,
@@ -7070,6 +7190,16 @@
    "title": "What's happening with BP's sell-off in the North Sea?",
    "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/videos/cm7022x65ex8o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T06:39:30+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "What's your total Christmas present spend?",
+   "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -7350,6 +7480,16 @@
    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy"
   },
+  "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated": {
+   "alerted": false,
+   "first_seen": "2026-12-19T23:48:22+00:00",
+   "launch": false,
+   "published": "2026-12-19T16:10:03+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
+  },
   "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude": {
    "alerted": false,
    "first_seen": "2026-11-30T08:03:00+00:00",
@@ -7491,5 +7631,5 @@
    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback"
   }
  },
- "last_scheduled_build": "2026-12-19T00:13:39+00:00"
+ "last_scheduled_build": "2026-12-19T23:48:22+00:00"
 }
