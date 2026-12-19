@@ -151,7 +151,7 @@
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
   },
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-17T21:24:56+00:00",
    "launch": true,
    "published": "2026-12-17T17:00:00+00:00",
