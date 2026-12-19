@@ -1010,6 +1010,16 @@
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
    "url": "https://openai.com/business/customer-stories/pillsbury"
   },
+  "https://openai.com/business/customer-stories/qodo": {
+   "alerted": true,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo"
+  },
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -4260,6 +4270,16 @@
    "title": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
   },
+  "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T07:58:55+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
+   "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+  },
   "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -4269,6 +4289,26 @@
    "source": "ABC News Business",
    "title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
    "url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338"
+  },
+  "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-17T20:20:21+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Coles says 'shop early' for Christmas this year as US markets soar — as it happened",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+  },
+  "https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T05:02:22+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Report shows buying a home is getting harder in regional Victoria",
+   "url": "https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616"
   },
   "https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828": {
    "alerted": false,
@@ -4300,6 +4340,16 @@
    "title": "David Jones store closure prompts fears for 130-year-old Magic Cave",
    "url": "https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548"
   },
+  "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T06:05:33+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Europeans reject 'final bid' to send Australian astronaut into space",
+   "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318"
+  },
   "https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -4320,6 +4370,26 @@
    "title": "Couple brings regional brewery back to life as place for community to connect",
    "url": "https://www.abc.net.au/news/2026-12-18/grand-ridge-brewery-mirboo-north-restoration-community-hub/107474250"
   },
+  "https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T05:47:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Is FOGO set for the scrap heap in Perth?",
+   "url": "https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412"
+  },
+  "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T08:10:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Landlord seeks to keep Rundle Mall's David Jones store open",
+   "url": "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724"
+  },
   "https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -4329,6 +4399,26 @@
    "source": "ABC News Business",
    "title": "High in the Himalayas, China's next mega hydro facility takes shape",
    "url": "https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860"
+  },
+  "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T04:18:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Indigenous anti-logging activist not punished for 'principled' protest",
+   "url": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806"
+  },
+  "https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T03:38:34+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Blue dye found in place of unapproved peptide in TGA testing",
+   "url": "https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906"
   },
   "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232": {
    "alerted": false,
@@ -4340,8 +4430,118 @@
    "title": "The 'demoralising' reality of Australia's competitive jobs market",
    "url": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232"
   },
-  "https://www.anthropic.com/conjectures": {
+  "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470": {
    "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T00:41:58+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "NSW local council bows to backlash, abandons 70pc rate hike",
+   "url": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470"
+  },
+  "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T02:48:09+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Site of controversial proposed abalone farm in Victoria to be sold",
+   "url": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966"
+  },
+  "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T23:31:44+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "What Texans can tell us about the data centre boom coming to country Australia",
+   "url": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102"
+  },
+  "https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T20:59:42+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Rubbish strike to hit bin collections across Victoria ahead of Christmas",
+   "url": "https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064"
+  },
+  "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T21:15:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+   "url": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878"
+  },
+  "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T22:35:45+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Kmart becomes latest to reveal customer data breach via third party",
+   "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+  },
+  "https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T21:51:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Students pull thousands of invasive starfish from local waterway",
+   "url": "https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178"
+  },
+  "https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T19:07:58+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
+   "url": "https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142"
+  },
+  "https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T21:06:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Canberrans can't afford to donate their normal contributions this festive season",
+   "url": "https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644"
+  },
+  "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T19:30:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Wine drinkers rethink their festive pour as low-alcohol options gain popularity",
+   "url": "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606"
+  },
+  "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T22:04:43+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "'Backbreaking work': Sydney underground train network celebrates 100 years",
+   "url": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686"
+  },
+  "https://www.anthropic.com/conjectures": {
+   "alerted": true,
    "first_seen": "2026-12-17T21:24:56+00:00",
    "launch": true,
    "published": "2026-12-17T00:00:00+00:00",
@@ -4619,6 +4819,16 @@
    "source": "BBC Business",
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T08:12:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo": {
    "alerted": false,
@@ -4910,6 +5120,16 @@
    "title": "Should India's bank customers be worried about their money?",
    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T13:17:13+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Woman struggles to raise cash to keep elderly warm",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo": {
    "alerted": false,
    "first_seen": "2026-12-14T09:26:04+00:00",
@@ -4969,6 +5189,16 @@
    "source": "BBC Business",
    "title": "Where will Warren Buffett's billions go?",
    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T00:42:47+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo": {
    "alerted": false,
@@ -5169,6 +5399,16 @@
    "source": "BBC Business",
    "title": "Community cafe tackles food poverty and isolation",
    "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c9n70004py6ko": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T12:20:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o": {
    "alerted": false,
@@ -5440,6 +5680,16 @@
    "title": "Independent shops pin hopes on Christmas events",
    "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T10:28:56+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -5550,6 +5800,16 @@
    "title": "Chancellor confirms £1.2bn miners' pension cash move",
    "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cm5y11nd32xko": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T15:54:49+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Bee Network fares frozen for whole of 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo": {
    "alerted": false,
    "first_seen": "2026-12-07T02:23:09+00:00",
@@ -5649,6 +5909,26 @@
    "source": "BBC Business",
    "title": "Who are the winners and losers from the Scottish Budget?",
    "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm879702nqwvo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T23:01:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm879zv1v791o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T16:25:48+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cm8x012rged9o": {
    "alerted": false,
@@ -5820,6 +6100,16 @@
    "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T13:30:41+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Free activities for families over Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo": {
    "alerted": false,
    "first_seen": "2026-12-08T07:01:51+00:00",
@@ -5980,6 +6270,16 @@
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cqe9k90ky08do": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T21:26:25+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Gas bills to rise by £237 a year from January",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -6070,6 +6370,16 @@
    "title": "How community supermarkets are a vital 'stop gap'",
    "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T07:48:21+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -6119,6 +6429,16 @@
    "source": "BBC Business",
    "title": "Anthropic boss says 'we don't know how' AI models work",
    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cr15ee24ll50o": {
+   "alerted": false,
+   "first_seen": "2026-12-19T00:13:39+00:00",
+   "launch": false,
+   "published": "2026-12-18T02:13:28+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o": {
    "alerted": false,
@@ -7151,5 +7471,5 @@
    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback"
   }
  },
- "last_scheduled_build": "2026-12-18T00:20:20+00:00"
+ "last_scheduled_build": "2026-12-19T00:13:39+00:00"
 }
