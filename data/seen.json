@@ -1211,7 +1211,7 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   "https://openai.com/index/introducing-gpt-live-1-2": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-18T19:08:52+00:00",
    "launch": true,
    "published": "2026-12-18T08:00:00+00:00",
