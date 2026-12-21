@@ -4610,6 +4610,16 @@
    "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
    "url": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"
   },
+  "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T02:09:19+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
+   "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250"
+  },
   "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864": {
    "alerted": false,
    "first_seen": "2026-12-19T23:48:22+00:00",
@@ -4640,6 +4650,16 @@
    "title": "Queensland council hit by scammers as caller impersonates IT help staff",
    "url": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864"
   },
+  "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T04:28:01+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Extended outage spoils Christmas trade in Harvey",
+   "url": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790"
+  },
   "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304": {
    "alerted": false,
    "first_seen": "2026-12-19T23:48:22+00:00",
@@ -4649,6 +4669,96 @@
    "source": "ABC News Business",
    "title": "Lab-grown meat finds promise and problems with scaling in Asia",
    "url": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"
+  },
+  "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T19:56:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "People voice concern over the use of AI-equipped cameras at swimming spots",
+   "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964"
+  },
+  "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T20:03:37+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Insurance quote of $25,000 for fire-resilient home shocks couple",
+   "url": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060"
+  },
+  "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T18:43:38+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
+   "url": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526"
+  },
+  "https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T19:10:23+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Algal bloom-destroyed reefs revived with traffic cones",
+   "url": "https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322"
+  },
+  "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T21:59:51+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
+   "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"
+  },
+  "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T20:34:05+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Extra emissions approved for NT gas hub despite concerns over carcinogens",
+   "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804"
+  },
+  "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T19:53:19+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
+   "url": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272"
+  },
+  "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T21:11:22+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Government takes $500 from man's bank account to pay someone else's fine",
+   "url": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824"
+  },
+  "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "NZ bank's climate risk policy holds a warning for Australian home owners",
+   "url": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976"
   },
   "https://www.anthropic.com/conjectures": {
    "alerted": true,
@@ -5680,6 +5790,16 @@
    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/ckddd77d0769o": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T09:37:08+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -5689,6 +5809,16 @@
    "source": "BBC Business",
    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T07:40:58+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "BBQ was used to heat home, fire service says",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo": {
    "alerted": false,
@@ -5849,6 +5979,16 @@
    "source": "BBC Business",
    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
    "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm0eve81dlxro": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T00:40:33+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo": {
    "alerted": false,
@@ -6039,6 +6179,16 @@
    "source": "BBC Business",
    "title": "Number of billionaires hits record high, banking giant says",
    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cm792pgxzq83o": {
+   "alerted": false,
+   "first_seen": "2026-12-21T00:18:18+00:00",
+   "launch": false,
+   "published": "2026-12-20T06:47:12+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The food banks relieving Christmas anxiety",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cm868vjl9502o": {
    "alerted": false,
@@ -7631,5 +7781,5 @@
    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback"
   }
  },
- "last_scheduled_build": "2026-12-19T23:48:22+00:00"
+ "last_scheduled_build": "2026-12-21T00:18:18+00:00"
 }
