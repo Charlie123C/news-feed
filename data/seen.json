@@ -1150,6 +1150,16 @@
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   },
+  "https://openai.com/index/gpt-ada-physics": {
+   "alerted": true,
+   "first_seen": "2026-12-21T19:18:37+00:00",
+   "launch": true,
+   "published": "2026-12-21T06:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics"
+  },
   "https://openai.com/index/honoring-human-rights-defenders": {
    "alerted": true,
    "first_seen": "2026-12-11T03:42:47+00:00",
@@ -1310,6 +1320,16 @@
    "title": "Millennium expands access to OpenAI models and expertise",
    "url": "https://openai.com/index/millennium-expands-openai-access"
   },
+  "https://openai.com/index/next-generation-game-development": {
+   "alerted": true,
+   "first_seen": "2026-12-21T19:18:37+00:00",
+   "launch": true,
+   "published": "2026-12-21T05:44:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development"
+  },
   "https://openai.com/index/norad-tracks-santa-2026": {
    "alerted": true,
    "first_seen": "2026-12-15T05:27:59+00:00",
@@ -1399,6 +1419,16 @@
    "source": "OpenAI",
    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
    "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  "https://openai.com/index/voyager": {
+   "alerted": false,
+   "first_seen": "2026-12-21T19:18:37+00:00",
+   "launch": true,
+   "published": "2026-12-21T14:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager"
   },
   "https://openai.com/index/vulnerability-response-with-ai": {
    "alerted": true,
@@ -4829,6 +4859,16 @@
    "source": "Anthropic",
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  "https://www.anthropic.com/news/updating-claudes-constitution": {
+   "alerted": true,
+   "first_seen": "2026-12-21T19:18:37+00:00",
+   "launch": true,
+   "published": "2026-12-21T00:00:00+00:00",
+   "section": "launches",
+   "source": "Anthropic",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
   },
   "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo": {
    "alerted": false,
