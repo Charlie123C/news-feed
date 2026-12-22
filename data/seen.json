@@ -590,6 +590,16 @@
    "title": "v2.1.355",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.356": {
+   "alerted": true,
+   "first_seen": "2026-12-22T22:16:53+00:00",
+   "launch": true,
+   "published": "2026-12-22T18:45:18+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
   "https://github.com/emilkowalski/skills/commit/0ed19ee18646d65b66dc69314c17a3cc40606b2d": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -1130,6 +1140,16 @@
    "title": "Bringing dots to more people in ChatGPT",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
   },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+   "alerted": true,
+   "first_seen": "2026-12-22T22:16:53+00:00",
+   "launch": true,
+   "published": "2026-12-22T19:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
   "https://openai.com/index/dynamic-weird-machine-programming": {
    "alerted": true,
    "first_seen": "2026-12-16T01:27:56+00:00",
@@ -1409,6 +1429,16 @@
    "source": "OpenAI",
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "alerted": true,
+   "first_seen": "2026-12-22T22:16:53+00:00",
+   "launch": true,
+   "published": "2026-12-22T12:00:00+00:00",
+   "section": "launches",
+   "source": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update"
   },
   "https://openai.com/index/opening-an-openai-office-in-canada": {
    "alerted": true,
