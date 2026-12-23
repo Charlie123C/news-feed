@@ -1281,7 +1281,7 @@
    "url": "https://openai.com/index/human-oversight-of-ai-research"
   },
   "https://openai.com/index/introducing-gpt-6-2-cyber": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-22T01:42:15+00:00",
    "launch": true,
    "published": "2026-12-21T00:00:00+00:00",
@@ -4940,6 +4940,16 @@
    "title": "More than 330 older Victorians stranded in hospital",
    "url": "https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792"
   },
+  "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-21T20:23:51+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "RBA warns of challenging 2027 — as it happened",
+   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+  },
   "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340": {
    "alerted": false,
    "first_seen": "2026-12-22T02:36:44+00:00",
@@ -4950,6 +4960,16 @@
    "title": "US passes AI chip bill, restricting exports to China",
    "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
   },
+  "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T09:04:09+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Coles has win over ACCC on plans for Australia's biggest outback city",
+   "url": "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160"
+  },
   "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876": {
    "alerted": false,
    "first_seen": "2026-12-22T02:36:44+00:00",
@@ -4959,6 +4979,16 @@
    "source": "ABC News Business",
    "title": "Woman's $7,000 energy debt slashed after move into energy-efficient rental",
    "url": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876"
+  },
+  "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T03:12:22+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Battle to protect bushland from bulldozers amid housing crisis",
+   "url": "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298"
   },
   "https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452": {
    "alerted": false,
@@ -5010,8 +5040,118 @@
    "title": "Yemen's war is crippling its economy. Now its people are paying the price",
    "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412"
   },
-  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+  "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102": {
    "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Children are quitting sport earlier as families feel cost pinch",
+   "url": "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"
+  },
+  "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T22:00:48+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Seabed sand mining plan still worrying locals despite minister's sign-off",
+   "url": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216"
+  },
+  "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T19:31:26+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Pensioners say they 'don't stand a chance' to get ahead of mortgage",
+   "url": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170"
+  },
+  "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australians risk disease and death due to cooling costs in extreme heat",
+   "url": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098"
+  },
+  "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T16:17:01+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
+   "url": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304"
+  },
+  "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T19:23:59+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Christmas 'rat race' for markets, fishers and butchers after Woolworths hack",
+   "url": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100"
+  },
+  "https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T23:15:02+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Queensland reclaims mango crown from NT for first time in decade",
+   "url": "https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068"
+  },
+  "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T14:01:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "More sellers walk away without a profit amid Australia's housing downturn",
+   "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716"
+  },
+  "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T18:14:28+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "NDIS provider slammed over failure to pay workers properly",
+   "url": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270"
+  },
+  "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-23T00:02:38+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woodside ships first gas from Scarborough project",
+   "url": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588"
+  },
+  "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T05:54:28+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct",
+   "url": "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654"
+  },
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+   "alerted": true,
    "first_seen": "2026-12-22T01:42:15+00:00",
    "launch": true,
    "published": "2026-12-21T00:00:00+00:00",
@@ -5870,6 +6010,16 @@
    "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
    "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T11:56:42+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c804wv23dk5yo": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -5909,6 +6059,16 @@
    "source": "BBC Business",
    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
    "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c8n500k4694wo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T07:28:17+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o": {
    "alerted": false,
@@ -6030,6 +6190,16 @@
    "title": "Mechanics warn social media DIY car repairs can be dangerous",
    "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T10:12:07+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -6139,6 +6309,16 @@
    "source": "BBC Business",
    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ckg558lj0m70o": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T10:32:49+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "UK government borrows less than expected in November",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o": {
    "alerted": false,
@@ -6640,6 +6820,16 @@
    "title": "Tesla's self-driving system approved for whole of EU",
    "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T15:02:11+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cmewv781exqgo": {
    "alerted": false,
    "first_seen": "2026-12-08T07:01:51+00:00",
@@ -7130,6 +7320,16 @@
    "title": "'Dunesday' helps smash US box office record with $465m weekend",
    "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T06:16:27+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Families to miss out on free Christmas holiday clubs",
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -7209,6 +7409,16 @@
    "source": "BBC Business",
    "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
    "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/crlyy43184q7o": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T03:30:59+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/crm4rygl4m3o": {
    "alerted": false,
@@ -7309,6 +7519,16 @@
    "source": "BBC Business",
    "title": "Some Scots in higher council tax bands to get £100 energy payment",
    "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cw0740mk59ydo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-23T00:01:37+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why TV prices are beating inflation",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cw143dyg47m4o": {
    "alerted": false,
@@ -7569,6 +7789,16 @@
    "source": "BBC Business",
    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cxm224ey379lo": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T21:37:36+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cxvg275y9de8o": {
    "alerted": false,
@@ -8189,7 +8419,17 @@
    "source": "Lenny's Newsletter",
    "title": "I want your feedback",
    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback"
+  },
+  "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new": {
+   "alerted": false,
+   "first_seen": "2026-12-23T01:10:10+00:00",
+   "launch": false,
+   "published": "2026-12-22T13:31:57+00:00",
+   "section": "builders",
+   "source": "Lenny's Newsletter",
+   "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+   "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-22T02:36:44+00:00"
+ "last_scheduled_build": "2026-12-23T01:10:10+00:00"
 }
