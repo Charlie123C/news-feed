@@ -610,6 +610,16 @@
    "title": "v2.1.357",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
   },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.358": {
+   "alerted": true,
+   "first_seen": "2026-12-24T11:48:35+00:00",
+   "launch": true,
+   "published": "2026-12-24T03:55:01+00:00",
+   "section": "launches",
+   "source": "Claude Code",
+   "title": "v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
   "https://github.com/emilkowalski/skills/commit/0ed19ee18646d65b66dc69314c17a3cc40606b2d": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
