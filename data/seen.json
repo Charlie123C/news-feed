@@ -5430,6 +5430,16 @@
    "title": "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
    "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"
   },
+  "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006": {
+   "alerted": false,
+   "first_seen": "2026-12-26T01:00:05+00:00",
+   "launch": false,
+   "published": "2026-12-25T06:14:39+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Malicious code found on five Australian appliance shopping websites",
+   "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+  },
   "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468": {
    "alerted": false,
    "first_seen": "2026-12-25T01:10:53+00:00",
@@ -5449,6 +5459,26 @@
    "source": "ABC News Business",
    "title": "Collapse of Victorian energy company referred to federal police",
    "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"
+  },
+  "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548": {
+   "alerted": false,
+   "first_seen": "2026-12-26T01:00:05+00:00",
+   "launch": false,
+   "published": "2026-12-25T19:44:17+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Late morning surge to Boxing Day sales as retailers look for boost",
+   "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+  },
+  "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726": {
+   "alerted": false,
+   "first_seen": "2026-12-26T01:00:05+00:00",
+   "launch": false,
+   "published": "2026-12-25T18:50:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australia's housing crisis pushes would-be home owners overseas",
+   "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
   },
   "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654": {
    "alerted": false,
@@ -6509,6 +6539,16 @@
    "source": "BBC Business",
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno": {
+   "alerted": false,
+   "first_seen": "2026-12-26T01:00:05+00:00",
+   "launch": false,
+   "published": "2026-12-25T14:01:20+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o": {
    "alerted": false,
@@ -7599,6 +7639,16 @@
    "source": "BBC Business",
    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
    "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cqn447klkwgdo": {
+   "alerted": false,
+   "first_seen": "2026-12-26T01:00:05+00:00",
+   "launch": false,
+   "published": "2026-12-25T07:52:16+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo": {
    "alerted": false,
@@ -8921,5 +8971,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-25T01:10:53+00:00"
+ "last_scheduled_build": "2026-12-26T01:00:05+00:00"
 }
