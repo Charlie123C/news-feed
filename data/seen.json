@@ -300,6 +300,16 @@
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   },
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+   "alerted": true,
+   "first_seen": "2026-12-27T18:59:55+00:00",
+   "launch": true,
+   "published": "2026-12-27T14:50:31+00:00",
+   "section": "launches",
+   "source": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
   "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
    "alerted": true,
    "first_seen": "2026-11-30T04:38:49+00:00",
