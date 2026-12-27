@@ -650,6 +650,16 @@
    "title": "Unhobble skill prompts per Anthropic's prompt-audit (#63)",
    "url": "https://github.com/emilkowalski/skills/commit/17a34418ac3085aa806f09be5669100ad13117a5"
   },
+  "https://github.com/emilkowalski/skills/commit/2438e23603a7dd34d4e5740f905abcbe23145fd4": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:31:31+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Fix what the evals found in the skills",
+   "url": "https://github.com/emilkowalski/skills/commit/2438e23603a7dd34d4e5740f905abcbe23145fd4"
+  },
   "https://github.com/emilkowalski/skills/commit/26190d575e94a9d5842012a141438fa64ae6ae7b": {
    "alerted": false,
    "first_seen": "2026-12-17T01:44:35+00:00",
@@ -680,6 +690,26 @@
    "title": "Merge pull request #69 from emilkowalski/remove-icon-reference",
    "url": "https://github.com/emilkowalski/skills/commit/3974db40a0dafead7e1829cd933ba4e7addd0d3a"
   },
+  "https://github.com/emilkowalski/skills/commit/3db92869b28a7fc7dc99f3593966b848706b73a0": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T22:05:57+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Use the same flick rule in every recipe",
+   "url": "https://github.com/emilkowalski/skills/commit/3db92869b28a7fc7dc99f3593966b848706b73a0"
+  },
+  "https://github.com/emilkowalski/skills/commit/3ee2f065beba5b627beba0217d79d17b9c2a8423": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:32:29+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #82 from emilkowalski/readme-no-changelog",
+   "url": "https://github.com/emilkowalski/skills/commit/3ee2f065beba5b627beba0217d79d17b9c2a8423"
+  },
   "https://github.com/emilkowalski/skills/commit/3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad": {
    "alerted": false,
    "first_seen": "2026-11-30T04:38:49+00:00",
@@ -700,6 +730,16 @@
    "title": "Remove the README's banner and badge images",
    "url": "https://github.com/emilkowalski/skills/commit/43685f6e6cd2b74cb9c29ab8495c7f30a40e37d0"
   },
+  "https://github.com/emilkowalski/skills/commit/465faac2bcb13bf57e7214aa462665733e4b05ce": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T22:10:03+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Catch a quick change of direction, and a finger sliding off a hold bu…",
+   "url": "https://github.com/emilkowalski/skills/commit/465faac2bcb13bf57e7214aa462665733e4b05ce"
+  },
   "https://github.com/emilkowalski/skills/commit/467c9a5a98cf2044a3287796d84b6aa7c78b0391": {
    "alerted": false,
    "first_seen": "2026-12-17T01:44:35+00:00",
@@ -709,6 +749,46 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Remove every image so the plugin passes directory review",
    "url": "https://github.com/emilkowalski/skills/commit/467c9a5a98cf2044a3287796d84b6aa7c78b0391"
+  },
+  "https://github.com/emilkowalski/skills/commit/4c6dc52d859877d0e5db3897205ba70f4521483f": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T22:15:46+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Track a drag's speed instead of using Motion's average",
+   "url": "https://github.com/emilkowalski/skills/commit/4c6dc52d859877d0e5db3897205ba70f4521483f"
+  },
+  "https://github.com/emilkowalski/skills/commit/4d18fa4f080c007f8cee0c3f09ada306857c364a": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-25T22:36:33+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge the animation skills into emil-design-eng and improve-animations",
+   "url": "https://github.com/emilkowalski/skills/commit/4d18fa4f080c007f8cee0c3f09ada306857c364a"
+  },
+  "https://github.com/emilkowalski/skills/commit/51a843f5336972a49138d4ea1a4226572832f0c7": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:24:58+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #81 from emilkowalski/fix-skill-bugs",
+   "url": "https://github.com/emilkowalski/skills/commit/51a843f5336972a49138d4ea1a4226572832f0c7"
+  },
+  "https://github.com/emilkowalski/skills/commit/5d35219eb9f888bee634789f7240310c02b08cc5": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:32:15+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Remove the changelog link from the README",
+   "url": "https://github.com/emilkowalski/skills/commit/5d35219eb9f888bee634789f7240310c02b08cc5"
   },
   "https://github.com/emilkowalski/skills/commit/5eb02f79fddaeb6599f0a7c793048022ea60c636": {
    "alerted": false,
@@ -780,6 +860,16 @@
    "title": "Address Snyk findings in ui-research",
    "url": "https://github.com/emilkowalski/skills/commit/82d613b20ae1ef6e8c1951232d8f8edabf784f95"
   },
+  "https://github.com/emilkowalski/skills/commit/852a8965b51f4058d1ac0c638ec09785a98f7ff0": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:19:17+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #79 from emilkowalski/fix-expo-press-crash",
+   "url": "https://github.com/emilkowalski/skills/commit/852a8965b51f4058d1ac0c638ec09785a98f7ff0"
+  },
   "https://github.com/emilkowalski/skills/commit/8660acef2380863cd8a6f40febd208e4f396d0d2": {
    "alerted": false,
    "first_seen": "2026-12-14T09:26:04+00:00",
@@ -789,6 +879,26 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Merge pull request #68 from emilkowalski/link-skill-pages",
    "url": "https://github.com/emilkowalski/skills/commit/8660acef2380863cd8a6f40febd208e4f396d0d2"
+  },
+  "https://github.com/emilkowalski/skills/commit/8f244239044eecc383f910c7397abb1009cfd48f": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:21:55+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge remote-tracking branch 'origin/fix-skill-bugs' into better-builds",
+   "url": "https://github.com/emilkowalski/skills/commit/8f244239044eecc383f910c7397abb1009cfd48f"
+  },
+  "https://github.com/emilkowalski/skills/commit/9b5af55f8400fc4360de6809d3b00c48bc807100": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:30:42+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Fix the Expo press recipe crashing on Reanimated 4",
+   "url": "https://github.com/emilkowalski/skills/commit/9b5af55f8400fc4360de6809d3b00c48bc807100"
   },
   "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3": {
    "alerted": false,
@@ -800,6 +910,16 @@
    "title": "Link each skill to its page on aiforui.dev",
    "url": "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3"
   },
+  "https://github.com/emilkowalski/skills/commit/bc06a6f33d1f9021413e82a24f667a08a2fb0a33": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T23:19:33+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #78 from emilkowalski/consolidate-animation-skills",
+   "url": "https://github.com/emilkowalski/skills/commit/bc06a6f33d1f9021413e82a24f667a08a2fb0a33"
+  },
   "https://github.com/emilkowalski/skills/commit/c81f8e8a9c7bc36bd453c348050440f111cc527a": {
    "alerted": false,
    "first_seen": "2026-12-09T22:32:46+00:00",
@@ -809,6 +929,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Drop the bundled script from fix-layout-shift",
    "url": "https://github.com/emilkowalski/skills/commit/c81f8e8a9c7bc36bd453c348050440f111cc527a"
+  },
+  "https://github.com/emilkowalski/skills/commit/cb5618835c0eb929e635d496ce483f100d65d859": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:46:10+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Fix what the second round of evals found",
+   "url": "https://github.com/emilkowalski/skills/commit/cb5618835c0eb929e635d496ce483f100d65d859"
   },
   "https://github.com/emilkowalski/skills/commit/cbf285494554afb6fcf8cf8f6be15c47a404e784": {
    "alerted": false,
@@ -840,6 +970,16 @@
    "title": "Remove hidden characters so the plugin passes directory review",
    "url": "https://github.com/emilkowalski/skills/commit/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d"
   },
+  "https://github.com/emilkowalski/skills/commit/e679f3c0ad776eef39e261d0b349e45d6ba95fcd": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T22:19:28+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge remote-tracking branch 'origin/fix-expo-press-crash' into fix-s…",
+   "url": "https://github.com/emilkowalski/skills/commit/e679f3c0ad776eef39e261d0b349e45d6ba95fcd"
+  },
   "https://github.com/emilkowalski/skills/commit/ea0f5d899893ac08b4ca2e6d7742366844f86882": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -849,6 +989,26 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Merge pull request #72 from emilkowalski/add-ui-research",
    "url": "https://github.com/emilkowalski/skills/commit/ea0f5d899893ac08b4ca2e6d7742366844f86882"
+  },
+  "https://github.com/emilkowalski/skills/commit/eb6314c1d9843e030db9bf23ce69b6185baaa3e4": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T22:19:08+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Judge a flick by its last move in every recipe",
+   "url": "https://github.com/emilkowalski/skills/commit/eb6314c1d9843e030db9bf23ce69b6185baaa3e4"
+  },
+  "https://github.com/emilkowalski/skills/commit/ee43e8acf468c18d5616cbab8860d5760ae11244": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:59:56+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Read a flick from its last moment, and let a flick back cancel",
+   "url": "https://github.com/emilkowalski/skills/commit/ee43e8acf468c18d5616cbab8860d5760ae11244"
   },
   "https://github.com/emilkowalski/skills/commit/f2a50de0df80919bea4a498af1c7d2b38bce5ebf": {
    "alerted": false,
@@ -5470,6 +5630,16 @@
    "title": "Late morning surge to Boxing Day sales as retailers look for boost",
    "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
   },
+  "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T05:45:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Electrolux says credit card-skimming code affected websites since September",
+   "url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944"
+  },
   "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726": {
    "alerted": false,
    "first_seen": "2026-12-26T01:00:05+00:00",
@@ -5479,6 +5649,76 @@
    "source": "ABC News Business",
    "title": "Australia's housing crisis pushes would-be home owners overseas",
    "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
+  },
+  "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T04:39:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Hitting the road or grabbing a flight this summer break? Here's what to expect",
+   "url": "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146"
+  },
+  "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T08:37:57+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Telstra services being restored after mobile user issue",
+   "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
+  },
+  "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T18:42:33+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "'My heart sank': Family loses $7k in Booking.com scam",
+   "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556"
+  },
+  "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:02:18+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Bunnings facial recognition rollout on track despite data breaches",
+   "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+  },
+  "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:09:19+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Fire experts warn of dangers lurking in popular Christmas gifts",
+   "url": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094"
+  },
+  "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T18:57:58+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+   "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982"
+  },
+  "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T21:10:42+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"
   },
   "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654": {
    "alerted": false,
@@ -6189,6 +6429,16 @@
    "source": "BBC Business",
    "title": "Woman struggles to raise cash to keep elderly warm",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T07:11:56+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Are influencers changing the way we see car boot sales?",
+   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o": {
    "alerted": false,
@@ -8030,6 +8280,16 @@
    "title": "Some Scots in higher council tax bands to get £100 energy payment",
    "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cvy00939y8ydo": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T18:08:04+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cw0740mk59ydo": {
    "alerted": false,
    "first_seen": "2026-12-23T01:10:10+00:00",
@@ -8339,6 +8599,16 @@
    "source": "BBC Business",
    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
    "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo": {
+   "alerted": false,
+   "first_seen": "2026-12-27T00:28:10+00:00",
+   "launch": false,
+   "published": "2026-12-26T16:45:35+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/c52e8yze8477o": {
    "alerted": false,
@@ -8971,5 +9241,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-26T01:00:05+00:00"
+ "last_scheduled_build": "2026-12-27T00:28:10+00:00"
 }
