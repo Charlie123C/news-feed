@@ -5690,6 +5690,16 @@
    "title": "'My heart sank': Family loses $7k in Booking.com scam",
    "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556"
   },
+  "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T02:36:05+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Bunnings email raises possibility data breach is larger than first thought",
+   "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+  },
   "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558": {
    "alerted": false,
    "first_seen": "2026-12-27T00:28:10+00:00",
@@ -5699,6 +5709,26 @@
    "source": "ABC News Business",
    "title": "Bunnings facial recognition rollout on track despite data breaches",
    "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+  },
+  "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T01:41:29+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Electrolux says 18,000 customers' credit card details may be stolen",
+   "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+  },
+  "https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T06:33:02+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "End of an era as beloved Adelaide craft store closes after 45 years",
+   "url": "https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992"
   },
   "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094": {
    "alerted": false,
@@ -5729,6 +5759,26 @@
    "source": "ABC News Business",
    "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
    "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"
+  },
+  "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T19:00:19+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
+   "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"
+  },
+  "https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T18:18:47+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Seals die from sedation injury and netting at salmon farms",
+   "url": "https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390"
   },
   "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654": {
    "alerted": false,
@@ -5940,6 +5990,16 @@
    "title": "Flat owners complain about 'unfair' service charges",
    "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T19:16:26+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -6139,6 +6199,16 @@
    "source": "BBC Business",
    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T16:09:39+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6174w90yr4eo": {
    "alerted": false,
@@ -6840,6 +6910,16 @@
    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-28T00:45:30+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "You don't need a receipt - your rights to return Christmas presents",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cjg46ed35p1do": {
    "alerted": false,
    "first_seen": "2026-12-12T10:55:42+00:00",
@@ -6949,6 +7029,16 @@
    "source": "BBC Business",
    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T07:22:19+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/ckddd77d0769o": {
    "alerted": false,
@@ -7860,6 +7950,16 @@
    "title": "Asia made a big AI bet on Nvidia. What happens now?",
    "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cqgllkrpj407o": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T07:20:53+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "The parkour coach helping children find their courage",
+   "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cqgm340l8x41o": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -7949,6 +8049,16 @@
    "source": "BBC Business",
    "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
    "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T08:03:38+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Record rush to court before no-fault evictions ended",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo": {
    "alerted": false,
@@ -8069,6 +8179,16 @@
    "source": "BBC Business",
    "title": "Families to miss out on free Christmas holiday clubs",
    "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo": {
+   "alerted": false,
+   "first_seen": "2026-12-28T00:48:54+00:00",
+   "launch": false,
+   "published": "2026-12-27T22:57:46+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo": {
    "alerted": false,
@@ -9251,5 +9371,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-27T00:28:10+00:00"
+ "last_scheduled_build": "2026-12-28T00:48:54+00:00"
 }
