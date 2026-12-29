@@ -1,18 +1,22 @@
 # Builds the news page once a day and puts it on GitHub Pages.
 #
 # WHO STARTS IT
-# 1. The outside timer (cron-job.org) presses "Run workflow" at 6am Sydney time, all
-#    year round, with the "morning page" box ticked. This is the normal route. It was
-#    added because GitHub's own scheduler never fired on this repo.
-# 2. GitHub's own schedule below is a fallback two hours later. If the morning page
-#    was already built it does nothing. 21:00 UTC is 8am Sydney in summer, 7am in winter.
+# 1. GitHub's own schedule below. GitHub starts it 3 to 6 hours late, so it asks four
+#    times, from 15:17 UTC (2:17am Sydney in summer, 1:17am in winter). The first run
+#    that starts after 5am Sydney builds the page and the others do nothing. The odd
+#    minutes are on purpose: GitHub is busiest, and latest, exactly on the hour.
+# 2. An outside timer (cron-job.org), if one is set up: see README.md. It presses "Run
+#    workflow" with the "morning page" box ticked.
 # 3. You, with the Run workflow button, any time.
 
 name: Daily build
 
 on:
   schedule:
-    - cron: "0 21 * * *"
+    - cron: "17 15 * * *"
+    - cron: "17 17 * * *"
+    - cron: "17 19 * * *"
+    - cron: "17 21 * * *"
   # Adds a "Run workflow" button on the Actions tab so you can build any time.
   # The outside timer ticks this box. Tick it yourself only if you're pressing the
   # button INSTEAD of the automatic morning run. Leave it unticked for a quick refresh.

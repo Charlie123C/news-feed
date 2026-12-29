@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import sys
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import alerts
 import fetcher
@@ -33,14 +34,13 @@ import store
 MAX_CATCH_UP_HOURS = 48
 # A story that shows up in its feed late can still make the page if it's newer than this.
 LATE_ARRIVAL_MAX_AGE_HOURS = 72
-# The morning page is normally built by the outside timer (cron-job.org) at 6am Sydney.
-# If someone triggers the morning edition again within this many hours (a second timer
-# job, or you pressing the button with the box ticked), it does nothing.
+# If someone triggers the morning edition again within this many hours (an outside timer,
+# or you pressing the button with the box ticked), it does nothing.
 SAME_MORNING_HOURS = 3
-# GitHub's own schedule is only a fallback, a couple of hours after the outside timer.
-# It does nothing if a morning page was already built within this many hours, so it
-# only acts on a day when the outside timer didn't.
-FALLBACK_SKIP_HOURS = 20
+# GitHub starts scheduled jobs 3 to 6 hours late, so the workflow asks several times from
+# 2am Sydney. A run that starts before this hour leaves the page to the next one, and once
+# a page has been built after it, the later runs that day do nothing.
+MORNING_STARTS_AT_HOUR = 5
 
 
 def fetch_all(sources: list[dict], state: dict, now: datetime, lookback_days: int) -> list[str]:
@@ -130,6 +130,15 @@ def morning_build_already_done(state: dict, now: datetime, within_hours: int) ->
     return now - datetime.fromisoformat(last_morning_build) < timedelta(hours=within_hours)
 
 
+def morning_page_is_due(state: dict, now: datetime, timezone_name: str) -> bool:
+    """For GitHub's own schedule: is it morning in Sydney, with today's page not built yet?"""
+    local_now = now.astimezone(ZoneInfo(timezone_name))
+    morning = local_now.replace(hour=MORNING_STARTS_AT_HOUR, minute=0, second=0)
+    last_morning_build = state.get("last_scheduled_build")
+    already_built = last_morning_build and datetime.fromisoformat(last_morning_build) >= morning
+    return local_now >= morning and not already_built
+
+
 def stay_quiet_after_recovery(state: dict) -> None:
     """After seen.json had to be rebuilt from empty, we can't tell which launches were
     already alerted. Staying quiet for one run is better than sending duplicates."""
@@ -150,8 +159,10 @@ def report_rejected_alerts(rejected: int) -> None:
 def run_daily(args, config: dict, now: datetime) -> None:
     sources, skipped_sources = settings.load_sources()
     state = store.load_state()
-    skip_window_hours = FALLBACK_SKIP_HOURS if args.fallback else SAME_MORNING_HOURS
-    if args.scheduled and morning_build_already_done(state, now, skip_window_hours):
+    if args.fallback and not morning_page_is_due(state, now, config["TIMEZONE"]):
+        print("It's before 5am or today's morning page is already built, so this run has nothing to do.")
+        return
+    if args.scheduled and not args.fallback and morning_build_already_done(state, now, SAME_MORNING_HOURS):
         print("Today's morning page was already built, so this run has nothing to do.")
         return
 
@@ -241,7 +252,7 @@ def main() -> None:
     parser.add_argument(
         "--fallback",
         action="store_true",
-        help="with --scheduled: only build if no morning page was built today (used by GitHub's own schedule)",
+        help="with --scheduled: only build from 5am Sydney, once a day (used by GitHub's own schedule)",
     )
     args = parser.parse_args()
 

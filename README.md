@@ -8,10 +8,10 @@ Actions and GitHub Pages, with no AI and no paid services.
 
 - **`sources.yaml`** lists the feeds. **`config.yaml`** holds the settings (including `X_LIST_URL`).
 - **Daily build** (`.github/workflows/daily-build.yml`) fetches every feed, builds
-  the page and publishes it. It is started at **6am Sydney time, all year**, by an
-  outside timer (see "The outside timer" below), because GitHub's own scheduler
-  never fired on this repo. GitHub's schedule is kept as a fallback two hours
-  later (8am in summer, 7am in winter) and does nothing if the page was already built.
+  the page and publishes it. GitHub starts its scheduled jobs 3 to 6 hours late, so
+  the workflow asks four times through the night and the first run after **5am Sydney
+  time** builds the page. Expect it between 5am and 8am. An outside timer can make it
+  exactly 6am (see "The outside timer" below).
 - **Hourly launch check** (`.github/workflows/launch-check.yml`) looks only at the
   sources marked `launch: true` and sends a Telegram alert for a new story when its
   title sounds like a launch (see "Change which launches ping you" below).
@@ -73,9 +73,9 @@ If you edit on your computer instead, run `git pull` first. The workflows commit
 
 ## The outside timer
 
-GitHub is supposed to start the workflows on a schedule, but on this repo it never
-did. So a free service, [cron-job.org](https://cron-job.org), presses the **Run
-workflow** button instead, using two jobs in your cron-job.org account:
+This is optional. GitHub starts the workflows by itself, but late. A free service,
+[cron-job.org](https://cron-job.org), can press the **Run workflow** button on time
+instead, using two jobs in your cron-job.org account:
 
 | Job | When (Sydney time) | What it starts |
 |---|---|---|
