@@ -1810,6 +1810,16 @@
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
   },
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T20:24:35+00:00",
+   "section": "builders",
+   "source": "Simon Willison",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  },
   "https://simonwillison.net/2026/Dec/7/transcribe-2": {
    "alerted": false,
    "first_seen": "2026-12-08T07:01:51+00:00",
@@ -5870,6 +5880,66 @@
    "title": "Camel farm and animal refuge at risk of closure amid tourism slump",
    "url": "https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282"
   },
+  "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T03:58:43+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Nathan Tinkler returns to coal industry, takes over mine with $315m debt",
+   "url": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356"
+  },
+  "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T08:31:45+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
+   "url": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
+  },
+  "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T08:46:24+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+   "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
+  },
+  "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T20:01:12+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Timber town ponders future as logging ban looms",
+   "url": "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194"
+  },
+  "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T20:47:01+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Google says Gemini AI code stolen by hackers in potential world first",
+   "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+  },
+  "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T22:33:11+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Sophisticated hacking tool found on Grazia website",
+   "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
+  },
   "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654": {
    "alerted": false,
    "first_seen": "2026-12-23T01:10:10+00:00",
@@ -6019,6 +6089,16 @@
    "source": "BBC Business",
    "title": "UK economy stalls in October but overall growth robust",
    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c34gnz0z52jko": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T07:10:17+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Man who sofa surfed for two years calls for housing action",
+   "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo": {
    "alerted": false,
@@ -7980,6 +8060,16 @@
    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T16:18:28+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cq99e7rypz3no": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -8570,6 +8660,16 @@
    "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-30T01:21:01+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cw5y12262y5no": {
    "alerted": false,
    "first_seen": "2026-12-05T02:49:25+00:00",
@@ -8689,6 +8789,16 @@
    "source": "BBC Business",
    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
    "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo": {
+   "alerted": false,
+   "first_seen": "2026-12-30T01:48:50+00:00",
+   "launch": false,
+   "published": "2026-12-29T06:28:44+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Cost of living increases debt concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo": {
    "alerted": false,
@@ -9501,5 +9611,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-29T03:32:34+00:00"
+ "last_scheduled_build": "2026-12-30T01:48:50+00:00"
 }
