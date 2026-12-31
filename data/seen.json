@@ -91,7 +91,7 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-29T21:25:56+00:00",
    "launch": true,
    "published": "2026-12-29T15:00:00+00:00",
@@ -111,7 +111,7 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
-   "alerted": false,
+   "alerted": true,
    "first_seen": "2026-12-29T21:25:56+00:00",
    "launch": true,
    "published": "2026-12-29T15:00:00+00:00",
