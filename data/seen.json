@@ -190,16 +190,6 @@
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
   },
-  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
-   "alerted": true,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": true,
-   "published": "2026-11-24T16:00:00+00:00",
-   "section": "launches",
-   "source": "Google AI",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
-  },
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": {
    "alerted": true,
    "first_seen": "2026-12-17T21:24:56+00:00",
@@ -350,16 +340,6 @@
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
   },
-  "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
-   "alerted": true,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": true,
-   "published": "2026-11-24T13:07:53+00:00",
-   "section": "launches",
-   "source": "Google DeepMind",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-  },
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
    "alerted": true,
    "first_seen": "2026-12-16T21:51:54+00:00",
@@ -399,16 +379,6 @@
    "source": "Google DeepMind",
    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-  },
-  "https://github.com/anthropics/claude-code/releases/tag/v2.1.332": {
-   "alerted": true,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": true,
-   "published": "2026-11-25T01:32:14+00:00",
-   "section": "launches",
-   "source": "Claude Code",
-   "title": "v2.1.332",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
   },
   "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": {
    "alerted": true,
@@ -1350,16 +1320,6 @@
    "title": "Global post-election report",
    "url": "https://openai.com/index/global-post-election-report"
   },
-  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
-   "alerted": true,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": true,
-   "published": "2026-11-24T13:00:00+00:00",
-   "section": "launches",
-   "source": "OpenAI",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-  },
   "https://openai.com/index/gpt-ada-physics": {
    "alerted": true,
    "first_seen": "2026-12-21T19:18:37+00:00",
@@ -1610,16 +1570,6 @@
    "title": "Reconstructing molecular structures with AI",
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   },
-  "https://openai.com/index/searching-for-distant-planets-with-astra": {
-   "alerted": true,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": true,
-   "published": "2026-11-24T11:00:00+00:00",
-   "section": "launches",
-   "source": "OpenAI",
-   "title": "Searching for distant planets with Astra",
-   "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-  },
   "https://openai.com/index/surprising-agent-behavior-in-eim1": {
    "alerted": true,
    "first_seen": "2026-12-24T03:34:35+00:00",
@@ -1720,6 +1670,16 @@
    "title": "Datasette video advent calendar retrospective",
    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
   },
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T23:33:36+00:00",
+   "section": "builders",
+   "source": "Simon Willison",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
   "https://simonwillison.net/2026/Dec/7/transcribe-2": {
    "alerted": false,
    "first_seen": "2026-12-08T07:01:51+00:00",
@@ -1739,16 +1699,6 @@
    "source": "Simon Willison",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
-  },
-  "https://simonwillison.net/2026/Nov/24/llm-inflection-points": {
-   "alerted": false,
-   "first_seen": "2026-11-30T08:03:00+00:00",
-   "launch": false,
-   "published": "2026-11-24T23:02:07+00:00",
-   "section": "builders",
-   "source": "Simon Willison",
-   "title": "Three LLM inflection points in twelve months",
-   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
   },
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
    "alerted": false,
@@ -5850,6 +5800,16 @@
    "title": "Sophisticated hacking tool found on Grazia website",
    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
   },
+  "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T03:28:58+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Ice cream maker apologises as supply problems prompt customer 'angst'",
+   "url": "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004"
+  },
   "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566": {
    "alerted": false,
    "first_seen": "2026-12-31T01:33:26+00:00",
@@ -5859,6 +5819,16 @@
    "source": "ABC News Business",
    "title": "Gucci bosses face backlash after leaked comments about 'milking' customers",
    "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566"
+  },
+  "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T01:39:03+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Woolworths reveals $1 billion cost of cyber attack",
+   "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
   },
   "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884": {
    "alerted": false,
@@ -5889,6 +5859,76 @@
    "source": "ABC News Business",
    "title": "'$450 for a box of groceries': Remote communities face cost-of-living stress",
    "url": "https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202"
+  },
+  "https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T04:40:27+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania",
+   "url": "https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928"
+  },
+  "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T06:51:37+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "US bans Chinese cars until at least 2042",
+   "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+  },
+  "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T06:30:30+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+   "url": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318"
+  },
+  "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T19:11:55+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Base jumper who suffered catastrophic injuries used video to change will",
+   "url": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"
+  },
+  "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T21:00:17+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "E-tagging for sheep and goats among changes in agriculture in 2027",
+   "url": "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692"
+  },
+  "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T21:19:54+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Musicians lament 'obscenely unfair' AI training amid venue closures",
+   "url": "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536"
+  },
+  "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2027-01-01T00:01:53+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Community garden digs deep to ease cost-of-living pressures",
+   "url": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924"
   },
   "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056": {
    "alerted": false,
@@ -6069,6 +6109,16 @@
    "source": "BBC Business",
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c35yn8x748e9o": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2027-01-01T01:36:19+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Will I get the £100 energy payment and when will I receive it?",
+   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c3dky111m40o": {
    "alerted": false,
@@ -6619,6 +6669,16 @@
    "source": "BBC Business",
    "title": "Why some cyclists run red lights - and what could stop them",
    "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T15:16:36+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why has the US banned Chinese cars?",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/c6ly59eq830po": {
    "alerted": false,
@@ -7710,6 +7770,16 @@
    "title": "How to keep your parcels safe from thieves ahead of Christmas",
    "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T01:52:39+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -7820,6 +7890,16 @@
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2027-01-01T00:03:35+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cmn0d6pd279po": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -7910,16 +7990,6 @@
    "title": "A company has been hacked and my data has been stolen - what should I do?",
    "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
   },
-  "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo": {
-   "alerted": false,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": false,
-   "published": "2026-11-25T00:34:05+00:00",
-   "section": "business",
-   "source": "BBC Business",
-   "title": "Why tiny cars are taking off across Europe",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss"
-  },
   "https://www.bbc.co.uk/news/articles/cmx27142y534o": {
    "alerted": false,
    "first_seen": "2026-12-09T05:24:53+00:00",
@@ -7989,6 +8059,16 @@
    "source": "BBC Business",
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cq62p151y2exo": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2027-01-01T00:15:13+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cq782p35yp4ko": {
    "alerted": false,
@@ -8330,6 +8410,16 @@
    "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T09:21:59+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o": {
    "alerted": false,
    "first_seen": "2026-12-03T20:57:38+00:00",
@@ -8369,6 +8459,16 @@
    "source": "BBC Business",
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T07:20:23+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo": {
    "alerted": false,
@@ -8570,6 +8670,16 @@
    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cvj66889373do": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T12:06:55+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko": {
    "alerted": false,
    "first_seen": "2026-12-11T10:50:45+00:00",
@@ -8739,6 +8849,16 @@
    "source": "BBC Business",
    "title": "Royal Mail six-day delivery duty may need to change, regulator says",
    "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo": {
+   "alerted": false,
+   "first_seen": "2027-01-01T01:49:59+00:00",
+   "launch": false,
+   "published": "2026-12-31T08:11:04+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/articles/cw9876neegg6o": {
    "alerted": false,
@@ -9310,16 +9430,6 @@
    "title": "AI debates debunked",
    "url": "https://www.bensbites.com/p/ai-debates-debunked"
   },
-  "https://www.bensbites.com/p/commitment-issues-app-edition": {
-   "alerted": false,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": false,
-   "published": "2026-11-24T14:04:45+00:00",
-   "section": "builders",
-   "source": "Ben's Bites",
-   "title": "Commitment issues (app edition)",
-   "url": "https://www.bensbites.com/p/commitment-issues-app-edition"
-  },
   "https://www.bensbites.com/p/computers-and-feet": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -9601,5 +9711,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2026-12-31T01:33:26+00:00"
+ "last_scheduled_build": "2027-01-01T01:49:59+00:00"
 }
