@@ -600,6 +600,36 @@
    "title": "v2.1.358",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
   },
+  "https://github.com/emilkowalski/skills/commit/0003b7030d198d49b06509b1b8da6eb1c3c3c004": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:57:18+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Let the keyboard gap shrink when a short form barely fits",
+   "url": "https://github.com/emilkowalski/skills/commit/0003b7030d198d49b06509b1b8da6eb1c3c3c004"
+  },
+  "https://github.com/emilkowalski/skills/commit/00bbd9ef32c91fbf48e374984dc763078ccd8816": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T11:39:04+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Add find-me-a-prompt, which picks the prompts your project needs",
+   "url": "https://github.com/emilkowalski/skills/commit/00bbd9ef32c91fbf48e374984dc763078ccd8816"
+  },
+  "https://github.com/emilkowalski/skills/commit/066b3d4b973a9924414f396f2cccfff1310544b8": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Check Swift features against the compiler and deployment target",
+   "url": "https://github.com/emilkowalski/skills/commit/066b3d4b973a9924414f396f2cccfff1310544b8"
+  },
   "https://github.com/emilkowalski/skills/commit/0ed19ee18646d65b66dc69314c17a3cc40606b2d": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -620,6 +650,16 @@
    "title": "Prepare plugin for the Claude directory",
    "url": "https://github.com/emilkowalski/skills/commit/1251a9da920a3bb161f5210fa812c0d5e3405712"
   },
+  "https://github.com/emilkowalski/skills/commit/14453dcb16bf2138c3f5856873bfdc6455718fa3": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Keep layout-shift sign-in state in memory and pin the standalone harness",
+   "url": "https://github.com/emilkowalski/skills/commit/14453dcb16bf2138c3f5856873bfdc6455718fa3"
+  },
   "https://github.com/emilkowalski/skills/commit/17a34418ac3085aa806f09be5669100ad13117a5": {
    "alerted": false,
    "first_seen": "2026-12-11T10:50:45+00:00",
@@ -629,6 +669,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Unhobble skill prompts per Anthropic's prompt-audit (#63)",
    "url": "https://github.com/emilkowalski/skills/commit/17a34418ac3085aa806f09be5669100ad13117a5"
+  },
+  "https://github.com/emilkowalski/skills/commit/1b347bff9388f93a21f6c9bc11904f3921ce8e6d": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Let preview widgets handle keyboard shortcuts before the picker",
+   "url": "https://github.com/emilkowalski/skills/commit/1b347bff9388f93a21f6c9bc11904f3921ce8e6d"
   },
   "https://github.com/emilkowalski/skills/commit/2438e23603a7dd34d4e5740f905abcbe23145fd4": {
    "alerted": false,
@@ -669,6 +719,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Merge pull request #69 from emilkowalski/remove-icon-reference",
    "url": "https://github.com/emilkowalski/skills/commit/3974db40a0dafead7e1829cd933ba4e7addd0d3a"
+  },
+  "https://github.com/emilkowalski/skills/commit/3c048e9270f143e015223d09fe22ed9f15e1fe95": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T19:07:09+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Give each layout check one runner after the harness is ready",
+   "url": "https://github.com/emilkowalski/skills/commit/3c048e9270f143e015223d09fe22ed9f15e1fe95"
   },
   "https://github.com/emilkowalski/skills/commit/3db92869b28a7fc7dc99f3593966b848706b73a0": {
    "alerted": false,
@@ -730,6 +790,16 @@
    "title": "Remove every image so the plugin passes directory review",
    "url": "https://github.com/emilkowalski/skills/commit/467c9a5a98cf2044a3287796d84b6aa7c78b0391"
   },
+  "https://github.com/emilkowalski/skills/commit/474b458a21a63b64349aca276d67516787bd6c24": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:59:13+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Put availability and timing guidance next to the examples",
+   "url": "https://github.com/emilkowalski/skills/commit/474b458a21a63b64349aca276d67516787bd6c24"
+  },
   "https://github.com/emilkowalski/skills/commit/4c6dc52d859877d0e5db3897205ba70f4521483f": {
    "alerted": false,
    "first_seen": "2026-12-27T00:28:10+00:00",
@@ -790,6 +860,16 @@
    "title": "Stop auto-loaded skills from replying with only a greeting (#64)",
    "url": "https://github.com/emilkowalski/skills/commit/5feb47473c2b4f0b160c7d82f5361e0669e6864f"
   },
+  "https://github.com/emilkowalski/skills/commit/6839a98a2f13ec8ae34dfd9d52b755798601b77a": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Keep short mobile forms usable with the keyboard open",
+   "url": "https://github.com/emilkowalski/skills/commit/6839a98a2f13ec8ae34dfd9d52b755798601b77a"
+  },
   "https://github.com/emilkowalski/skills/commit/688ad9e892e9815f41519459520db2a6cb00caa3": {
    "alerted": false,
    "first_seen": "2026-12-17T01:44:35+00:00",
@@ -800,6 +880,16 @@
    "title": "Remove icon reference from plugin.json so the plugin passes directory…",
    "url": "https://github.com/emilkowalski/skills/commit/688ad9e892e9815f41519459520db2a6cb00caa3"
   },
+  "https://github.com/emilkowalski/skills/commit/68bb9f8d35d914dc699e2e2e0540ab88d80f3717": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T11:40:58+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #89 from emilkowalski/find-me-a-prompt",
+   "url": "https://github.com/emilkowalski/skills/commit/68bb9f8d35d914dc699e2e2e0540ab88d80f3717"
+  },
   "https://github.com/emilkowalski/skills/commit/6b8c891eea1bfac26d71f1c19e204e7b0824059c": {
    "alerted": false,
    "first_seen": "2026-12-11T10:50:45+00:00",
@@ -809,6 +899,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Remove eval scripts so the plugin passes directory review",
    "url": "https://github.com/emilkowalski/skills/commit/6b8c891eea1bfac26d71f1c19e204e7b0824059c"
+  },
+  "https://github.com/emilkowalski/skills/commit/6c0b02bfa35e306e9c502e5b140eafcd481c4733": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Carry the scope rule into animation plans and allow the execution review",
+   "url": "https://github.com/emilkowalski/skills/commit/6c0b02bfa35e306e9c502e5b140eafcd481c4733"
   },
   "https://github.com/emilkowalski/skills/commit/7ead17681c1739b1aaa15c775f2e31fff0e9f85b": {
    "alerted": false,
@@ -880,6 +980,16 @@
    "title": "Fix the Expo press recipe crashing on Reanimated 4",
    "url": "https://github.com/emilkowalski/skills/commit/9b5af55f8400fc4360de6809d3b00c48bc807100"
   },
+  "https://github.com/emilkowalski/skills/commit/9ee3d91caf63177e2f2cfb99d256cd78d8737b46": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Bump the Claude plugin to 2.1.1 for the skill fixes",
+   "url": "https://github.com/emilkowalski/skills/commit/9ee3d91caf63177e2f2cfb99d256cd78d8737b46"
+  },
   "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3": {
    "alerted": false,
    "first_seen": "2026-12-14T09:26:04+00:00",
@@ -890,6 +1000,16 @@
    "title": "Link each skill to its page on aiforui.dev",
    "url": "https://github.com/emilkowalski/skills/commit/afa942f602af8fdd8f3bb4cd7fc984847f3975d3"
   },
+  "https://github.com/emilkowalski/skills/commit/b24969af91a7ed3b57066466eb896e733063cbe3": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:57:18+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Keep manual sign-in separate from recorded layout checks",
+   "url": "https://github.com/emilkowalski/skills/commit/b24969af91a7ed3b57066466eb896e733063cbe3"
+  },
   "https://github.com/emilkowalski/skills/commit/bc06a6f33d1f9021413e82a24f667a08a2fb0a33": {
    "alerted": false,
    "first_seen": "2026-12-27T00:28:10+00:00",
@@ -899,6 +1019,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Merge pull request #78 from emilkowalski/consolidate-animation-skills",
    "url": "https://github.com/emilkowalski/skills/commit/bc06a6f33d1f9021413e82a24f667a08a2fb0a33"
+  },
+  "https://github.com/emilkowalski/skills/commit/bce0a5282bc027bdc3c8216612abc92e78ac1c95": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T19:07:09+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Make room to scroll short forms above the keyboard",
+   "url": "https://github.com/emilkowalski/skills/commit/bce0a5282bc027bdc3c8216612abc92e78ac1c95"
   },
   "https://github.com/emilkowalski/skills/commit/c81f8e8a9c7bc36bd453c348050440f111cc527a": {
    "alerted": false,
@@ -990,6 +1120,16 @@
    "title": "Read a flick from its last moment, and let a flick back cancel",
    "url": "https://github.com/emilkowalski/skills/commit/ee43e8acf468c18d5616cbab8860d5760ae11244"
   },
+  "https://github.com/emilkowalski/skills/commit/f2330558fdeaa1b1507f4047a382c647dc27ae2d": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:47:25+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Release entrance transforms and align the motion examples with review…",
+   "url": "https://github.com/emilkowalski/skills/commit/f2330558fdeaa1b1507f4047a382c647dc27ae2d"
+  },
   "https://github.com/emilkowalski/skills/commit/f2a50de0df80919bea4a498af1c7d2b38bce5ebf": {
    "alerted": false,
    "first_seen": "2026-12-02T16:40:35+00:00",
@@ -999,6 +1139,16 @@
    "source": "Emil Kowalski (skills repo)",
    "title": "Fix Snyk findings in fix-layout-shift",
    "url": "https://github.com/emilkowalski/skills/commit/f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
+  },
+  "https://github.com/emilkowalski/skills/commit/f5ea3bc7340940483154e298c5c30905bad43b94": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T19:28:50+00:00",
+   "section": "builders",
+   "source": "Emil Kowalski (skills repo)",
+   "title": "Merge pull request #90 from emilkowalski/address-skill-issues",
+   "url": "https://github.com/emilkowalski/skills/commit/f5ea3bc7340940483154e298c5c30905bad43b94"
   },
   "https://github.com/emilkowalski/skills/commit/fba220cc17cf5699e925e6b7eac006c36eed0d00": {
    "alerted": false,
@@ -1719,6 +1869,16 @@
    "source": "Simon Willison",
    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  },
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T23:58:18+00:00",
+   "section": "builders",
+   "source": "Simon Willison",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
   },
   "https://www.abc.net.au/news/2026-11-27/5-million-dollar-riverland-house-record-renmark-property-sa/107429056": {
    "alerted": false,
@@ -5900,6 +6060,16 @@
    "title": "Base jumper who suffered catastrophic injuries used video to change will",
    "url": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140"
   },
+  "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T03:53:50+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Taxpayers set to lose millions through ore stockpile sale",
+   "url": "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834"
+  },
   "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692": {
    "alerted": false,
    "first_seen": "2027-01-01T01:49:59+00:00",
@@ -5920,6 +6090,26 @@
    "title": "Musicians lament 'obscenely unfair' AI training amid venue closures",
    "url": "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536"
   },
+  "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T04:01:08+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+   "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+  },
+  "https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T04:05:18+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "First coins of 2027 celebrate pollinators of Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/sydney-mum-and-son-mint-australias-first-coin-for-2027/107549128"
+  },
   "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924": {
    "alerted": false,
    "first_seen": "2027-01-01T01:49:59+00:00",
@@ -5929,6 +6119,26 @@
    "source": "ABC News Business",
    "title": "Community garden digs deep to ease cost-of-living pressures",
    "url": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924"
+  },
+  "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T18:00:00+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Australians are flying to China to spend thousands furnishing their homes",
+   "url": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080"
+  },
+  "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T20:03:31+00:00",
+   "section": "business",
+   "source": "ABC News Business",
+   "title": "Sewage discharge in flooded waterways stops oyster harvesting",
+   "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456"
   },
   "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056": {
    "alerted": false,
@@ -8140,16 +8350,6 @@
    "title": "Christmas gifts donated for 1,400 children",
    "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss"
   },
-  "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o": {
-   "alerted": false,
-   "first_seen": "2026-11-30T04:38:49+00:00",
-   "launch": false,
-   "published": "2026-11-26T00:01:37+00:00",
-   "section": "business",
-   "source": "BBC Business",
-   "title": "Guitar wars - the transatlantic battle over the Stratocaster",
-   "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss"
-  },
   "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o": {
    "alerted": false,
    "first_seen": "2026-12-18T00:20:20+00:00",
@@ -9070,6 +9270,16 @@
    "title": "Share Energy set to increase electricity prices by 21%",
    "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T04:10:27+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/articles/cxvg275y9de8o": {
    "alerted": false,
    "first_seen": "2026-11-30T10:22:47+00:00",
@@ -9270,6 +9480,16 @@
    "title": "Woman wins a shop rent-free for a year",
    "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss"
   },
+  "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T06:18:08+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Could you be entitled to a £100 energy payment?",
+   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss"
+  },
   "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo": {
    "alerted": false,
    "first_seen": "2026-12-08T07:01:51+00:00",
@@ -9289,6 +9509,16 @@
    "source": "BBC Business",
    "title": "How much ££ on a Secret Santa present?",
    "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss"
+  },
+  "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo": {
+   "alerted": false,
+   "first_seen": "2027-01-02T01:52:36+00:00",
+   "launch": false,
+   "published": "2027-01-01T06:41:47+00:00",
+   "section": "business",
+   "source": "BBC Business",
+   "title": "Why it's getting easier to end your subscriptions",
+   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss"
   },
   "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o": {
    "alerted": false,
@@ -9530,16 +9760,6 @@
    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
   },
-  "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude": {
-   "alerted": false,
-   "first_seen": "2026-11-30T08:03:00+00:00",
-   "launch": false,
-   "published": "2026-11-25T13:04:21+00:00",
-   "section": "builders",
-   "source": "Lenny's Newsletter",
-   "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-   "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude"
-  },
   "https://www.lennysnewsletter.com/p/google-is-cooking": {
    "alerted": false,
    "first_seen": "2026-12-15T15:20:49+00:00",
@@ -9711,5 +9931,5 @@
    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
   }
  },
- "last_scheduled_build": "2027-01-01T01:49:59+00:00"
+ "last_scheduled_build": "2027-01-02T01:52:36+00:00"
 }
